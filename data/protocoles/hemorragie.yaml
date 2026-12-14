@@ -1,0 +1,81 @@
+# BROUILLON — à vérifier contre la source officielle et à faire relire
+# (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
+id: hemorragie
+version: "0.1"
+statut: brouillon
+priorite: 2
+titre:
+  fr: "Hémorragie externe"
+  ar: "نزيف خارجي"
+  darija: "النزيف"
+sources:
+  - nom: "ERC Guidelines 2021 — First Aid"
+    url: "https://cprguidelines.eu/"
+remarque: "Saignement abondant visible. Le garrot n'est proposé qu'aux personnes qui savent le poser."
+debut: comprimer
+
+etapes:
+  comprimer:
+    type: consigne
+    texte:
+      fr: "Appuyez fort et directement sur la plaie avec un tissu propre, ou avec votre main protégée par un sac plastique. Ne relâchez pas."
+      ar: "اضغط بقوة مباشرة على الجرح بقطعة قماش نظيفة، أو بيدك بعد حمايتها بكيس بلاستيكي. لا تُرخِ الضغط."
+      darija: "ضغط بجهد نيشان على الجرح بشي ثوب نقي، ولا بيدك ولكن حط عليها ميكة. ما تطلقش."
+    suite:
+      fait: allonger
+
+  allonger:
+    type: consigne
+    texte:
+      fr: "Allongez la victime au sol sans relâcher la pression."
+      ar: "مدّد المصاب على الأرض دون أن تُرخي الضغط."
+      darija: "نعس المجروح فالأرض بلا ما تطلق الضغط."
+    suite:
+      fait: appeler
+
+  appeler:
+    type: consigne
+    texte:
+      fr: "Appelez ou faites appeler le 141 ou le 15 en haut-parleur, sans arrêter d'appuyer."
+      ar: "اتصل أو اطلب من أحدهم الاتصال بالرقم 141 أو 15 مع تشغيل مكبر الصوت، دون أن تتوقف عن الضغط."
+      darija: "عيط ولا خلي شي واحد يعيط ل141 ولا 15 بالسبيكر، وانت بقا ضاغط."
+    suite:
+      fait: saigne_encore
+
+  saigne_encore:
+    type: question
+    texte:
+      fr: "Le sang traverse-t-il encore le tissu malgré votre pression ?"
+      ar: "هل ما زال الدم يخترق القماش رغم الضغط؟"
+      darija: "واش الدم مازال كيدوز من الثوب واخا كتضغط؟"
+    suite:
+      oui: renforcer
+      non: surveiller
+      ne_sait_pas: renforcer
+
+  renforcer:
+    type: consigne
+    texte:
+      fr: "Ajoutez un autre tissu par-dessus sans retirer le premier et appuyez encore plus fort. Si la plaie est sur un bras ou une jambe et que vous savez poser un garrot, posez-le au-dessus de la plaie et notez l'heure."
+      ar: "أضف قطعة قماش أخرى فوق الأولى دون نزعها واضغط بقوة أكبر. إذا كان الجرح في الذراع أو الساق وكنت تعرف كيف تضع رباطا ضاغطا، فضعه فوق الجرح وسجّل الساعة."
+      darija: "زيد ثوب آخر فوق الأول بلا ما تحيدو وضغط كثر. إلا كان الجرح فاليد ولا فالرجل وكتعرف تدير الگارو، ديرو فوق الجرح وكتب الساعة."
+    suite:
+      fait: surveiller
+
+  surveiller:
+    type: question
+    texte:
+      fr: "Est-ce qu'il vous répond quand vous lui parlez ?"
+      ar: "هل يجيبك عندما تكلمه؟"
+      darija: "واش كيجاوبك ملي كتهضر معاه؟"
+    suite:
+      oui: fin
+      non: "protocole:inconscience"
+      ne_sait_pas: "protocole:inconscience"
+
+  fin:
+    type: fin
+    texte:
+      fr: "Gardez la pression sans relâcher, couvrez-le pour qu'il n'ait pas froid et restez avec lui jusqu'à l'arrivée des secours."
+      ar: "حافظ على الضغط دون إرخاء، وغطّه حتى لا يشعر بالبرد، وابقَ بجانبه حتى وصول الإسعاف."
+      darija: "بقا ضاغط بلا ما تطلق، غطيه باش ما يبردش، وبقا حداه حتى توصل الإسعاف."

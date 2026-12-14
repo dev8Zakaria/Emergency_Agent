@@ -1,0 +1,114 @@
+# BROUILLON — à vérifier contre la source officielle et à faire relire
+# (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
+id: etouffement
+version: "0.1"
+statut: brouillon
+priorite: 4
+titre:
+  fr: "Étouffement"
+  ar: "الاختناق"
+  darija: "التخنيق"
+sources:
+  - nom: "ERC Guidelines 2021 — Basic Life Support (obstruction des voies aériennes)"
+    url: "https://cprguidelines.eu/"
+remarque: "Adulte ou enfant de plus d'un an. Le nourrisson nécessite une fiche séparée."
+debut: peut_tousser
+
+etapes:
+  peut_tousser:
+    type: question
+    texte:
+      fr: "Peut-il tousser, parler ou respirer ?"
+      ar: "هل يستطيع أن يسعل أو يتكلم أو يتنفس؟"
+      darija: "واش يقدر يكح، يهضر ولا يتنفس؟"
+    suite:
+      oui: encourager_toux
+      non: claques_dos
+      ne_sait_pas: claques_dos
+
+  encourager_toux:
+    type: consigne
+    texte:
+      fr: "Encouragez-le à tousser fort. Ne lui tapez pas dans le dos tant qu'il tousse efficacement."
+      ar: "شجّعه على السعال بقوة. لا تضربه على ظهره ما دام يسعل بفعالية."
+      darija: "قول ليه يكح بجهد. ما تضربوش فظهرو ما دام كيكح مزيان."
+    suite:
+      fait: respire_apres_toux
+
+  respire_apres_toux:
+    type: question
+    texte:
+      fr: "Respire-t-il de nouveau normalement ?"
+      ar: "هل عاد يتنفس بشكل طبيعي؟"
+      darija: "واش رجع كيتنفس عادي؟"
+    suite:
+      oui: fin_ok
+      non: claques_dos
+      ne_sait_pas: claques_dos
+
+  claques_dos:
+    type: consigne
+    texte:
+      fr: "Penchez-le vers l'avant. Donnez jusqu'à 5 claques fortes dans le dos, entre les omoplates, avec le talon de la main."
+      ar: "أمِله إلى الأمام. وجّه حتى 5 ضربات قوية على ظهره بين لوحي الكتف بقاعدة كف يدك."
+      darija: "ميلو لقدام. عطيه حتى 5 ضربات قاصحين فظهرو، بين الكتافات، بلحم يدك."
+    suite:
+      fait: sorti_apres_claques
+
+  sorti_apres_claques:
+    type: question
+    texte:
+      fr: "L'objet est-il sorti et respire-t-il normalement ?"
+      ar: "هل خرج الجسم العالق وهل يتنفس بشكل طبيعي؟"
+      darija: "واش خرجات الحاجة وولا كيتنفس عادي؟"
+    suite:
+      oui: fin_ok
+      non: compressions_abdominales
+      ne_sait_pas: compressions_abdominales
+
+  compressions_abdominales:
+    type: consigne
+    texte:
+      fr: "Placez-vous derrière lui. Mettez un poing fermé entre le nombril et le bas du sternum, l'autre main par-dessus, et tirez fort vers vous et vers le haut, jusqu'à 5 fois."
+      ar: "قف خلفه. ضع قبضة يدك بين السرة وأسفل عظم الصدر، واليد الأخرى فوقها، واسحب بقوة نحوك وإلى الأعلى، حتى 5 مرات."
+      darija: "وقف موراه. حط يدك مسدودة بين الصرة وتحت عظم الصدر، واليد الأخرى فوقها، وجر بجهد عندك ولفوق، حتى 5 مرات."
+    suite:
+      fait: sorti_apres_compressions
+
+  sorti_apres_compressions:
+    type: question
+    texte:
+      fr: "L'objet est-il sorti et respire-t-il normalement ?"
+      ar: "هل خرج الجسم العالق وهل يتنفس بشكل طبيعي؟"
+      darija: "واش خرجات الحاجة وولا كيتنفس عادي؟"
+    suite:
+      oui: fin_ok
+      non: toujours_conscient
+      ne_sait_pas: toujours_conscient
+
+  toujours_conscient:
+    type: question
+    texte:
+      fr: "Est-il toujours conscient ?"
+      ar: "هل ما زال واعيا؟"
+      darija: "واش مازال فايق؟"
+    suite:
+      oui: alterner
+      non: "protocole:arret_cardiaque:appel_secours"
+      ne_sait_pas: "protocole:arret_cardiaque"
+
+  alterner:
+    type: consigne
+    texte:
+      fr: "Continuez : 5 claques dans le dos, puis 5 compressions abdominales, jusqu'à ce que l'objet sorte. Appelez le 141 ou le 15 si ce n'est pas fait."
+      ar: "تابع: 5 ضربات على الظهر ثم 5 ضغطات على البطن، حتى يخرج الجسم العالق. اتصل بالرقم 141 أو 15 إن لم تفعل بعد."
+      darija: "كمل: 5 ضربات فالظهر، من بعد 5 ضغطات فالكرش، حتى تخرج الحاجة. عيط ل141 ولا 15 إلا مازال ما عيطتي."
+    suite:
+      fait: sorti_apres_compressions
+
+  fin_ok:
+    type: fin
+    texte:
+      fr: "L'objet est sorti. Installez-le assis et restez avec lui. Il doit voir un médecin, surtout si vous avez fait des compressions abdominales."
+      ar: "خرج الجسم العالق. أجلسه وابقَ بجانبه. يجب أن يراه طبيب، خاصة إذا قمت بضغطات على البطن."
+      darija: "خرجات الحاجة. گلسو وبقا حداه. خاصو يشوفو طبيب، خصوصا إلا درتي ليه الضغطات فالكرش."

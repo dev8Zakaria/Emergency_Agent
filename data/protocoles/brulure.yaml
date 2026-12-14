@@ -1,0 +1,68 @@
+# BROUILLON — à vérifier contre la source officielle et à faire relire
+# (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
+id: brulure
+version: "0.1"
+statut: brouillon
+priorite: 6
+titre:
+  fr: "Brûlure"
+  ar: "حرق"
+  darija: "الحريق"
+sources:
+  - nom: "ERC Guidelines 2021 — First Aid"
+    url: "https://cprguidelines.eu/"
+remarque: "Brûlure thermique. Brûlures chimiques et électriques à traiter dans des fiches séparées."
+debut: eloigner
+
+etapes:
+  eloigner:
+    type: consigne
+    texte:
+      fr: "Éloignez la victime de ce qui l'a brûlée. Si ses vêtements brûlent, faites-la rouler au sol ou couvrez les flammes avec une couverture."
+      ar: "أبعد المصاب عن مصدر الحرق. إذا كانت ملابسه تحترق، فاجعله يتدحرج على الأرض أو غطّ اللهب ببطانية."
+      darija: "بعد المحروق من الحاجة اللي حرقاتو. إلا كان حوايجو شاعلين، خليه يتقلب فالأرض ولا غطي العافية بشي بطانية."
+    suite:
+      fait: refroidir
+
+  refroidir:
+    type: consigne
+    texte:
+      fr: "Refroidissez la brûlure sous l'eau du robinet, ni glacée ni chaude, pendant 20 minutes. Pas de glace, pas de dentifrice, pas d'huile."
+      ar: "برّد الحرق تحت ماء الصنبور، لا مثلج ولا ساخن، لمدة 20 دقيقة. لا ثلج ولا معجون أسنان ولا زيت."
+      darija: "برد الحريق تحت الما ديال الروبيني، لا بارد بزاف لا سخون، 20 دقيقة. لا تلج، لا دونتيفريس، لا زيت."
+    suite:
+      fait: retirer
+
+  retirer:
+    type: consigne
+    texte:
+      fr: "Pendant que l'eau coule, retirez bagues, montres et vêtements autour de la brûlure, sauf s'ils collent à la peau."
+      ar: "أثناء جريان الماء، انزع الخواتم والساعات والملابس المحيطة بالحرق، إلا إذا كانت ملتصقة بالجلد."
+      darija: "وانت الما كيجري، حيد الخواتم والمونطات والحوايج اللي دايرين بالحريق، إلا إلا كانوا لاصقين فالجلد."
+    suite:
+      fait: gravite
+
+  gravite:
+    type: question
+    texte:
+      fr: "La brûlure est-elle plus grande que la paume de sa main, ou touche-t-elle le visage, le cou, les mains, les pieds ou le sexe ?"
+      ar: "هل الحرق أكبر من راحة يده، أو يصيب الوجه أو العنق أو اليدين أو القدمين أو الأعضاء التناسلية؟"
+      darija: "واش الحريق كبر من كف يدو، ولا جا فالوجه، العنق، اليدين، الرجلين ولا الأعضاء التناسلية؟"
+    suite:
+      oui: grave
+      non: legere
+      ne_sait_pas: grave
+
+  grave:
+    type: fin
+    texte:
+      fr: "C'est une brûlure grave. Appelez le 141 ou le 15 si ce n'est pas fait. Continuez de refroidir, puis couvrez sans serrer avec un film alimentaire ou un linge propre."
+      ar: "هذا حرق خطير. اتصل بالرقم 141 أو 15 إن لم تفعل بعد. واصل التبريد، ثم غطّه دون شدّ بغلاف بلاستيكي للطعام أو بقطعة قماش نظيفة."
+      darija: "هادا حريق خطير. عيط ل141 ولا 15 إلا مازال ما عيطتي. بقا مبرد، ومن بعد غطيه بلا ما تزير بالفيلم ديال الماكلة ولا بثوب نقي."
+
+  legere:
+    type: fin
+    texte:
+      fr: "Après les 20 minutes, couvrez avec un pansement propre. Consultez un médecin si des cloques apparaissent ou si la douleur continue."
+      ar: "بعد 20 دقيقة، غطّه بضمادة نظيفة. استشر طبيبا إذا ظهرت فقاعات أو استمر الألم."
+      darija: "من بعد 20 دقيقة، غطيه بفاصمة نقية. سير عند الطبيب إلا طلعو النفاخات ولا بقا الحريق كيضرو."

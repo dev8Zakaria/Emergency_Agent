@@ -1,0 +1,229 @@
+# Mots-clés de la couche 1 (détection du scénario).
+# Chaque clé doit être l'id d'une fiche de data/protocoles/.
+# fr = français, arabe = arabe standard et darija en écriture arabe,
+# arabizi = darija en lettres latines (3 = ع, 7 = ح, 9 = ق, 5 = خ).
+# Les textes sont normalisés (minuscules, sans accents ni harakat) avant comparaison.
+# Si plusieurs scénarios correspondent, le plus prioritaire (priorite la plus basse) l'emporte.
+
+arret_cardiaque:
+  fr:
+    - ne respire pas
+    - ne respire plus
+    - respire pas
+    - respire plus
+    - arret cardiaque
+    - crise cardiaque
+    - coeur s est arrete
+    - coeur ne bat plus
+    - coeur a lache
+    - pas de pouls
+    - plus de pouls
+    - massage cardiaque
+  arabe:
+    - ما كيتنفسش
+    - ماكيتنفسش
+    - ما بقاش كيتنفس
+    - مابقاش كيتنفس
+    - وقف ليه القلب
+    - القلب ديالو وقف
+    - قلبو وقف
+    - القلب
+    - قلبو
+    - لا يتنفس
+    - توقف عن التنفس
+    - توقف القلب
+    - سكتة قلبية
+    - نوبة قلبية
+  arabizi:
+    - ma kaytnfsch
+    - makaytnfsch
+    - ma kaytnefsch
+    - makaytnefsch
+    - ma b9ach kaytnfs
+    - mab9ach kaytnfs
+    - ma b9ach kaytnefs
+    - l9alb
+    - 9albo
+    - w9ef lih l9alb
+
+etouffement:
+  fr:
+    - etouffe
+    - etouffement
+    - s etrangle
+    - avale de travers
+    - fausse route
+    - coince dans la gorge
+    - bloque dans la gorge
+    - dans la gorge
+    - arrive pas a respirer
+    - arrive plus a respirer
+    - arete
+  arabe:
+    - تخنق
+    - كيتخنق
+    - خانقو
+    - حصلات
+    - فالحلق
+    - فحلقو
+    - شرق
+    - يختنق
+    - اختناق
+    - عالق في الحلق
+    - علقت
+    - حلقه
+    - غصة
+  arabizi:
+    - t5ne9
+    - tkhne9
+    - kay5ne9
+    - t5n9at
+    - 7aslat
+    - 7al9o
+    - f l7al9
+    - cher9
+    - chre9
+
+hemorragie:
+  fr:
+    - saigne
+    - saignement
+    - sang
+    - hemorragie
+    - coupure
+    - coupe
+    - plaie
+    - poignarde
+    - coup de couteau
+    - perd du sang
+  arabe:
+    - كينزف
+    - نزيف
+    - ينزف
+    - الدم
+    - كيسيل
+    - تجرح
+    - جرح
+    - مجروح
+    - تقطع بالموس
+  arabizi:
+    - kaynzf
+    - kaynzef
+    - nzif
+    - ddem
+    - dem
+    - kaysil
+    - tjre7
+    - jer7
+    - jr7
+    - mjrou7
+    - mjro7
+
+brulure:
+  fr:
+    - brule
+    - brulure
+    - eau bouillante
+    - huile chaude
+    - pris feu
+    - flamme
+    - ebouillante
+  arabe:
+    - تحرق
+    - حريق
+    - حرقات
+    - الما سخون
+    - الزيت سخون
+    - شعلات
+    - العافية
+    - حرق
+    - حروق
+    - احترق
+    - ماء مغلي
+    - زيت ساخن
+  arabizi:
+    - t7r9
+    - t7re9
+    - 7ri9
+    - l3afya
+    - s5oun
+    - skhoun
+    - chel3at
+
+inconscience:
+  fr:
+    - inconscient
+    - inconsciente
+    - evanoui
+    - perdu connaissance
+    - perd connaissance
+    - ne repond pas
+    - ne repond plus
+    - repond pas
+    - repond plus
+    - ne reagit pas
+    - reagit pas
+    - reagit plus
+    - tombe dans les pommes
+    - ne se reveille pas
+    - dans le coma
+  arabe:
+    - سخف
+    - مسخوف
+    - ما كيجاوبش
+    - ماكيجاوبش
+    - ما فايقش
+    - مافايقش
+    - ما كيفيقش
+    # « طاح » (il est tombé) n'est pas retenu : trop vague (« طاح عليه الزيت » = l'huile lui est tombée dessus).
+    - فقد الوعي
+    - فاقد للوعي
+    - مغمى عليه
+    - إغماء
+    - لا يستجيب
+    - غيبوبة
+  arabizi:
+    - s5ef
+    - sakhf
+    - s5fat
+    - ma kayjawbch
+    - ma kayjawebch
+    - makayjawbch
+    - ma fay9ch
+    - ma kayfi9ch
+
+avc:
+  fr:
+    - avc
+    - attaque cerebrale
+    - paralyse
+    - paralysie
+    - de travers
+    - visage tombe
+    - parle bizarrement
+    - parle mal
+    - arrive plus a parler
+    - arrive plus a bouger
+    - bras ne bouge plus
+  arabe:
+    - فالج
+    - تفلج
+    - تعوج
+    - ما بقاش كيهضر
+    - كيهضر مخلط
+    - ما بقاتش كتتحرك
+    - جلطة
+    - سكتة دماغية
+    - جلطة دماغية
+    - شلل
+    - وجهه مائل
+    - لا يستطيع الكلام
+    - لا يستطيع تحريك
+  arabizi:
+    - lfalij
+    - falij
+    - tfelej
+    - t3waj
+    - ma b9ach kayhder
+    - kayhder m5let
+    - jalta

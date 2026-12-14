@@ -1,0 +1,146 @@
+# Mots-clés de la couche 1 (réponses de l'utilisateur à une étape).
+# Seules les étiquettes attendues à l'étape en cours sont testées.
+# Si plusieurs étiquettes correspondent, le motif le plus long l'emporte :
+# « il respire pas » (non) bat « il respire » (oui).
+
+oui:
+  fr:
+    - oui
+    - ouais
+    - ouai
+    - si
+    - yes
+    - exact
+    - bien sur
+    - il respire
+    - elle respire
+    - respire normalement
+    - il reagit
+    - elle reagit
+    - il repond
+    - elle repond
+    - il bouge
+    - il tousse
+    - c est sorti
+  arabe:
+    - ايه
+    - اييه
+    - واه
+    - اه
+    - نعم
+    - كيتنفس
+    - يتنفس
+    - كيجاوب
+    - كيتحرك
+    - كيكح
+    - خرجات
+  arabizi:
+    - ih
+    - iyeh
+    - iyih
+    - wah
+    - eh
+    - na3am
+    - kaytnfs
+    - kaytnefs
+    - kayjaweb
+    - kayt7rk
+    - 5rjat
+    - khrjat
+
+non:
+  fr:
+    - non
+    - nan
+    - nn
+    - "no"
+    - pas du tout
+    - absolument pas
+    - il respire pas
+    - elle respire pas
+    - ne respire pas
+    - respire plus
+    - reagit pas
+    - repond pas
+    - bouge pas
+    - pas sorti
+  arabe:
+    - لا
+    - لالا
+    - ماشي
+    - والو
+    - ما كيتنفسش
+    - ماكيتنفسش
+    - لا يتنفس
+    - ما كيجاوبش
+    - ما كيتحركش
+    - ما خرجاتش
+  arabizi:
+    - la
+    - lala
+    - machi
+    - walo
+    - ma kaytnfsch
+    - makaytnfsch
+    - ma kayjawbch
+    - ma kayt7rkch
+    - ma 5rjatch
+
+ne_sait_pas:
+  fr:
+    - je sais pas
+    - je ne sais pas
+    - sais pas
+    - jsp
+    - aucune idee
+    - pas sur
+    - je vois pas
+  arabe:
+    - ما عرفتش
+    - معرفتش
+    - ماعرفتش
+    - ما عارفش
+    - الله أعلم
+    - لا أعرف
+    - لا أدري
+    - لست متأكدا
+  arabizi:
+    - ma 3reftch
+    - m3reftch
+    - ma3reftch
+    - ma 3arfch
+    - allah a3lam
+
+fait:
+  fr:
+    - fait
+    - c est fait
+    - ok
+    - d accord
+    - voila
+    - c bon
+    - c est bon
+    - fini
+    - termine
+    - suivant
+    - ensuite
+    - pret
+  arabe:
+    - ديرتها
+    - درتها
+    - صافي
+    - واخا
+    - اوكي
+    - سالينا
+    - تم
+    - حسنا
+    - انتهيت
+    - التالي
+  arabizi:
+    - dertha
+    - dirtha
+    - safi
+    - wakha
+    - waxa
+    - salina
+    - daba chno

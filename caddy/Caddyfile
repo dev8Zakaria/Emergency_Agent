@@ -1,0 +1,7 @@
+# ":80" en local ; en production, mettez votre domaine dans SITE_ADDRESS
+# et Caddy obtiendra automatiquement un certificat HTTPS.
+# La limitation de débit sera ajoutée au sprint 3 (module caddy-ratelimit ou slowapi côté API).
+{$SITE_ADDRESS::80} {
+	encode gzip
+	reverse_proxy api:8000
+}

@@ -1,0 +1,57 @@
+services:
+  # Seul service exposé à l'extérieur : HTTPS automatique et reverse proxy vers l'API.
+  caddy:
+    image: caddy:2
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:-:80}
+    volumes:
+      - ./caddy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - api
+    restart: unless-stopped
+
+  # Orchestrateur : FastAPI + LangGraph. Lit les fiches et le lexique en lecture seule.
+  api:
+    build: ./api
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATA_DIR: /data
+    volumes:
+      - ./data:/data:ro
+    expose:
+      - "8000"
+    restart: unless-stopped
+
+  # Base vectorielle (utilisée à partir du sprint 2 pour la couche embeddings).
+  qdrant:
+    image: qdrant/qdrant:latest
+    volumes:
+      - qdrant_data:/qdrant/storage
+    expose:
+      - "6333"
+    restart: unless-stopped
+
+  # Tests automatisés (non démarré par « docker compose up ») :
+  #   docker compose run --rm tests
+  tests:
+    build:
+      context: ./api
+      target: test
+    profiles: ["test"]
+    environment:
+      DATA_DIR: /data
+    volumes:
+      - ./api:/app
+      - ./data:/data:ro
+
+volumes:
+  caddy_data:
+  caddy_config:
+  qdrant_data:

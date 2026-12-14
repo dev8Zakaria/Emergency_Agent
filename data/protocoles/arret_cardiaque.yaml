@@ -1,0 +1,81 @@
+# BROUILLON — à vérifier contre la source officielle et à faire relire
+# (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
+id: arret_cardiaque
+version: "0.1"
+statut: brouillon
+priorite: 1
+titre:
+  fr: "Arrêt cardiaque"
+  ar: "توقف القلب"
+  darija: "وقوف القلب"
+sources:
+  - nom: "ERC Guidelines 2021 — Basic Life Support"
+    url: "https://cprguidelines.eu/"
+remarque: "Adulte. Réanimation par compressions seules pour un témoin non formé."
+debut: verifier_conscience
+# Étape d'entrée quand on bascule ici depuis un autre protocole (« il ne respire plus »).
+entree_escalade: appel_secours
+
+etapes:
+  verifier_conscience:
+    type: question
+    texte:
+      fr: "Parlez-lui fort et secouez doucement ses épaules. Est-ce qu'il réagit ?"
+      ar: "كلّمه بصوت عالٍ وهزّ كتفيه برفق. هل يستجيب؟"
+      darija: "هضر معاه بصوت عالي وحرك ليه كتافو بشوية. واش كيجاوب ولا كيتحرك؟"
+    suite:
+      oui: reagit
+      non: liberer_voies
+      ne_sait_pas: liberer_voies
+
+  reagit:
+    type: fin
+    texte:
+      fr: "Il réagit : ce n'est pas un arrêt cardiaque. Laissez-le dans sa position, restez avec lui et appelez le 141 ou le 15 pour expliquer ce qui s'est passé. Si son état change, dites-le-moi."
+      ar: "إنه يستجيب، فهذه ليست حالة توقف القلب. اتركه في وضعيته، وابقَ بجانبه، واتصل بالرقم 141 أو 15 لشرح ما حدث. إذا تغيرت حالته فأخبرني."
+      darija: "راه كيجاوب، هادي ماشي وقوف القلب. خليه كيف هو، بقا حداه، وعيط ل141 ولا 15 وشرح ليهم شنو وقع. إلا تبدلات حالتو قولها ليا."
+
+  liberer_voies:
+    type: consigne
+    texte:
+      fr: "Allongez-le sur le dos. Basculez doucement sa tête en arrière en soulevant son menton."
+      ar: "مدّده على ظهره. أمِل رأسه إلى الخلف برفق مع رفع ذقنه."
+      darija: "نعسو على ظهرو. ميل راسو اللور بشوية وهز ليه الدقن."
+    suite:
+      fait: verifier_respiration
+
+  verifier_respiration:
+    type: question
+    texte:
+      fr: "Regardez sa poitrine et écoutez sa respiration pendant 10 secondes au maximum. Respire-t-il normalement ?"
+      ar: "راقب صدره واستمع إلى تنفسه لمدة 10 ثوانٍ على الأكثر. هل يتنفس بشكل طبيعي؟"
+      darija: "شوف صدرو واش كيطلع وكيهبط وتسمع للنفس ديالو، 10 ثواني ماشي كثر. واش كيتنفس عادي؟"
+    suite:
+      oui: "protocole:inconscience:pls"
+      non: appel_secours
+      ne_sait_pas: appel_secours
+
+  appel_secours:
+    type: consigne
+    texte:
+      fr: "Appelez le 141 ou le 15 maintenant et mettez le haut-parleur. Si quelqu'un est avec vous, envoyez-le chercher un défibrillateur."
+      ar: "اتصل الآن بالرقم 141 أو 15 وشغّل مكبر الصوت. إذا كان معك شخص آخر، فأرسله لإحضار جهاز إزالة الرجفان."
+      darija: "عيط دابا ل141 ولا 15 وحل السبيكر. إلا كان شي واحد معاك، صيفطو يجيب جهاز الصدمة الكهربائية."
+    suite:
+      fait: compressions
+
+  compressions:
+    type: consigne
+    texte:
+      fr: "Mettez le talon d'une main au centre de sa poitrine et l'autre main par-dessus. Bras tendus, appuyez fort, 5 à 6 cm, environ 2 fois par seconde. Ne vous arrêtez pas."
+      ar: "ضع راحة يدك في وسط صدره واليد الأخرى فوقها. وذراعاك مستقيمتان، اضغط بقوة بعمق 5 إلى 6 سنتيمترات، بمعدل ضغطتين تقريبا في الثانية. لا تتوقف."
+      darija: "حط لحم يدك فوسط صدرو واليد الأخرى فوقها. ذراعاتك مقادين، ضغط بجهد 5 حتى 6 سنتي، تقريبا جوج ضغطات فكل ثانية. ما توقفش."
+    suite:
+      fait: continuer
+
+  continuer:
+    type: fin
+    texte:
+      fr: "Continuez les compressions sans arrêt jusqu'à l'arrivée des secours. Dès qu'un défibrillateur arrive, allumez-le et suivez ses instructions vocales. Si vous êtes formé, faites 30 compressions puis 2 insufflations."
+      ar: "واصل الضغطات دون توقف حتى وصول الإسعاف. عند وصول جهاز إزالة الرجفان، شغّله واتبع تعليماته الصوتية. إذا كنت مدرَّبا، فقم بـ30 ضغطة ثم نفختين."
+      darija: "بقا ضاغط بلا ما توقف حتى توصل الإسعاف. ملي يوصل جهاز الصدمة، شعلو وتبع شنو كيقول. إلا كنتي متدرب، دير 30 ضغطة من بعد جوج نفخات."

@@ -1,0 +1,72 @@
+# BROUILLON — à vérifier contre la source officielle et à faire relire
+# (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
+id: avc
+version: "0.1"
+statut: brouillon
+priorite: 5
+titre:
+  fr: "AVC (accident vasculaire cérébral)"
+  ar: "سكتة دماغية"
+  darija: "الجلطة الدماغية"
+sources:
+  - nom: "ERC Guidelines 2021 — First Aid (reconnaissance de l'AVC, test FAST)"
+    url: "https://cprguidelines.eu/"
+remarque: "Test FAST : visage, bras, parole, heure. Un seul signe suffit pour appeler."
+debut: visage
+
+etapes:
+  visage:
+    type: question
+    texte:
+      fr: "Demandez-lui de sourire. Un côté de sa bouche ou de son visage tombe-t-il ?"
+      ar: "اطلب منه أن يبتسم. هل يتدلى جانب من فمه أو وجهه؟"
+      darija: "قول ليه يضحك. واش شي جيهة من فمو ولا وجهو طايحة؟"
+    suite:
+      oui: alerte
+      non: bras
+      ne_sait_pas: bras
+
+  bras:
+    type: question
+    texte:
+      fr: "Demandez-lui de lever les deux bras devant lui. Un bras retombe-t-il ou ne bouge-t-il pas ?"
+      ar: "اطلب منه أن يرفع ذراعيه أمامه. هل تسقط إحدى الذراعين أو لا تتحرك؟"
+      darija: "قول ليه يهز جوج يديه قدامو. واش شي يد كطيح ولا ما كتتحركش؟"
+    suite:
+      oui: alerte
+      non: parole
+      ne_sait_pas: parole
+
+  parole:
+    type: question
+    texte:
+      fr: "Demandez-lui de répéter une phrase simple. Parle-t-il mal ou de façon incompréhensible ?"
+      ar: "اطلب منه أن يكرر جملة بسيطة. هل يتكلم بصعوبة أو بشكل غير مفهوم؟"
+      darija: "قول ليه يعاود شي جملة ساهلة. واش كيهضر بصعوبة ولا ما كيتفهمش؟"
+    suite:
+      oui: alerte
+      non: doute
+      ne_sait_pas: alerte
+
+  alerte:
+    type: consigne
+    texte:
+      fr: "Ce sont des signes d'AVC : chaque minute compte. Appelez le 141 ou le 15 maintenant, dites « suspicion d'AVC » et l'heure à laquelle les signes ont commencé."
+      ar: "هذه علامات سكتة دماغية وكل دقيقة مهمة. اتصل الآن بالرقم 141 أو 15، وقل «اشتباه في سكتة دماغية» واذكر ساعة بداية الأعراض."
+      darija: "هادو علامات ديال الجلطة، وكل دقيقة مهمة. عيط دابا ل141 ولا 15، قول ليهم «كنظن جلطة دماغية» والساعة فاش بداو العلامات."
+    suite:
+      fait: installer
+
+  installer:
+    type: fin
+    texte:
+      fr: "Installez-le confortablement et restez avec lui. Ne lui donnez rien à boire, à manger, ni aucun médicament. S'il perd connaissance, dites-le-moi."
+      ar: "أجلسه في وضعية مريحة وابقَ بجانبه. لا تعطه أي شراب أو طعام أو دواء. إذا فقد وعيه فأخبرني."
+      darija: "خليه مرتاح وبقا حداه. ما تعطيه لا ما يشرب، لا ما ياكل، لا دوا. إلا سخف قولها ليا."
+
+  doute:
+    type: fin
+    texte:
+      fr: "Je ne vois pas de signe net d'AVC. En cas de doute, appelez quand même le 141 ou le 15 : un AVC se soigne mieux quand on agit vite. Restez avec lui."
+      ar: "لا تظهر علامة واضحة على السكتة الدماغية. إذا ساورك الشك فاتصل رغم ذلك بالرقم 141 أو 15، فالسكتة تُعالج بشكل أفضل كلما كان التدخل أسرع. ابقَ بجانبه."
+      darija: "ما بانتش علامة واضحة ديال الجلطة. إلا عندك الشك عيط ل141 ولا 15 على كل حال، الجلطة كتداوى مزيان ملي كنتحركو دغيا. بقا حداه."

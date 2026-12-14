@@ -1,0 +1,70 @@
+# BROUILLON — à vérifier contre la source officielle et à faire relire
+# (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
+id: inconscience
+version: "0.1"
+statut: brouillon
+priorite: 3
+titre:
+  fr: "Personne inconsciente"
+  ar: "شخص فاقد للوعي"
+  darija: "شي واحد مسخوف"
+sources:
+  - nom: "ERC Guidelines 2021 — Basic Life Support / First Aid"
+    url: "https://cprguidelines.eu/"
+remarque: "Victime qui ne réagit pas mais respire normalement : position latérale de sécurité."
+debut: verifier_conscience
+
+etapes:
+  verifier_conscience:
+    type: question
+    texte:
+      fr: "Parlez-lui fort et secouez doucement ses épaules. Est-ce qu'il réagit ?"
+      ar: "كلّمه بصوت عالٍ وهزّ كتفيه برفق. هل يستجيب؟"
+      darija: "هضر معاه بصوت عالي وحرك ليه كتافو بشوية. واش كيجاوب ولا كيتحرك؟"
+    suite:
+      oui: conscient
+      non: liberer_voies
+      ne_sait_pas: liberer_voies
+
+  conscient:
+    type: fin
+    texte:
+      fr: "Il réagit. Laissez-le dans la position où il se sent bien, couvrez-le et restez avec lui. Appelez le 141 ou le 15 pour demander conseil. S'il perd connaissance, dites-le-moi."
+      ar: "إنه يستجيب. اتركه في الوضعية المريحة له، وغطّه وابقَ بجانبه. اتصل بالرقم 141 أو 15 لطلب النصيحة. إذا فقد وعيه فأخبرني."
+      darija: "راه كيجاوب. خليه فالجلسة اللي مرتاح فيها، غطيه وبقا حداه. عيط ل141 ولا 15 وسولهم. إلا سخف قولها ليا."
+
+  liberer_voies:
+    type: consigne
+    texte:
+      fr: "Allongez-le sur le dos. Basculez doucement sa tête en arrière en soulevant son menton."
+      ar: "مدّده على ظهره. أمِل رأسه إلى الخلف برفق مع رفع ذقنه."
+      darija: "نعسو على ظهرو. ميل راسو اللور بشوية وهز ليه الدقن."
+    suite:
+      fait: verifier_respiration
+
+  verifier_respiration:
+    type: question
+    texte:
+      fr: "Regardez sa poitrine et écoutez sa respiration pendant 10 secondes au maximum. Respire-t-il normalement ?"
+      ar: "راقب صدره واستمع إلى تنفسه لمدة 10 ثوانٍ على الأكثر. هل يتنفس بشكل طبيعي؟"
+      darija: "شوف صدرو واش كيطلع وكيهبط وتسمع للنفس ديالو، 10 ثواني ماشي كثر. واش كيتنفس عادي؟"
+    suite:
+      oui: pls
+      non: "protocole:arret_cardiaque:appel_secours"
+      ne_sait_pas: "protocole:arret_cardiaque:appel_secours"
+
+  pls:
+    type: consigne
+    texte:
+      fr: "Mettez-le en position latérale de sécurité : son bras le plus proche de vous à angle droit, sa main opposée contre sa joue, pliez sa jambe opposée, puis tournez-le vers vous sur le côté."
+      ar: "ضعه في وضعية الإفاقة الجانبية: ذراعه القريبة منك بزاوية قائمة، ويده الأخرى على خده، واثنِ ساقه البعيدة، ثم أدِره نحوك على جنبه."
+      darija: "دورو على جنبو: اليد اللي قريبة ليك حطها معوجة بحال زاوية، اليد الأخرى حطها تحت خدو، طوي ليه الرجل البعيدة، ومن بعد قلبو عندك على جنبو."
+    suite:
+      fait: surveiller
+
+  surveiller:
+    type: fin
+    texte:
+      fr: "Appelez le 141 ou le 15 si ce n'est pas fait. Restez avec lui et vérifiez sa respiration régulièrement. S'il ne respire plus normalement, dites-le-moi tout de suite."
+      ar: "اتصل بالرقم 141 أو 15 إن لم تفعل بعد. ابقَ بجانبه وتحقق من تنفسه بانتظام. إذا توقف عن التنفس بشكل طبيعي فأخبرني فورا."
+      darija: "عيط ل141 ولا 15 إلا مازال ما عيطتي. بقا حداه وشوف النفس ديالو كل شوية. إلا ما بقاش كيتنفس عادي قولها ليا دغيا."

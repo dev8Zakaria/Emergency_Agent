@@ -1,0 +1,54 @@
+# Textes fixes de l'interface (hors fiches de protocole). Traductions à relire.
+
+numeros_urgence:
+  - numero: "141"
+    nom:
+      fr: "SAMU"
+      ar: "الإسعاف الطبي (SAMU)"
+      darija: "لابيلانس (SAMU)"
+  - numero: "15"
+    nom:
+      fr: "Protection civile / Pompiers"
+      ar: "الوقاية المدنية"
+      darija: "الوقاية المدنية / البومبية"
+  - numero: "112"
+    nom:
+      fr: "Urgence depuis un mobile"
+      ar: "رقم الطوارئ من الهاتف المحمول"
+      darija: "رقم الطوارئ من التيليفون"
+
+messages:
+  accueil:
+    fr: "Appelez le 141 ou le 15 maintenant et mettez le haut-parleur : je vous guide pendant l'appel. Que se passe-t-il ?"
+    ar: "اتصل الآن بالرقم 141 أو 15 وشغّل مكبر الصوت، وسأرشدك أثناء المكالمة. ماذا يحدث؟"
+    darija: "عيط دابا ل141 ولا 15 وحل السبيكر، وأنا نوجهك وانت كتهضر معاهم. شنو واقع؟"
+  clarifier_scenario:
+    fr: "Je n'ai pas compris. Choisissez la situation ci-dessous, ou décrivez-la en quelques mots."
+    ar: "لم أفهم. اختر الحالة أدناه، أو صفها ببضع كلمات."
+    darija: "ما فهمتش. ختار الحالة اللي تحت، ولا وصفها بشي كلمات."
+  clarifier_reponse:
+    fr: "Je n'ai pas compris. Répondez avec un des boutons."
+    ar: "لم أفهم. أجب باستعمال أحد الأزرار."
+    darija: "ما فهمتش. جاوب بواحد من البوطونات."
+  bascule:
+    fr: "La situation a changé : {titre}."
+    ar: "تغيرت الحالة: {titre}."
+    darija: "الحالة تبدلات: {titre}."
+
+boutons:
+  oui:
+    fr: "Oui"
+    ar: "نعم"
+    darija: "إيه"
+  non:
+    fr: "Non"
+    ar: "لا"
+    darija: "لا"
+  ne_sait_pas:
+    fr: "Je ne sais pas"
+    ar: "لا أعرف"
+    darija: "ما عرفتش"
+  fait:
+    fr: "C'est fait"
+    ar: "تمّ"
+    darija: "ديرتها"

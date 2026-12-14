@@ -1,0 +1,137 @@
+{"tache": "scenario", "langue": "fr", "texte": "il est tombé et il respire plus", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "fr", "texte": "mon père ne respire pas aidez moi", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "fr", "texte": "je crois que son cœur s'est arrêté", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "fr", "texte": "elle a fait un arrêt cardiaque dans la rue", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "fr", "texte": "il respire pas du tout et il bouge pas", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "darija", "texte": "عافاك عتقني بابا ما بقاش كيتنفس", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "darija", "texte": "طاح وما كيتنفسش", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "darija", "texte": "القلب ديالو وقف", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "darija", "texte": "خويا وقف ليه القلب", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "arabizi", "texte": "3afak bba ma b9ach kaytnfs", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "arabizi", "texte": "ta7 o makaytnfsch", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "arabizi", "texte": "l9alb dyalo w9ef", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "ar", "texte": "والدي لا يتنفس", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "ar", "texte": "أعتقد أنه أصيب بسكتة قلبية", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "ar", "texte": "توقف عن التنفس فجأة", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "fr", "texte": "mon fils s'étouffe avec un bonbon", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "fr", "texte": "il a avalé de travers il devient tout rouge", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "fr", "texte": "elle a un morceau de viande coincé dans la gorge", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "fr", "texte": "il arrive pas à respirer il a mangé trop vite", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "fr", "texte": "fausse route avec une arête de poisson", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "darija", "texte": "ولدي تخنق بالماكلة", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "darija", "texte": "شي حاجة حصلات ليه فالحلق", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "darija", "texte": "شرق بالما وما قادرش يتنفس", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "arabizi", "texte": "weldi t5ne9 b chi 7aja", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "arabizi", "texte": "7aslat lih l3dma f 7al9o", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "arabizi", "texte": "bnti kat5ne9 b bonbon", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "ar", "texte": "طفلي يختنق", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "ar", "texte": "علقت قطعة طعام في حلقه", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "ar", "texte": "ابتلع شيئا وهو يختنق", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "fr", "texte": "il s'est coupé la main et ça saigne beaucoup", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "fr", "texte": "il y a du sang partout il a été poignardé", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "fr", "texte": "elle perd beaucoup de sang de la jambe", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "fr", "texte": "accident de moto grosse plaie au bras", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "darija", "texte": "تجرح بالموس والدم ما بغاش يحبس", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "darija", "texte": "كيسيل ليه الدم بزاف", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "darija", "texte": "ضربوه بجنوي وكينزف", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "arabizi", "texte": "tjre7 b lmous o ddem kaysil", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "arabizi", "texte": "kaynzf bzaf", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "arabizi", "texte": "3ndo jer7 kbir f rjlo", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "ar", "texte": "ينزف بشدة من ذراعه", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "ar", "texte": "هناك نزيف قوي", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "ar", "texte": "جرح عميق في الرأس", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "fr", "texte": "il s'est brûlé avec de l'eau bouillante", "attendu": "brulure"}
+{"tache": "scenario", "langue": "fr", "texte": "ma fille a renversé la casserole d'huile chaude sur son bras", "attendu": "brulure"}
+{"tache": "scenario", "langue": "fr", "texte": "brûlure au visage avec le gaz", "attendu": "brulure"}
+{"tache": "scenario", "langue": "fr", "texte": "ses vêtements ont pris feu", "attendu": "brulure"}
+{"tache": "scenario", "langue": "darija", "texte": "تحرقات بالما سخون", "attendu": "brulure"}
+{"tache": "scenario", "langue": "darija", "texte": "طاح عليه الزيت سخون", "attendu": "brulure"}
+{"tache": "scenario", "langue": "darija", "texte": "شعلات فيه العافية", "attendu": "brulure"}
+{"tache": "scenario", "langue": "arabizi", "texte": "t7r9 b lma s5oun", "attendu": "brulure"}
+{"tache": "scenario", "langue": "arabizi", "texte": "t7r9at b zit", "attendu": "brulure"}
+{"tache": "scenario", "langue": "arabizi", "texte": "chel3at fih l3afya", "attendu": "brulure"}
+{"tache": "scenario", "langue": "ar", "texte": "احترق بالماء المغلي", "attendu": "brulure"}
+{"tache": "scenario", "langue": "ar", "texte": "حروق في يده", "attendu": "brulure"}
+{"tache": "scenario", "langue": "ar", "texte": "انسكب عليه زيت ساخن", "attendu": "brulure"}
+{"tache": "scenario", "langue": "fr", "texte": "il s'est évanoui d'un coup", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "fr", "texte": "elle ne répond plus quand je lui parle", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "fr", "texte": "il est par terre il réagit pas mais il respire", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "fr", "texte": "mon grand-père a perdu connaissance", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "darija", "texte": "سخف ليه وطاح", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "darija", "texte": "ما كيجاوبش ملي كنهضر معاه", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "darija", "texte": "طاح فالأرض وما فايقش", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "arabizi", "texte": "s5ef lih f la rue", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "arabizi", "texte": "ma kayjawbch o ma kayt7rkch", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "arabizi", "texte": "ta7 o ma fay9ch", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "ar", "texte": "فقد الوعي فجأة", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "ar", "texte": "إنه مغمى عليه", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "ar", "texte": "لا يستجيب عندما أكلمه", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "fr", "texte": "sa bouche est de travers et il parle bizarrement", "attendu": "avc"}
+{"tache": "scenario", "langue": "fr", "texte": "elle n'arrive plus à bouger le bras droit", "attendu": "avc"}
+{"tache": "scenario", "langue": "fr", "texte": "je pense que c'est un AVC", "attendu": "avc"}
+{"tache": "scenario", "langue": "fr", "texte": "il a la moitié du visage paralysée", "attendu": "avc"}
+{"tache": "scenario", "langue": "darija", "texte": "فمو تعوج وما بقاش كيهضر مزيان", "attendu": "avc"}
+{"tache": "scenario", "langue": "darija", "texte": "جاتو جلطة", "attendu": "avc"}
+{"tache": "scenario", "langue": "darija", "texte": "يدو اليمنى ما بقاتش كتتحرك", "attendu": "avc"}
+{"tache": "scenario", "langue": "arabizi", "texte": "fommo t3waj", "attendu": "avc"}
+{"tache": "scenario", "langue": "arabizi", "texte": "ma b9ach kayhder mzyan", "attendu": "avc"}
+{"tache": "scenario", "langue": "arabizi", "texte": "jato jalta", "attendu": "avc"}
+{"tache": "scenario", "langue": "ar", "texte": "أعتقد أنها سكتة دماغية", "attendu": "avc"}
+{"tache": "scenario", "langue": "ar", "texte": "لا يستطيع تحريك ذراعه", "attendu": "avc"}
+{"tache": "scenario", "langue": "ar", "texte": "وجهه مائل ولا يستطيع الكلام", "attendu": "avc"}
+{"tache": "scenario", "langue": "fr", "texte": "bonjour", "attendu": null}
+{"tache": "scenario", "langue": "fr", "texte": "aidez moi vite", "attendu": null}
+{"tache": "scenario", "langue": "fr", "texte": "il y a eu un accident c'est grave", "attendu": null}
+{"tache": "scenario", "langue": "darija", "texte": "عاونوني عافاكم", "attendu": null}
+{"tache": "scenario", "langue": "darija", "texte": "واش كاين شي واحد", "attendu": null}
+{"tache": "scenario", "langue": "arabizi", "texte": "3awnouni", "attendu": null}
+{"tache": "scenario", "langue": "arabizi", "texte": "salam wach kayn chi wa7ed", "attendu": null}
+{"tache": "scenario", "langue": "ar", "texte": "أرجوكم ساعدوني", "attendu": null}
+{"tache": "reponse", "langue": "fr", "texte": "oui", "attendu": "oui"}
+{"tache": "reponse", "langue": "fr", "texte": "ouii il respire", "attendu": "oui"}
+{"tache": "reponse", "langue": "fr", "texte": "oui oui", "attendu": "oui"}
+{"tache": "reponse", "langue": "fr", "texte": "ouais il réagit", "attendu": "oui"}
+{"tache": "reponse", "langue": "darija", "texte": "ايه", "attendu": "oui"}
+{"tache": "reponse", "langue": "darija", "texte": "إيه كيتنفس", "attendu": "oui"}
+{"tache": "reponse", "langue": "darija", "texte": "واه", "attendu": "oui"}
+{"tache": "reponse", "langue": "arabizi", "texte": "ih", "attendu": "oui"}
+{"tache": "reponse", "langue": "arabizi", "texte": "wah kaytnfs", "attendu": "oui"}
+{"tache": "reponse", "langue": "ar", "texte": "نعم", "attendu": "oui"}
+{"tache": "reponse", "langue": "ar", "texte": "نعم يتنفس", "attendu": "oui"}
+{"tache": "reponse", "langue": "fr", "texte": "il respire", "attendu": "oui"}
+{"tache": "reponse", "langue": "fr", "texte": "non", "attendu": "non"}
+{"tache": "reponse", "langue": "fr", "texte": "non il respire pas", "attendu": "non"}
+{"tache": "reponse", "langue": "fr", "texte": "nn", "attendu": "non"}
+{"tache": "reponse", "langue": "fr", "texte": "pas du tout", "attendu": "non"}
+{"tache": "reponse", "langue": "darija", "texte": "لا", "attendu": "non"}
+{"tache": "reponse", "langue": "darija", "texte": "لا ما كيتنفسش", "attendu": "non"}
+{"tache": "reponse", "langue": "darija", "texte": "ماشي", "attendu": "non"}
+{"tache": "reponse", "langue": "arabizi", "texte": "la", "attendu": "non"}
+{"tache": "reponse", "langue": "arabizi", "texte": "lala ma kaytnfsch", "attendu": "non"}
+{"tache": "reponse", "langue": "arabizi", "texte": "walo", "attendu": "non"}
+{"tache": "reponse", "langue": "ar", "texte": "لا يتنفس", "attendu": "non"}
+{"tache": "reponse", "langue": "fr", "texte": "il réagit pas", "attendu": "non"}
+{"tache": "reponse", "langue": "fr", "texte": "je sais pas", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "fr", "texte": "jsp", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "fr", "texte": "aucune idée", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "fr", "texte": "je ne sais pas trop", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "darija", "texte": "ما عرفتش", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "darija", "texte": "معرفتش", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "arabizi", "texte": "ma 3reftch", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "arabizi", "texte": "m3reftch", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "ar", "texte": "لا أعرف", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "ar", "texte": "لا أدري", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "fr", "texte": "pas sûr", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "arabizi", "texte": "ma 3arfch", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "fr", "texte": "c'est fait", "attendu": "fait"}
+{"tache": "reponse", "langue": "fr", "texte": "ok", "attendu": "fait"}
+{"tache": "reponse", "langue": "fr", "texte": "voilà", "attendu": "fait"}
+{"tache": "reponse", "langue": "fr", "texte": "d'accord c'est bon", "attendu": "fait"}
+{"tache": "reponse", "langue": "darija", "texte": "ديرتها", "attendu": "fait"}
+{"tache": "reponse", "langue": "darija", "texte": "صافي", "attendu": "fait"}
+{"tache": "reponse", "langue": "darija", "texte": "واخا", "attendu": "fait"}
+{"tache": "reponse", "langue": "arabizi", "texte": "safi", "attendu": "fait"}
+{"tache": "reponse", "langue": "arabizi", "texte": "wakha", "attendu": "fait"}
+{"tache": "reponse", "langue": "arabizi", "texte": "dertha", "attendu": "fait"}
+{"tache": "reponse", "langue": "ar", "texte": "تم", "attendu": "fait"}
+{"tache": "reponse", "langue": "fr", "texte": "fini", "attendu": "fait"}
