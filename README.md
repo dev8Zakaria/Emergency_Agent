@@ -4,9 +4,7 @@ Application qui guide un témoin non formé, pas à pas, pendant une urgence vit
 (français, arabe standard, darija). Les consignes sont lues **mot pour mot** dans des fiches
 de protocole ; aucun modèle d'IA ne les rédige.
 
-> ⚠️ **Sprint 1 — contenu en brouillon.** Les 6 fiches (`statut: brouillon`) et leurs traductions
-> doivent être vérifiées contre les sources officielles et relues par un locuteur natif avant
-> toute démonstration publique. Ne pas utiliser en situation réelle.
+
 
 ## Ce qui fonctionne (sprint 1)
 
