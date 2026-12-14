@@ -4,6 +4,10 @@ Application qui guide un témoin non formé, pas à pas, pendant une urgence vit
 (français, arabe standard, darija). Les consignes sont lues **mot pour mot** dans des fiches
 de protocole ; aucun modèle d'IA ne les rédige.
 
+## Équipe
+
+Assadiki Zakaria · Aourarh Youssef · Abbou Mohamed
+
 
 
 ## Ce qui fonctionne (sprint 1)
