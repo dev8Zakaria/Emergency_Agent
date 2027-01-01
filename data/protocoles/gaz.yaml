@@ -1,0 +1,63 @@
+# BROUILLON — à vérifier contre la source officielle et à faire relire
+# (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
+id: gaz
+version: '0.1'
+statut: brouillon
+priorite: 3
+titre:
+  fr: Intoxication au gaz
+  ar: اختناق بالغاز
+  darija: الغاز
+description: 'gaz, fumée ou monoxyde de carbone : chauffe-eau, chauffage, brasero, gaz butane ; maux de tête, malaise ou évanouissement dans une pièce fermée'
+sources:
+- nom: St John Ambulance — First aid advice
+  url: https://www.sja.org.uk/first-aid-advice/
+remarque: Monoxyde de carbone (chauffe-eau, brasero, butane). Ne pas se mettre en danger.
+debut: sortir
+etapes:
+  sortir:
+    type: consigne
+    pictogramme: air
+    texte:
+      fr: Sortez-le tout de suite à l'air libre, sans rester dans la pièce. Ouvrez portes et fenêtres. Ne touchez ni interrupteur ni flamme.
+      ar: أخرجه فورا إلى الهواء الطلق دون أن تبقى في الغرفة. افتح الأبواب والنوافذ. لا تلمس أي زر كهربائي ولا لهب.
+      darija: خرجو دغيا للهوا برا، وما تبقاش فالبيت. حل البيبان والشراجم. ما تقيس لا بوطونة ديال الضو لا العافية.
+    geste:
+      fr: Sorti à l'air libre
+      ar: أُخرج إلى الهواء الطلق
+      darija: تخرج للهوا
+    boutons:
+      fait:
+        fr: Il est dehors
+        ar: إنه في الخارج
+        darija: راه برا
+    suite:
+      fait: appel
+  appel:
+    type: consigne
+    pictogramme: appel
+    texte:
+      fr: Dehors, appelez le 15 ou le 141. Dites « intoxication au gaz » et combien de personnes sont touchées.
+      ar: في الخارج، اتصل بالرقم 15 أو 141. قل «اختناق بالغاز» واذكر عدد المصابين.
+      darija: وانت برا، عيط ل15 ولا 141. قول ليهم «تخنقو بالغاز» وشحال من واحد.
+    geste:
+      fr: Secours appelés
+      ar: تم الاتصال بالإسعاف
+      darija: تعيط للإسعاف
+    appel: true
+    suite:
+      fait: fin
+  fin:
+    type: fin
+    pictogramme: rester
+    texte:
+      fr: 'Restez tous dehors, même si ça va mieux : chaque personne exposée doit voir un médecin. S''il s''endort ou ne répond plus, touchez le bouton rouge.'
+      ar: ابقوا جميعا في الخارج حتى إن تحسنت الحال، فكل من تعرض للغاز يجب أن يراه طبيب. إذا نام أو لم يعد يجيب، فالمس الزر الأحمر.
+      darija: بقاو كاملين برا واخا تحسن الحال، كل واحد شم الغاز خاصو يشوفو طبيب. إلا نعس ولا ما بقاش كيجاوب، ورك على البوطونة الحمرا.
+    boutons:
+      aggravation:
+        fr: Il ne répond plus
+        ar: لم يعد يجيب
+        darija: ما بقاش كيجاوب
+    suite:
+      aggravation: protocole:inconscience:liberer_voies

@@ -1,81 +1,91 @@
 # BROUILLON — à vérifier contre la source officielle et à faire relire
 # (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
 id: hemorragie
-version: "0.1"
+version: "0.2"
 statut: brouillon
-priorite: 2
+priorite: 6
 titre:
   fr: "Hémorragie externe"
   ar: "نزيف خارجي"
   darija: "النزيف"
+description: "la victime saigne beaucoup"
+urgence_vitale: true
 sources:
-  - nom: "ERC Guidelines 2021 — First Aid"
-    url: "https://cprguidelines.eu/"
+  - nom: "Resuscitation Council UK / ERC 2025"
+    url: "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines"
 remarque: "Saignement abondant visible. Le garrot n'est proposé qu'aux personnes qui savent le poser."
 debut: comprimer
 
 etapes:
   comprimer:
     type: consigne
+    pictogramme: comprimer
     texte:
       fr: "Appuyez fort et directement sur la plaie avec un tissu propre, ou avec votre main protégée par un sac plastique. Ne relâchez pas."
       ar: "اضغط بقوة مباشرة على الجرح بقطعة قماش نظيفة، أو بيدك بعد حمايتها بكيس بلاستيكي. لا تُرخِ الضغط."
       darija: "ضغط بجهد نيشان على الجرح بشي ثوب نقي، ولا بيدك ولكن حط عليها ميكة. ما تطلقش."
-    suite:
-      fait: allonger
-
-  allonger:
-    type: consigne
-    texte:
-      fr: "Allongez la victime au sol sans relâcher la pression."
-      ar: "مدّد المصاب على الأرض دون أن تُرخي الضغط."
-      darija: "نعس المجروح فالأرض بلا ما تطلق الضغط."
+    geste:
+      fr: "Compression de la plaie"
+      ar: "الضغط على الجرح"
+      darija: "الضغط على الجرحة"
     suite:
       fait: appeler
 
   appeler:
     type: consigne
+    pictogramme: appel
     texte:
-      fr: "Appelez ou faites appeler le 141 ou le 15 en haut-parleur, sans arrêter d'appuyer."
-      ar: "اتصل أو اطلب من أحدهم الاتصال بالرقم 141 أو 15 مع تشغيل مكبر الصوت، دون أن تتوقف عن الضغط."
-      darija: "عيط ولا خلي شي واحد يعيط ل141 ولا 15 بالسبيكر، وانت بقا ضاغط."
+      fr: "Allongez-le et gardez la pression. Faites appeler le 141 ou le 15, ou appelez vous-même avec le haut-parleur."
+      ar: "مدّده مع مواصلة الضغط. اطلب من أحدهم الاتصال بالرقم 141 أو 15، أو اتصل بنفسك مع تشغيل مكبر الصوت."
+      darija: "نعسو وبقا ضاغط. خلي شي واحد يعيط ل141 ولا 15، ولا عيط نتا بالسبيكر."
+    geste:
+      fr: "Secours appelés"
+      ar: "تم الاتصال بالإسعاف"
+      darija: "تعيط للإسعاف"
+    appel: true
     suite:
       fait: saigne_encore
 
   saigne_encore:
     type: question
+    pictogramme: sang
     texte:
       fr: "Le sang traverse-t-il encore le tissu malgré votre pression ?"
       ar: "هل ما زال الدم يخترق القماش رغم الضغط؟"
       darija: "واش الدم مازال كيدوز من الثوب واخا كتضغط؟"
+    boutons:
+      oui: {fr: "Oui, ça traverse", ar: "نعم، يخترق", darija: "إيه، مازال كيدوز"}
+      non: {fr: "Non, ça tient", ar: "لا، توقف", darija: "لا، حبس"}
+    bilan:
+      oui: {observation: {fr: "Le sang traversait le premier tissu", ar: "الدم اخترق القماش الأول", darija: "الدم داز من الثوب الأول"}}
+      non: {observation: {fr: "Saignement contenu par la pression", ar: "النزيف متوقف تحت الضغط", darija: "الدم حابس بالضغط"}}
     suite:
       oui: renforcer
-      non: surveiller
+      non: fin
       ne_sait_pas: renforcer
 
   renforcer:
     type: consigne
+    pictogramme: comprimer
     texte:
       fr: "Ajoutez un autre tissu par-dessus sans retirer le premier et appuyez encore plus fort. Si la plaie est sur un bras ou une jambe et que vous savez poser un garrot, posez-le au-dessus de la plaie et notez l'heure."
       ar: "أضف قطعة قماش أخرى فوق الأولى دون نزعها واضغط بقوة أكبر. إذا كان الجرح في الذراع أو الساق وكنت تعرف كيف تضع رباطا ضاغطا، فضعه فوق الجرح وسجّل الساعة."
       darija: "زيد ثوب آخر فوق الأول بلا ما تحيدو وضغط كثر. إلا كان الجرح فاليد ولا فالرجل وكتعرف تدير الگارو، ديرو فوق الجرح وكتب الساعة."
+    geste:
+      fr: "Deuxième tissu, pression renforcée"
+      ar: "قماش ثانٍ وضغط أقوى"
+      darija: "ثوب ثاني وضغط كثر"
     suite:
-      fait: surveiller
-
-  surveiller:
-    type: question
-    texte:
-      fr: "Est-ce qu'il vous répond quand vous lui parlez ?"
-      ar: "هل يجيبك عندما تكلمه؟"
-      darija: "واش كيجاوبك ملي كتهضر معاه؟"
-    suite:
-      oui: fin
-      non: "protocole:inconscience"
-      ne_sait_pas: "protocole:inconscience"
+      fait: fin
 
   fin:
     type: fin
+    pictogramme: rester
     texte:
-      fr: "Gardez la pression sans relâcher, couvrez-le pour qu'il n'ait pas froid et restez avec lui jusqu'à l'arrivée des secours."
-      ar: "حافظ على الضغط دون إرخاء، وغطّه حتى لا يشعر بالبرد، وابقَ بجانبه حتى وصول الإسعاف."
-      darija: "بقا ضاغط بلا ما تطلق، غطيه باش ما يبردش، وبقا حداه حتى توصل الإسعاف."
+      fr: "Gardez la pression jusqu'à l'arrivée des secours. Couvrez-le pour qu'il n'ait pas froid et continuez à lui parler."
+      ar: "حافظ على الضغط حتى وصول الإسعاف. غطّه حتى لا يشعر بالبرد وواصل الحديث معه."
+      darija: "بقا ضاغط حتى توصل الإسعاف. غطيه باش ما يبردش وبقا تهضر معاه."
+    boutons:
+      aggravation: {fr: "Il ne répond plus", ar: "لم يعد يجيب", darija: "ما بقاش كيجاوب"}
+    suite:
+      aggravation: "protocole:inconscience:liberer_voies"

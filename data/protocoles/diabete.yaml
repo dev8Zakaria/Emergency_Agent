@@ -1,0 +1,101 @@
+# BROUILLON — à vérifier contre la source officielle et à faire relire
+# (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
+id: diabete
+version: '0.1'
+statut: brouillon
+priorite: 19
+titre:
+  fr: Malaise du diabétique
+  ar: هبوط السكر
+  darija: طاح ليه السكر
+description: 'diabétique qui fait un malaise, hypoglycémie : tremble, transpire, confus, bizarre'
+sources:
+- nom: Resuscitation Council UK / ERC 2025
+  url: https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines
+remarque: Sucre par la bouche seulement si la personne peut avaler (15 à 20 g).
+debut: avaler
+etapes:
+  avaler:
+    type: question
+    pictogramme: verre
+    texte:
+      fr: Est-il assez réveillé pour avaler ?
+      ar: هل هو مستيقظ بما يكفي ليبتلع؟
+      darija: واش فايق بزاف باش يقدر يبلع؟
+    suite:
+      oui: sucre
+      non: rien
+      ne_sait_pas: rien
+  sucre:
+    type: question
+    pictogramme: sucre
+    texte:
+      fr: 'Donnez-lui vite du sucre : un verre de jus ou de soda non light, ou 4 morceaux de sucre. Attendez 15 minutes. Va-t-il mieux ?'
+      ar: 'أعطه السكر بسرعة: كأس عصير أو مشروب غازي غير خفيف، أو 4 قطع سكر. انتظر 15 دقيقة. هل تحسن؟'
+      darija: 'عطيه السكر دغيا: كاس ديال العصير ولا المونادا ماشي لايت، ولا 4 ديال القوالب ديال السكر. تسنا 15 دقيقة. واش تحسن؟'
+    geste:
+      fr: Sucre donné
+      ar: إعطاء السكر
+      darija: تعطا السكر
+    boutons:
+      oui:
+        fr: Oui, mieux
+        ar: نعم، أفضل
+        darija: إيه، حسن
+      non:
+        fr: Non, pas mieux
+        ar: لا، ليس أفضل
+        darija: لا، والو
+    suite:
+      oui: manger
+      non: appel
+  manger:
+    type: fin
+    pictogramme: verre
+    texte:
+      fr: Donnez-lui à manger, du pain ou des biscuits, et restez avec lui. S'il a un appareil, mesurez son sucre.
+      ar: أعطه شيئا يأكله، خبزا أو بسكويتا، وابقَ بجانبه. إذا كان لديه جهاز، فقس نسبة السكر.
+      darija: عطيه شي حاجة ياكلها، خبز ولا بيسكوي، وبقا حداه. إلا عندو الجهاز، قيس ليه السكر.
+    boutons:
+      aggravation: &id001
+        fr: Il s'est évanoui
+        ar: فقد الوعي
+        darija: سخف
+    suite:
+      aggravation: rien
+  appel:
+    type: consigne
+    pictogramme: appel
+    texte:
+      fr: Redonnez-lui du sucre s'il peut avaler, et appelez le 141 ou le 15. Dites « diabétique, malaise ».
+      ar: أعطه السكر مرة أخرى إذا كان يستطيع البلع، واتصل بالرقم 141 أو 15. قل «مريض سكري، وعكة».
+      darija: عاود عطيه السكر إلا كان قادر يبلع، وعيط ل141 ولا 15. قول ليهم «مريض بالسكر، طاح ليه السكر».
+    geste: &id002
+      fr: Secours appelés
+      ar: تم الاتصال بالإسعاف
+      darija: تعيط للإسعاف
+    appel: true
+    suite:
+      fait: attendre
+  attendre:
+    type: fin
+    pictogramme: rester
+    texte:
+      fr: Restez avec lui jusqu'à l'arrivée des secours. Ne lui donnez pas d'insuline.
+      ar: ابقَ بجانبه حتى وصول الإسعاف. لا تعطه الأنسولين.
+      darija: بقا حداه حتى توصل الإسعاف. ما تعطيهش الأنسولين.
+    boutons:
+      aggravation: *id001
+    suite:
+      aggravation: rien
+  rien:
+    type: consigne
+    pictogramme: appel
+    texte:
+      fr: Ne lui mettez rien dans la bouche. Appelez le 141 ou le 15 maintenant et dites « diabétique, malaise ».
+      ar: لا تضع أي شيء في فمه. اتصل الآن بالرقم 141 أو 15 وقل «مريض سكري، وعكة».
+      darija: ما تدخل والو لفمو. عيط دابا ل141 ولا 15 وقول ليهم «مريض بالسكر، طاح ليه السكر».
+    geste: *id002
+    appel: true
+    suite:
+      fait: protocole:inconscience:liberer_voies

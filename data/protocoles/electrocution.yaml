@@ -1,0 +1,116 @@
+# BROUILLON — à vérifier contre la source officielle et à faire relire
+# (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
+id: electrocution
+version: '0.1'
+statut: brouillon
+priorite: 2
+titre:
+  fr: Électrocution
+  ar: صعقة كهربائية
+  darija: الضو ضربو
+description: la victime a été électrocutée ou a touché un fil, une prise ou un appareil électrique
+sources:
+- nom: Resuscitation Council UK / ERC 2025
+  url: https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines
+- nom: St John Ambulance — First aid advice
+  url: https://www.sja.org.uk/first-aid-advice/
+remarque: Couper le courant avant tout contact, même si la victime ne respire plus.
+debut: couper
+entree_sans_respiration: couper_vite
+bilan_escalade:
+  respiration: absente
+etapes:
+  couper:
+    type: consigne
+    pictogramme: eclair
+    texte: &id001
+      fr: Ne le touchez pas ! Coupez d'abord le courant au disjoncteur. Si un câble est tombé dehors, restez loin et appelez le 141.
+      ar: لا تلمسه! اقطع التيار الكهربائي أولا من القاطع. إذا سقط سلك في الخارج، فابقَ بعيدا واتصل بالرقم 141.
+      darija: ما تقيسوش! قطع الضو هو الأول من الديسجونكتور. إلا كان شي خيط طايح برا، بعد منو وعيط ل141.
+    geste:
+      fr: Courant coupé
+      ar: قطع التيار
+      darija: تقطع الضو
+    boutons:
+      fait: &id002
+        fr: Le courant est coupé
+        ar: تم قطع التيار
+        darija: الضو تقطع
+    suite:
+      fait: appel
+  appel:
+    type: consigne
+    pictogramme: appel
+    texte: &id003
+      fr: Appelez le 141 ou le 15 maintenant et mettez le haut-parleur. Allongez-le sur le dos.
+      ar: اتصل الآن بالرقم 141 أو 15 وشغّل مكبر الصوت. مدّده على ظهره.
+      darija: عيط دابا ل141 ولا 15 وحل السبيكر. نعسو على ظهرو.
+    geste: &id004
+      fr: Secours appelés
+      ar: تم الاتصال بالإسعاف
+      darija: تعيط للإسعاف
+    appel: true
+    suite:
+      fait: verifier
+  verifier:
+    type: question
+    pictogramme: respiration
+    texte:
+      fr: Secouez ses épaules et regardez sa poitrine, 10 secondes au maximum. Bouge-t-il ou respire-t-il normalement ? Des hoquets ou un ronflement, ce n'est pas respirer.
+      ar: هزّ كتفيه وراقب صدره، 10 ثوانٍ على الأكثر. هل يتحرك أو يتنفس بشكل طبيعي؟ الشهقات أو الشخير ليست تنفسا.
+      darija: حرك ليه كتافو وشوف صدرو، 10 ثواني ماشي كثر. واش كيتحرك ولا كيتنفس عادي؟ الشهقات ولا الشخير ماشي تنفس.
+    boutons:
+      oui:
+        fr: Oui, il bouge ou respire
+        ar: نعم، يتحرك أو يتنفس
+        darija: إيه، كيتحرك ولا كيتنفس
+      non:
+        fr: Non, rien
+        ar: لا، لا شيء
+        darija: لا، والو
+    bilan:
+      oui:
+        respiration: normale
+      non:
+        conscience: absente
+        respiration: absente
+      ne_sait_pas:
+        respiration: inconnue
+    suite:
+      oui: surveiller
+      non: protocole:arret_cardiaque:compressions
+      ne_sait_pas: protocole:arret_cardiaque:compressions
+  couper_vite:
+    type: consigne
+    pictogramme: eclair
+    texte: *id001
+    geste:
+      fr: Courant coupé
+      ar: قطع التيار
+      darija: تقطع الضو
+    boutons:
+      fait: *id002
+    suite:
+      fait: appel_vite
+  appel_vite:
+    type: consigne
+    pictogramme: appel
+    texte: *id003
+    geste: *id004
+    appel: true
+    suite:
+      fait: protocole:arret_cardiaque:compressions
+  surveiller:
+    type: fin
+    pictogramme: rester
+    texte:
+      fr: 'Refroidissez ses brûlures sous l''eau et restez avec lui. Même s''il se sent bien, il doit aller à l''hôpital : le courant peut toucher le cœur.'
+      ar: برّد حروقه بالماء وابقَ بجانبه. حتى إن شعر بأنه بخير، يجب أن يذهب إلى المستشفى، فالتيار قد يصيب القلب.
+      darija: برد ليه الحريق بالما وبقا حداه. واخا يحس براسو مزيان، خاصو يمشي للسبيطار، حيت الضو يقدر يضر القلب.
+    boutons:
+      aggravation:
+        fr: Il ne respire plus
+        ar: لم يعد يتنفس
+        darija: ما بقاش كيتنفس
+    suite:
+      aggravation: protocole:arret_cardiaque:compressions

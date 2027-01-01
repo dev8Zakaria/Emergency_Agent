@@ -1,70 +1,93 @@
 # BROUILLON — à vérifier contre la source officielle et à faire relire
 # (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
 id: inconscience
-version: "0.1"
+version: "0.2"
 statut: brouillon
-priorite: 3
+priorite: 7
 titre:
   fr: "Personne inconsciente"
   ar: "شخص فاقد للوعي"
   darija: "شي واحد مسخوف"
+description: "la victime est évanouie ou ne réagit plus, et le message ne dit pas qu'elle ne respire plus"
+urgence_vitale: true
 sources:
-  - nom: "ERC Guidelines 2021 — Basic Life Support / First Aid"
-    url: "https://cprguidelines.eu/"
-remarque: "Victime qui ne réagit pas mais respire normalement : position latérale de sécurité."
-debut: verifier_conscience
+  - nom: "Resuscitation Council UK / ERC 2025"
+    url: "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines"
+remarque: "On sait déjà que la personne ne réagit pas : on ne le demande pas. Appel d'abord, puis la respiration."
+debut: appeler
+bilan_escalade: {conscience: absente}
 
 etapes:
-  verifier_conscience:
-    type: question
+  appeler:
+    type: consigne
+    pictogramme: appel
     texte:
-      fr: "Parlez-lui fort et secouez doucement ses épaules. Est-ce qu'il réagit ?"
-      ar: "كلّمه بصوت عالٍ وهزّ كتفيه برفق. هل يستجيب؟"
-      darija: "هضر معاه بصوت عالي وحرك ليه كتافو بشوية. واش كيجاوب ولا كيتحرك؟"
+      fr: "Appelez le 141 ou le 15 maintenant, mettez le haut-parleur et posez le téléphone à côté de vous."
+      ar: "اتصل الآن بالرقم 141 أو 15 وشغّل مكبر الصوت وضع الهاتف بجانبك."
+      darija: "عيط دابا ل141 ولا 15، حل السبيكر وحط التيليفون حداك."
+    geste:
+      fr: "Secours appelés"
+      ar: "تم الاتصال بالإسعاف"
+      darija: "تعيط للإسعاف"
+    appel: true
     suite:
-      oui: conscient
-      non: liberer_voies
-      ne_sait_pas: liberer_voies
-
-  conscient:
-    type: fin
-    texte:
-      fr: "Il réagit. Laissez-le dans la position où il se sent bien, couvrez-le et restez avec lui. Appelez le 141 ou le 15 pour demander conseil. S'il perd connaissance, dites-le-moi."
-      ar: "إنه يستجيب. اتركه في الوضعية المريحة له، وغطّه وابقَ بجانبه. اتصل بالرقم 141 أو 15 لطلب النصيحة. إذا فقد وعيه فأخبرني."
-      darija: "راه كيجاوب. خليه فالجلسة اللي مرتاح فيها، غطيه وبقا حداه. عيط ل141 ولا 15 وسولهم. إلا سخف قولها ليا."
+      fait: liberer_voies
 
   liberer_voies:
     type: consigne
+    pictogramme: tete
     texte:
       fr: "Allongez-le sur le dos. Basculez doucement sa tête en arrière en soulevant son menton."
       ar: "مدّده على ظهره. أمِل رأسه إلى الخلف برفق مع رفع ذقنه."
       darija: "نعسو على ظهرو. ميل راسو اللور بشوية وهز ليه الدقن."
+    geste:
+      fr: "Tête basculée en arrière, menton soulevé"
+      ar: "إمالة الرأس إلى الخلف ورفع الذقن"
+      darija: "الراس مايل اللور والدقن مهزوز"
     suite:
       fait: verifier_respiration
 
   verifier_respiration:
     type: question
+    pictogramme: respiration
     texte:
-      fr: "Regardez sa poitrine et écoutez sa respiration pendant 10 secondes au maximum. Respire-t-il normalement ?"
-      ar: "راقب صدره واستمع إلى تنفسه لمدة 10 ثوانٍ على الأكثر. هل يتنفس بشكل طبيعي؟"
-      darija: "شوف صدرو واش كيطلع وكيهبط وتسمع للنفس ديالو، 10 ثواني ماشي كثر. واش كيتنفس عادي؟"
+      fr: "Regardez sa poitrine, 10 secondes au maximum. Respire-t-il normalement ? Des hoquets ou un ronflement, ce n'est pas respirer."
+      ar: "راقب صدره، 10 ثوانٍ على الأكثر. هل يتنفس بشكل طبيعي؟ الشهقات أو الشخير ليست تنفسا."
+      darija: "شوف صدرو، 10 ثواني ماشي كثر. واش كيتنفس عادي؟ الشهقات ولا الشخير ماشي تنفس."
+    boutons:
+      oui: {fr: "Il respire", ar: "يتنفس", darija: "كيتنفس"}
+      non: {fr: "Non, ou mal", ar: "لا، أو بصعوبة", darija: "لا، ولا بزز"}
+    bilan:
+      oui: {respiration: normale}
+      non: {respiration: absente}
+      ne_sait_pas: {respiration: inconnue}
     suite:
       oui: pls
-      non: "protocole:arret_cardiaque:appel_secours"
-      ne_sait_pas: "protocole:arret_cardiaque:appel_secours"
+      non: "protocole:arret_cardiaque:compressions"
+      ne_sait_pas: "protocole:arret_cardiaque:compressions"
 
   pls:
     type: consigne
+    pictogramme: pls
     texte:
-      fr: "Mettez-le en position latérale de sécurité : son bras le plus proche de vous à angle droit, sa main opposée contre sa joue, pliez sa jambe opposée, puis tournez-le vers vous sur le côté."
-      ar: "ضعه في وضعية الإفاقة الجانبية: ذراعه القريبة منك بزاوية قائمة، ويده الأخرى على خده، واثنِ ساقه البعيدة، ثم أدِره نحوك على جنبه."
-      darija: "دورو على جنبو: اليد اللي قريبة ليك حطها معوجة بحال زاوية، اليد الأخرى حطها تحت خدو، طوي ليه الرجل البعيدة، ومن بعد قلبو عندك على جنبو."
+      fr: "Tournez-le sur le côté : son bras proche de vous à angle droit, son autre main contre sa joue, pliez sa jambe éloignée et tirez-la vers vous. Après un choc violent, ne le bougez pas."
+      ar: "أدِره على جنبه: ذراعه القريبة منك بزاوية قائمة، ويده الأخرى على خده، واثنِ ساقه البعيدة واسحبها نحوك. بعد حادث عنيف، لا تحركه."
+      darija: "قلبو على جنبو: اليد القريبة ليك حطها معوجة بحال زاوية، اليد الأخرى تحت خدو، طوي ليه الرجل البعيدة وجرها عندك. إلا كانت كسيدة ولا طيحة قاصحة، ما تحركوش."
+    geste:
+      fr: "Position latérale de sécurité"
+      ar: "وضعية الإفاقة الجانبية"
+      darija: "تحط على جنبو"
     suite:
       fait: surveiller
 
   surveiller:
     type: fin
+    pictogramme: pls
     texte:
-      fr: "Appelez le 141 ou le 15 si ce n'est pas fait. Restez avec lui et vérifiez sa respiration régulièrement. S'il ne respire plus normalement, dites-le-moi tout de suite."
-      ar: "اتصل بالرقم 141 أو 15 إن لم تفعل بعد. ابقَ بجانبه وتحقق من تنفسه بانتظام. إذا توقف عن التنفس بشكل طبيعي فأخبرني فورا."
-      darija: "عيط ل141 ولا 15 إلا مازال ما عيطتي. بقا حداه وشوف النفس ديالو كل شوية. إلا ما بقاش كيتنفس عادي قولها ليا دغيا."
+      fr: "Restez avec lui et regardez sa poitrine toutes les minutes jusqu'à l'arrivée des secours."
+      ar: "ابقَ بجانبه وراقب صدره كل دقيقة حتى وصول الإسعاف."
+      darija: "بقا حداه وشوف صدرو كل دقيقة حتى توصل الإسعاف."
+    boutons:
+      aggravation: {fr: "Il ne respire plus", ar: "لم يعد يتنفس", darija: "ما بقاش كيتنفس"}
+    suite:
+      aggravation: "protocole:arret_cardiaque:compressions"

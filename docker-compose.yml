@@ -1,7 +1,9 @@
 services:
-  # Seul service exposé à l'extérieur : HTTPS automatique et reverse proxy vers l'API.
+  # Seul service exposé à l'extérieur : application web, audios et reverse proxy vers l'API.
   caddy:
-    image: caddy:2
+    build:
+      context: .
+      dockerfile: web/Dockerfile
     ports:
       - "80:80"
       - "443:443"
@@ -9,6 +11,7 @@ services:
       SITE_ADDRESS: ${SITE_ADDRESS:-:80}
     volumes:
       - ./caddy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./data/audio:/audio:ro
       - caddy_data:/data
       - caddy_config:/config
     depends_on:
@@ -23,13 +26,18 @@ services:
         required: false
     environment:
       DATA_DIR: /data
+      QDRANT_URL: http://qdrant:6333
+      BASE_SESSIONS: /sessions/sessions.db
     volumes:
       - ./data:/data:ro
+      - sessions:/sessions
+    depends_on:
+      - qdrant
     expose:
       - "8000"
     restart: unless-stopped
 
-  # Base vectorielle (utilisée à partir du sprint 2 pour la couche embeddings).
+  # Base vectorielle : phrases d'exemple de la couche 2 de compréhension.
   qdrant:
     image: qdrant/qdrant:latest
     volumes:
@@ -40,6 +48,7 @@ services:
 
   # Tests automatisés (non démarré par « docker compose up ») :
   #   docker compose run --rm tests
+  # Sans clé d'API : les tests n'appellent jamais Gemini ni Nominatim.
   tests:
     build:
       context: ./api
@@ -51,7 +60,30 @@ services:
       - ./api:/app
       - ./data:/data:ro
 
+  # Génération des fichiers audio (non démarré par « docker compose up ») :
+  #   docker compose run --rm audio
+  audio:
+    build:
+      context: ./api
+      target: test
+    profiles: ["outils"]
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATA_DIR: /data
+    volumes:
+      - ./data:/data
+    entrypoint: ["python", "-m", "app.generer_audio"]
+
+  # Vecteurs des phrases d'exemple, après modification de data/exemples/exemples.jsonl :
+  #   docker compose run --rm vecteurs
+  vecteurs:
+    extends: audio
+    entrypoint: ["python", "-m", "app.vectoriser"]
+
 volumes:
+  sessions:
   caddy_data:
   caddy_config:
   qdrant_data:

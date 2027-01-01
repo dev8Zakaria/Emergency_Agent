@@ -1,0 +1,197 @@
+# BROUILLON — à vérifier contre la source officielle et à faire relire
+# (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
+id: bebe
+version: '0.1'
+statut: brouillon
+priorite: 4
+titre:
+  fr: Bébé qui s'étouffe
+  ar: رضيع يختنق
+  darija: تربية كتخنق
+description: bébé de moins d'un an (nourrisson) qui s'étouffe ou ne respire plus
+sources:
+- nom: Resuscitation Council UK / ERC 2025
+  url: https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines
+remarque: 'Nourrisson de moins d''un an : tapes dans le dos, poussées thoraciques, puis 5 insufflations et massage à deux pouces.'
+debut: pleure
+entree_sans_respiration: appel_vite
+bilan_escalade:
+  respiration: absente
+etapes:
+  pleure:
+    type: question
+    pictogramme: bebe
+    texte:
+      fr: Est-ce qu'il pleure ou tousse fort ?
+      ar: هل يبكي أو يسعل بقوة؟
+      darija: واش كيبكي ولا كيكح بجهد؟
+    boutons:
+      oui:
+        fr: Oui, il tousse
+        ar: نعم، يسعل
+        darija: إيه، كيكح
+      non:
+        fr: Non, plus un son
+        ar: لا، لا يصدر صوتا
+        darija: لا، ما كيخرج حتى صوت
+    bilan:
+      oui:
+        respiration: difficile
+      non:
+        respiration: bloquee
+    suite:
+      oui: laisser
+      non: tapes
+      ne_sait_pas: tapes
+  laisser:
+    type: question
+    pictogramme: bebe
+    texte:
+      fr: Laissez-le tousser et restez à côté. Ne mettez pas vos doigts dans sa bouche.
+      ar: اتركه يسعل وابقَ بجانبه. لا تُدخل أصابعك في فمه.
+      darija: خليه يكح وبقا حداه. ما تدخلش صبعانك لفمو.
+    boutons:
+      oui: &id001
+        fr: C'est sorti
+        ar: خرج
+        darija: خرجات
+      non:
+        fr: Il n'arrive plus à tousser
+        ar: لم يعد يستطيع السعال
+        darija: ما بقاش قادر يكح
+    bilan: &id002
+      oui:
+        respiration: normale
+      non:
+        respiration: bloquee
+    suite:
+      oui: fin_ok
+      non: tapes
+  tapes:
+    type: question
+    pictogramme: bebe_dos
+    texte:
+      fr: Couchez-le à plat ventre sur votre avant-bras, la tête plus basse que le corps. Tenez bien sa tête. Donnez 5 tapes fermes entre les omoplates.
+      ar: ضعه على بطنه فوق ساعدك، ورأسه أخفض من جسمه. أمسك رأسه جيدا. وجّه 5 ضربات حازمة بين لوحي الكتف.
+      darija: نعسو على كرشو فوق دراعك، وراسو تحت من جسمو. شد ليه راسو مزيان. عطيه 5 ضربات قاصحين بين الكتافات.
+    geste:
+      fr: Tapes dans le dos
+      ar: ضربات على الظهر
+      darija: ضربات فالظهر
+    boutons: &id003
+      oui: *id001
+      non:
+        fr: Toujours bloqué
+        ar: ما زال عالقا
+        darija: مازال حاصلة
+      aggravation:
+        fr: Il ne bouge plus
+        ar: لم يعد يتحرك
+        darija: ما بقاش كيتحرك
+    bilan: *id002
+    suite:
+      oui: fin_ok
+      non: poussees
+      aggravation: appel_vite
+  poussees:
+    type: question
+    pictogramme: bebe_face
+    texte:
+      fr: 'Retournez-le sur le dos, sur vos genoux, la tête plus basse. Entourez sa poitrine de vos mains, les deux pouces au milieu : appuyez d''un coup sec, 5 fois.'
+      ar: اقلبه على ظهره فوق ركبتيك، ورأسه أخفض. أحِط صدره بيديك والإبهامان في الوسط، واضغط بسرعة وقوة، 5 مرات.
+      darija: قلبو على ظهرو فوق ركابيك، وراسو هابط. حوط صدرو بيديك، والجوج صبعان الكبار فالوسط، وضغط دغيا وبقوة، 5 مرات.
+    geste:
+      fr: Poussées sur la poitrine
+      ar: ضغطات على الصدر
+      darija: ضغطات على الصدر
+    boutons: *id003
+    bilan: *id002
+    suite:
+      oui: fin_ok
+      non: alterner
+      aggravation: appel_vite
+  alterner:
+    type: question
+    pictogramme: bebe_dos
+    texte:
+      fr: 'Recommencez : 5 tapes dans le dos, puis 5 poussées sur la poitrine. Faites appeler le 141 ou le 15, haut-parleur allumé.'
+      ar: 'أعد الكرّة: 5 ضربات على الظهر، ثم 5 ضغطات على الصدر. اطلب من أحدهم الاتصال بالرقم 141 أو 15 مع تشغيل مكبر الصوت.'
+      darija: 'عاود: 5 ضربات فالظهر، من بعد 5 ضغطات على الصدر. خلي شي واحد يعيط ل141 ولا 15 بالسبيكر.'
+    geste:
+      fr: Tapes et poussées alternées
+      ar: ضربات وضغطات بالتناوب
+      darija: ضربات وضغطات بالنوبة
+    boutons: *id003
+    bilan: *id002
+    suite:
+      oui: fin_ok
+      non: alterner
+      aggravation: appel_vite
+  appel_vite:
+    type: consigne
+    pictogramme: appel
+    texte:
+      fr: Appelez le 141 ou le 15 maintenant et mettez le haut-parleur. Posez le bébé sur le dos, sur une surface dure.
+      ar: اتصل الآن بالرقم 141 أو 15 وشغّل مكبر الصوت. ضع الرضيع على ظهره فوق سطح صلب.
+      darija: عيط دابا ل141 ولا 15 وحل السبيكر. نعس التربية على ظهرو فوق شي حاجة قاسحة.
+    geste:
+      fr: Secours appelés
+      ar: تم الاتصال بالإسعاف
+      darija: تعيط للإسعاف
+    appel: true
+    suite:
+      fait: souffles
+  souffles:
+    type: consigne
+    pictogramme: souffle
+    texte:
+      fr: Couvrez sa bouche et son nez avec votre bouche. Soufflez doucement 5 fois, juste assez pour voir sa poitrine monter.
+      ar: غطِّ فمه وأنفه بفمك. انفخ برفق 5 مرات، بما يكفي لترى صدره يرتفع.
+      darija: غطي فمو ونيفو بفمك. نفخ بشوية 5 مرات، غير قد ما تشوف صدرو كيطلع.
+    geste:
+      fr: 5 insufflations
+      ar: 5 نفخات
+      darija: 5 نفخات
+    suite:
+      fait: masser
+  masser:
+    type: consigne
+    pictogramme: bebe_massage
+    texte:
+      fr: Entourez sa poitrine de vos mains, les deux pouces au milieu. Enfoncez d'environ 4 cm, 2 fois par seconde. Après 30 appuis, soufflez 2 fois.
+      ar: أحِط صدره بيديك والإبهامان في الوسط. اضغط بعمق 4 سنتيمترات تقريبا، مرتين في الثانية. بعد 30 ضغطة، انفخ مرتين.
+      darija: حوط صدرو بيديك، والجوج صبعان الكبار فالوسط. ضغط تقريبا 4 سنتي، جوج مرات فالثانية. من بعد 30 ضغطة، نفخ جوج مرات.
+    geste:
+      fr: Massage cardiaque du bébé
+      ar: تدليك قلب الرضيع
+      darija: مساج القلب للتربية
+    metronome: 110
+    boutons:
+      fait:
+        fr: Je masse
+        ar: أنا أضغط
+        darija: راني كنضغط
+    suite:
+      fait: continuer
+  continuer:
+    type: fin
+    pictogramme: bebe_massage
+    texte:
+      fr: Continuez sans arrêt, 30 appuis puis 2 souffles, jusqu'à l'arrivée des secours. Arrêtez seulement s'il bouge ou respire normalement.
+      ar: واصل دون توقف، 30 ضغطة ثم نفختين، حتى وصول الإسعاف. لا تتوقف إلا إذا تحرك أو تنفس بشكل طبيعي.
+      darija: بقا بلا ما توقف، 30 ضغطة من بعد جوج نفخات، حتى توصل الإسعاف. وقف غير إلا تحرك ولا رجع كيتنفس عادي.
+    metronome: 110
+  fin_ok:
+    type: fin
+    pictogramme: rester
+    texte:
+      fr: Bravo. Gardez-le contre vous et surveillez sa respiration. Il doit voir un médecin aujourd'hui.
+      ar: أحسنت. أبقه قريبا منك وراقب تنفسه. يجب أن يراه طبيب اليوم.
+      darija: برافو عليك. خليه حداك وشوف كيفاش كيتنفس. خاصو يشوفو طبيب اليوم.
+    boutons:
+      aggravation:
+        fr: Il ne respire plus
+        ar: لم يعد يتنفس
+        darija: ما بقاش كيتنفس
+    suite:
+      aggravation: appel_vite

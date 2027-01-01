@@ -1,114 +1,127 @@
 # BROUILLON — à vérifier contre la source officielle et à faire relire
 # (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
 id: etouffement
-version: "0.1"
+version: "0.2"
 statut: brouillon
-priorite: 4
+priorite: 8
 titre:
   fr: "Étouffement"
   ar: "الاختناق"
   darija: "التخنيق"
+description: "un aliment ou un objet bloque la gorge d'un adulte ou d'un enfant de plus d'un an (même s'il ne respire plus à cause de cela)"
 sources:
-  - nom: "ERC Guidelines 2021 — Basic Life Support (obstruction des voies aériennes)"
-    url: "https://cprguidelines.eu/"
+  - nom: "Resuscitation Council UK / ERC 2025"
+    url: "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines"
 remarque: "Adulte ou enfant de plus d'un an. Le nourrisson nécessite une fiche séparée."
 debut: peut_tousser
 
 etapes:
   peut_tousser:
     type: question
+    pictogramme: gorge
     texte:
-      fr: "Peut-il tousser, parler ou respirer ?"
-      ar: "هل يستطيع أن يسعل أو يتكلم أو يتنفس؟"
-      darija: "واش يقدر يكح، يهضر ولا يتنفس؟"
+      fr: "Est-ce qu'il arrive à tousser fort ou à parler ?"
+      ar: "هل يستطيع أن يسعل بقوة أو يتكلم؟"
+      darija: "واش قادر يكح بجهد ولا يهضر؟"
+    boutons:
+      oui: {fr: "Oui, il tousse", ar: "نعم، يسعل", darija: "إيه، كيكح"}
+      non: {fr: "Non, plus un son", ar: "لا، لا يصدر صوتا", darija: "لا، ما كيخرج حتى صوت"}
+    bilan:
+      oui: {respiration: difficile}
+      non: {respiration: bloquee}
+      ne_sait_pas: {respiration: inconnue}
     suite:
       oui: encourager_toux
       non: claques_dos
       ne_sait_pas: claques_dos
 
   encourager_toux:
-    type: consigne
-    texte:
-      fr: "Encouragez-le à tousser fort. Ne lui tapez pas dans le dos tant qu'il tousse efficacement."
-      ar: "شجّعه على السعال بقوة. لا تضربه على ظهره ما دام يسعل بفعالية."
-      darija: "قول ليه يكح بجهد. ما تضربوش فظهرو ما دام كيكح مزيان."
-    suite:
-      fait: respire_apres_toux
-
-  respire_apres_toux:
     type: question
+    pictogramme: tousser
     texte:
-      fr: "Respire-t-il de nouveau normalement ?"
-      ar: "هل عاد يتنفس بشكل طبيعي؟"
-      darija: "واش رجع كيتنفس عادي؟"
+      fr: "Dites-lui de continuer à tousser fort, penché en avant. Ne lui tapez pas dans le dos."
+      ar: "قل له أن يواصل السعال بقوة وهو منحنٍ إلى الأمام. لا تضربه على ظهره."
+      darija: "قول ليه يبقا يكح بجهد وهو محني لقدام. ما تضربوش فظهرو."
+    geste:
+      fr: "Encouragé à tousser"
+      ar: "تشجيعه على السعال"
+      darija: "تشجع باش يكح"
+    boutons:
+      oui: {fr: "C'est sorti", ar: "خرج", darija: "خرجات"}
+      non: {fr: "Il n'arrive plus à tousser", ar: "لم يعد يستطيع السعال", darija: "ما بقاش قادر يكح"}
+    bilan:
+      oui: {respiration: normale}
+      non: {respiration: bloquee}
     suite:
       oui: fin_ok
       non: claques_dos
-      ne_sait_pas: claques_dos
 
   claques_dos:
-    type: consigne
-    texte:
-      fr: "Penchez-le vers l'avant. Donnez jusqu'à 5 claques fortes dans le dos, entre les omoplates, avec le talon de la main."
-      ar: "أمِله إلى الأمام. وجّه حتى 5 ضربات قوية على ظهره بين لوحي الكتف بقاعدة كف يدك."
-      darija: "ميلو لقدام. عطيه حتى 5 ضربات قاصحين فظهرو، بين الكتافات، بلحم يدك."
-    suite:
-      fait: sorti_apres_claques
-
-  sorti_apres_claques:
     type: question
+    pictogramme: claques
     texte:
-      fr: "L'objet est-il sorti et respire-t-il normalement ?"
-      ar: "هل خرج الجسم العالق وهل يتنفس بشكل طبيعي؟"
-      darija: "واش خرجات الحاجة وولا كيتنفس عادي؟"
+      fr: "Penchez-le en avant. Donnez 5 claques fortes dans le dos, entre les omoplates, avec le talon de la main."
+      ar: "أمِله إلى الأمام. وجّه 5 ضربات قوية على ظهره بين لوحي الكتف بقاعدة كف يدك."
+      darija: "ميلو لقدام. عطيه 5 ضربات قاصحين فظهرو، بين الكتافات، بلحم يدك."
+    geste:
+      fr: "Claques dans le dos"
+      ar: "ضربات على الظهر"
+      darija: "ضربات فالظهر"
+    boutons: &blocage
+      oui: {fr: "C'est sorti", ar: "خرج", darija: "خرجات"}
+      non: {fr: "Toujours bloqué", ar: "ما زال عالقا", darija: "مازال حاصلة"}
+      aggravation: {fr: "Il s'est évanoui", ar: "فقد الوعي", darija: "سخف"}
+    bilan: &effet_blocage
+      oui: {respiration: normale}
+      non: {respiration: bloquee}
     suite:
       oui: fin_ok
       non: compressions_abdominales
-      ne_sait_pas: compressions_abdominales
+      aggravation: "protocole:arret_cardiaque:appel_secours"
 
   compressions_abdominales:
-    type: consigne
-    texte:
-      fr: "Placez-vous derrière lui. Mettez un poing fermé entre le nombril et le bas du sternum, l'autre main par-dessus, et tirez fort vers vous et vers le haut, jusqu'à 5 fois."
-      ar: "قف خلفه. ضع قبضة يدك بين السرة وأسفل عظم الصدر، واليد الأخرى فوقها، واسحب بقوة نحوك وإلى الأعلى، حتى 5 مرات."
-      darija: "وقف موراه. حط يدك مسدودة بين الصرة وتحت عظم الصدر، واليد الأخرى فوقها، وجر بجهد عندك ولفوق، حتى 5 مرات."
-    suite:
-      fait: sorti_apres_compressions
-
-  sorti_apres_compressions:
     type: question
+    pictogramme: heimlich
     texte:
-      fr: "L'objet est-il sorti et respire-t-il normalement ?"
-      ar: "هل خرج الجسم العالق وهل يتنفس بشكل طبيعي؟"
-      darija: "واش خرجات الحاجة وولا كيتنفس عادي؟"
+      fr: "Mettez-vous derrière lui. Un poing fermé juste au-dessus du nombril, l'autre main par-dessus. Tirez fort vers vous et vers le haut, 5 fois."
+      ar: "قف خلفه. ضع قبضة يدك فوق السرة مباشرة واليد الأخرى فوقها. اسحب بقوة نحوك وإلى الأعلى، 5 مرات."
+      darija: "وقف موراه. حط يدك مسدودة فوق الصرة نيشان واليد الأخرى فوقها. جر بجهد عندك ولفوق، 5 مرات."
+    geste:
+      fr: "Compressions abdominales"
+      ar: "ضغطات على البطن"
+      darija: "ضغطات على الكرش"
+    boutons: *blocage
+    bilan: *effet_blocage
     suite:
       oui: fin_ok
-      non: toujours_conscient
-      ne_sait_pas: toujours_conscient
-
-  toujours_conscient:
-    type: question
-    texte:
-      fr: "Est-il toujours conscient ?"
-      ar: "هل ما زال واعيا؟"
-      darija: "واش مازال فايق؟"
-    suite:
-      oui: alterner
-      non: "protocole:arret_cardiaque:appel_secours"
-      ne_sait_pas: "protocole:arret_cardiaque"
+      non: alterner
+      aggravation: "protocole:arret_cardiaque:appel_secours"
 
   alterner:
-    type: consigne
+    type: question
+    pictogramme: claques
     texte:
-      fr: "Continuez : 5 claques dans le dos, puis 5 compressions abdominales, jusqu'à ce que l'objet sorte. Appelez le 141 ou le 15 si ce n'est pas fait."
-      ar: "تابع: 5 ضربات على الظهر ثم 5 ضغطات على البطن، حتى يخرج الجسم العالق. اتصل بالرقم 141 أو 15 إن لم تفعل بعد."
-      darija: "كمل: 5 ضربات فالظهر، من بعد 5 ضغطات فالكرش، حتى تخرج الحاجة. عيط ل141 ولا 15 إلا مازال ما عيطتي."
+      fr: "Recommencez sans vous arrêter : 5 claques dans le dos, puis 5 compressions du ventre. Faites appeler le 141 ou le 15, haut-parleur allumé."
+      ar: "أعد الكرّة دون توقف: 5 ضربات على الظهر ثم 5 ضغطات على البطن. اطلب من أحدهم الاتصال بالرقم 141 أو 15 مع تشغيل مكبر الصوت."
+      darija: "عاود بلا ما توقف: 5 ضربات فالظهر، من بعد 5 ضغطات فالكرش. خلي شي واحد يعيط ل141 ولا 15 بالسبيكر."
+    geste:
+      fr: "Claques dans le dos et compressions abdominales alternées"
+      ar: "ضربات على الظهر وضغطات على البطن بالتناوب"
+      darija: "ضربات فالظهر وضغطات على الكرش بالنوبة"
+    boutons:
+      oui: {fr: "C'est sorti", ar: "خرج", darija: "خرجات"}
+      aggravation: {fr: "Il s'est évanoui", ar: "فقد الوعي", darija: "سخف"}
+      non: {fr: "Toujours bloqué", ar: "ما زال عالقا", darija: "مازال حاصلة"}
+    bilan: *effet_blocage
     suite:
-      fait: sorti_apres_compressions
+      oui: fin_ok
+      non: alterner
+      aggravation: "protocole:arret_cardiaque:appel_secours"
 
   fin_ok:
     type: fin
+    pictogramme: rester
     texte:
-      fr: "L'objet est sorti. Installez-le assis et restez avec lui. Il doit voir un médecin, surtout si vous avez fait des compressions abdominales."
-      ar: "خرج الجسم العالق. أجلسه وابقَ بجانبه. يجب أن يراه طبيب، خاصة إذا قمت بضغطات على البطن."
-      darija: "خرجات الحاجة. گلسو وبقا حداه. خاصو يشوفو طبيب، خصوصا إلا درتي ليه الضغطات فالكرش."
+      fr: "Bravo. Asseyez-le et restez avec lui. S'il a encore mal ou si vous avez appuyé sur son ventre, il doit voir un médecin aujourd'hui."
+      ar: "أحسنت. أجلسه وابقَ بجانبه. إذا كان ما زال يتألم أو إذا ضغطت على بطنه، فيجب أن يراه طبيب اليوم."
+      darija: "برافو عليك. گلسو وبقا حداه. إلا مازال كيضرو الحال ولا ضغطتي ليه على كرشو، خاصو يشوفو طبيب اليوم."

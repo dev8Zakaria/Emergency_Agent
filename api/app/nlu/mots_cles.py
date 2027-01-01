@@ -1,11 +1,10 @@
 """Couche 1 de compréhension : mots-clés, sans IA.
 
 Deux usages :
-- detecter_scenarios : quels scénarios d'urgence un message évoque ;
-- classer_reponse : quelle réponse attendue (oui, non, ne_sait_pas, fait) un message exprime.
+- correspondances : quels scénarios d'urgence un message évoque ;
+- classer : quelle réponse attendue (oui, non, ne_sait_pas, fait) un message exprime.
 
-Les couches 2 (embeddings bge-m3) et 3 (LLM) seront ajoutées au sprint 2 ;
-elles ne seront appelées que si cette couche ne trouve rien.
+Les couches 2 (semantique.py) et 3 (gemini.py) prennent le relais quand elle hésite.
 """
 
 from __future__ import annotations
@@ -92,6 +91,40 @@ class Lexique:
         meilleure = trouvees[0]
         ex_aequo = {c.label for c in trouvees if len(c.motif) == len(meilleure.motif)}
         return meilleure if len(ex_aequo) == 1 else None
+
+
+class LexiqueReponses:
+    """Réponses générales (« oui », « صافي ») et phrases liées au sujet de la question.
+
+    « il respire » vaut « oui » à « Respire-t-il normalement ? », mais ne répond pas à
+    « Un bras retombe-t-il ? » : ces phrases ne servent qu'aux étapes du même sujet.
+    """
+
+    def __init__(self, entrees: dict):
+        entrees = dict(entrees)
+        self.par_sujet: dict[str, dict] = entrees.pop("sujets", {})
+        # Ce que le premier message affirme déjà (« il ne respire plus »).
+        self.faits = Lexique(entrees.pop("faits", {}))
+        self._generales = entrees
+        self.labels = tuple(set(entrees).union(*self.par_sujet.values()))
+        self._lexiques: dict[frozenset[str], Lexique] = {}
+
+    @classmethod
+    def depuis_fichier(cls, fichier: Path) -> LexiqueReponses:
+        with fichier.open(encoding="utf-8") as f:
+            return cls(yaml.safe_load(f))
+
+    def pour(self, sujets: frozenset[str] | None) -> Lexique:
+        """Lexique d'une étape ; None = tous les sujets."""
+        cle = frozenset(self.par_sujet) if sujets is None else sujets & frozenset(self.par_sujet)
+        if cle not in self._lexiques:
+            entrees = {label: {s: list(m) for s, m in d.items()} for label, d in self._generales.items()}
+            for sujet in cle:
+                for label, par_systeme in self.par_sujet[sujet].items():
+                    for systeme, mots in par_systeme.items():
+                        entrees.setdefault(label, {}).setdefault(systeme, []).extend(mots)
+            self._lexiques[cle] = Lexique(entrees)
+        return self._lexiques[cle]
 
 
 def _systemes_a_tester(norm: str) -> set[str]:

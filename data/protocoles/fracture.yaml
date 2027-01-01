@@ -1,0 +1,83 @@
+# BROUILLON — à vérifier contre la source officielle et à faire relire
+# (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
+id: fracture
+version: '0.1'
+statut: brouillon
+priorite: 20
+titre:
+  fr: Os cassé
+  ar: كسر
+  darija: تهرس ليه العظم
+description: os cassé, fracture, entorse ou membre déformé après une chute ou un coup (sans gros saignement)
+sources:
+- nom: St John Ambulance — First aid advice
+  url: https://www.sja.org.uk/first-aid-advice/
+- nom: NHS — First aid
+  url: https://www.nhs.uk/tests-and-treatments/first-aid/
+remarque: Ne pas remettre en place ; caler ; froid ; rien à manger ni à boire.
+debut: caler
+etapes:
+  caler:
+    type: consigne
+    pictogramme: os
+    texte:
+      fr: Ne bougez pas la partie blessée et n'essayez pas de la remettre droite. Calez-la avec des coussins ou des vêtements roulés.
+      ar: لا تحرك الجزء المصاب ولا تحاول تقويمه. ثبّته بوسائد أو بملابس ملفوفة.
+      darija: ما تحركش البلاصة المضروبة وما تحاولش تقادها. صبرها بشي مخدات ولا حوايج ملويين.
+    geste:
+      fr: Membre calé
+      ar: تثبيت الطرف
+      darija: تصبرات البلاصة
+    suite:
+      fait: froid
+  froid:
+    type: consigne
+    pictogramme: froid
+    texte:
+      fr: Posez du froid enveloppé dans un tissu, 20 minutes au plus. Enlevez les bagues. Ne lui donnez rien à manger ni à boire.
+      ar: ضع شيئا باردا ملفوفا في قطعة قماش، 20 دقيقة على الأكثر. انزع الخواتم. لا تعطه أي طعام أو شراب.
+      darija: حط شي حاجة باردة ملفوفة فثوب، 20 دقيقة ماشي كثر. حيد الخواتم. ما تعطيه لا ما ياكل لا ما يشرب.
+    geste:
+      fr: Froid appliqué
+      ar: وضع شيء بارد
+      darija: تحط البرد
+    suite:
+      fait: grave
+  grave:
+    type: question
+    pictogramme: os
+    texte:
+      fr: Voit-on l'os, ou est-ce la hanche, la cuisse ou le dos ?
+      ar: هل يظهر العظم، أو هل الإصابة في الورك أو الفخذ أو الظهر؟
+      darija: واش العظم باين، ولا الضربة فالورك، الفخذ ولا الظهر؟
+    bilan:
+      oui:
+        observation:
+          fr: Fracture grave possible
+          ar: كسر خطير محتمل
+          darija: كسر خطير
+    suite:
+      oui: appel
+      non: urgences
+      ne_sait_pas: appel
+  appel:
+    type: fin
+    pictogramme: appel
+    texte:
+      fr: Appelez le 141 ou le 15 et ne le déplacez pas. Si ça saigne, posez un tissu propre autour de la plaie, sans appuyer sur l'os.
+      ar: اتصل بالرقم 141 أو 15 ولا تنقله. إذا كان هناك نزيف، فضع قطعة قماش نظيفة حول الجرح دون الضغط على العظم.
+      darija: عيط ل141 ولا 15 وما تحركوش. إلا كان الدم، حط ثوب نقي دايرة بالجرح بلا ما تضغط على العظم.
+    boutons:
+      aggravation:
+        fr: Il s'est évanoui
+        ar: فقد الوعي
+        darija: سخف
+    suite:
+      aggravation: protocole:inconscience:liberer_voies
+  urgences:
+    type: fin
+    pictogramme: rester
+    texte:
+      fr: Emmenez-le aux urgences pour une radio, la partie blessée bien calée. S'il ne peut pas se déplacer, appelez le 141.
+      ar: انقله إلى المستعجلات لإجراء أشعة، مع تثبيت الجزء المصاب جيدا. إذا لم يستطع التنقل، فاتصل بالرقم 141.
+      darija: ديه للمستعجلات يدير الراديو، والبلاصة المضروبة مصبرة مزيان. إلا ما قدرش يتحرك، عيط ل141.

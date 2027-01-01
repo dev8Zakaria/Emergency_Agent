@@ -1,0 +1,69 @@
+# BROUILLON — à vérifier contre la source officielle et à faire relire
+# (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
+id: allergie
+version: '0.1'
+statut: brouillon
+priorite: 10
+titre:
+  fr: Allergie grave
+  ar: حساسية خطيرة
+  darija: الحساسية الخطيرة
+description: 'réaction allergique grave : visage, lèvres ou gorge qui gonflent, plaques, respiration difficile après un aliment, un médicament ou une piqûre d''insecte'
+sources:
+- nom: Resuscitation Council UK / ERC 2025
+  url: https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines
+remarque: 'Anaphylaxie : adrénaline par stylo si disponible, appel, position.'
+debut: stylo
+etapes:
+  stylo:
+    type: question
+    pictogramme: stylo
+    texte:
+      fr: A-t-il un stylo d'adrénaline sur lui ?
+      ar: هل لديه قلم أدرينالين؟
+      darija: واش عندو قلم ديال الأدرينالين؟
+    suite:
+      oui: piquer
+      non: appel
+      ne_sait_pas: appel
+  piquer:
+    type: consigne
+    pictogramme: stylo
+    texte:
+      fr: Piquez-le tout de suite sur le côté de la cuisse, même à travers le pantalon. Gardez-le appuyé quelques secondes.
+      ar: اغرزه فورا في الجهة الخارجية من الفخذ، ولو فوق السروال. أبقه مضغوطا بضع ثوانٍ.
+      darija: غرزو دابا فجنب الفخذ، واخا فوق السروال. خليه مضغوط شي ثواني.
+    geste:
+      fr: Adrénaline injectée
+      ar: حقن الأدرينالين
+      darija: تضرب الأدرينالين
+    suite:
+      fait: appel
+  appel:
+    type: consigne
+    pictogramme: appel
+    texte:
+      fr: Appelez le 141 ou le 15 maintenant. Dites « allergie grave ». Enlevez ce qui a causé la réaction si vous pouvez, comme un dard.
+      ar: اتصل الآن بالرقم 141 أو 15. قل «حساسية خطيرة». أزل سبب الحساسية إن أمكن، مثل الإبرة.
+      darija: عيط دابا ل141 ولا 15. قول ليهم «حساسية خطيرة». حيد الحاجة اللي دارت ليه الحساسية إلا قدرتي، بحال الشوكة ديال النحلة.
+    geste:
+      fr: Secours appelés
+      ar: تم الاتصال بالإسعاف
+      darija: تعيط للإسعاف
+    appel: true
+    suite:
+      fait: position
+  position:
+    type: fin
+    pictogramme: allonger
+    texte:
+      fr: Allongez-le. S'il respire mal, laissez-le assis, jambes tendues. Restez avec lui. S'il a un deuxième stylo et ne va pas mieux après 5 minutes, piquez l'autre cuisse.
+      ar: مدّده. إذا كان يتنفس بصعوبة، فاتركه جالسا وساقاه ممدودتان. ابقَ بجانبه. إذا كان لديه قلم ثانٍ ولم يتحسن بعد 5 دقائق، فاغرزه في الفخذ الأخرى.
+      darija: نعسو. إلا كان كيتنفس بزز، خليه گالس ورجليه ممدودين. بقا حداه. إلا عندو قلم آخر وما تحسنش من بعد 5 دقايق، غرزو فالفخذ الأخرى.
+    boutons:
+      aggravation:
+        fr: Il s'est évanoui
+        ar: فقد الوعي
+        darija: سخف
+    suite:
+      aggravation: protocole:inconscience:liberer_voies

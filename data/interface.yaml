@@ -35,6 +35,13 @@ messages:
     ar: "تغيرت الحالة: {titre}."
     darija: "الحالة تبدلات: {titre}."
 
+# Écran d'accueil : familles de situations, dans l'ordre d'affichage.
+groupes:
+  vital: [arret_cardiaque, inconscience, etouffement, hemorragie, bebe, noyade]
+  malaise: [poitrine, avc, convulsions, asthme, allergie, diabete, chaleur]
+  accident: [accident, fracture, brulure, electrocution]
+  poison: [intoxication, chimique, gaz, envenimation]
+
 boutons:
   oui:
     fr: "Oui"
@@ -52,3 +59,38 @@ boutons:
     fr: "C'est fait"
     ar: "تمّ"
     darija: "ديرتها"
+  aggravation:
+    fr: "Son état s'aggrave"
+    ar: "حالته تسوء"
+    darija: "الحالة ديالو كتزاد"
+
+# Bilan à lire au régulateur.
+bilan:
+  libelles:
+    debut: {fr: "Début de l'alerte", ar: "بداية الإنذار", darija: "وقت البداية"}
+    lieu: {fr: "Lieu", ar: "المكان", darija: "البلاصة"}
+    situation: {fr: "Situation", ar: "الحالة", darija: "الحالة"}
+    conscience: {fr: "Conscience", ar: "الوعي", darija: "الوعي"}
+    respiration: {fr: "Respiration", ar: "التنفس", darija: "النفس"}
+    observations: {fr: "Signes", ar: "العلامات", darija: "العلامات"}
+    age: {fr: "Âge", ar: "العمر", darija: "العمر"}
+    gestes: {fr: "Gestes faits", ar: "الإسعافات المقدمة", darija: "شنو تدار"}
+  valeurs:
+    inconnu: {fr: "Pas encore vérifié", ar: "لم يُتحقق منه بعد", darija: "باقي ما تشافش"}
+    conscience_presente: {fr: "Il réagit", ar: "يستجيب", darija: "كيجاوب"}
+    conscience_absente: {fr: "Il ne réagit pas", ar: "لا يستجيب", darija: "ما كيجاوبش"}
+    conscience_inconnue: {fr: "Pas sûr", ar: "غير مؤكد", darija: "ماشي متأكد"}
+    respiration_normale: {fr: "Il respire normalement", ar: "يتنفس بشكل طبيعي", darija: "كيتنفس عادي"}
+    respiration_difficile: {fr: "Il respire difficilement", ar: "يتنفس بصعوبة", darija: "كيتنفس بصعوبة"}
+    respiration_bloquee: {fr: "Gorge bloquée, il ne peut pas respirer", ar: "الحلق مسدود ولا يستطيع التنفس", darija: "الحلق مسدود وما قادرش يتنفس"}
+    respiration_absente: {fr: "Il ne respire pas normalement", ar: "لا يتنفس بشكل طبيعي", darija: "ما كيتنفسش عادي"}
+    respiration_inconnue: {fr: "Pas sûr", ar: "غير مؤكد", darija: "ماشي متأكد"}
+    geste_fait: {fr: "{geste} ({heure})", ar: "{geste} ({heure})", darija: "{geste} ({heure})"}
+    geste_en_cours: {fr: "{geste} (en cours depuis {heure})", ar: "{geste} (مستمر منذ {heure})", darija: "{geste} (خدام من {heure})"}
+    il_y_a: {fr: "{heure}, il y a {minutes} min", ar: "{heure}، منذ {minutes} دقيقة", darija: "{heure}، هادي {minutes} دقيقة"}
+    gps: {fr: "GPS {lat}, {lon}", ar: "\u2066GPS {lat}, {lon}\u2069", darija: "\u2066GPS {lat}, {lon}\u2069"}
+  ages:
+    bebe: {fr: "Bébé (moins d'un an)", ar: "رضيع (أقل من سنة)", darija: "تربية (قل من عام)"}
+    enfant: {fr: "Enfant", ar: "طفل", darija: "دري صغير"}
+    adulte: {fr: "Adulte", ar: "بالغ", darija: "كبير"}
+    age: {fr: "Personne âgée", ar: "مسنّ", darija: "كبير فالعمر"}

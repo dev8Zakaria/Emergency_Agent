@@ -1,0 +1,72 @@
+# BROUILLON — à vérifier contre la source officielle et à faire relire
+# (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
+id: chimique
+version: '0.1'
+statut: brouillon
+priorite: 15
+titre:
+  fr: Produit sur la peau ou les yeux
+  ar: مادة كيميائية على الجلد أو العين
+  darija: شي ماده فالجلد ولا فالعين
+description: produit chimique, acide, Javel, chaux ou produit ménager sur la peau ou dans les yeux
+sources:
+- nom: NHS — First aid
+  url: https://www.nhs.uk/tests-and-treatments/first-aid/
+- nom: Centre Anti Poison et de Pharmacovigilance du Maroc (0801 000 180)
+  url: https://www.capm-sante.ma/
+remarque: 'Rincer longtemps à l''eau ; pas de crème. Centre antipoison : 0801 000 180.'
+debut: rincer
+etapes:
+  rincer:
+    type: consigne
+    pictogramme: eau
+    texte:
+      fr: Rincez tout de suite sous beaucoup d'eau, sans vous arrêter. Si c'est dans l'œil, gardez-le ouvert, l'œil touché vers le bas.
+      ar: اغسل فورا بكثير من الماء دون توقف. إذا كانت في العين، فأبقها مفتوحة والعين المصابة نحو الأسفل.
+      darija: غسل دابا بالما بزاف بلا ما توقف. إلا كانت فالعين، خليها محلولة، والعين المضروبة لتحت.
+    geste:
+      fr: Rinçage à l'eau
+      ar: الغسل بالماء
+      darija: الغسيل بالما
+    boutons:
+      fait:
+        fr: L'eau coule
+        ar: الماء يجري
+        darija: الما كيجري
+    suite:
+      fait: retirer
+  retirer:
+    type: consigne
+    pictogramme: bijoux
+    texte:
+      fr: Avec des gants ou un sac plastique, enlevez les vêtements et bijoux touchés. Ne mettez ni crème ni autre produit.
+      ar: باستعمال قفازات أو كيس بلاستيكي، انزع الملابس والحلي الملوثة. لا تضع أي مرهم أو مادة أخرى.
+      darija: بالليگا ولا بميكة، حيد الحوايج والذهب اللي قاستهم الماده. ما تحط لا پوماضة لا شي حاجة أخرى.
+    geste:
+      fr: Vêtements touchés retirés
+      ar: نزع الملابس الملوثة
+      darija: تحيدو الحوايج
+    suite:
+      fait: appel
+  appel:
+    type: consigne
+    pictogramme: appel
+    texte:
+      fr: Appelez le centre antipoison au 0801 000 180, ou le 141 ou le 15. Gardez la bouteille du produit.
+      ar: اتصل بمركز محاربة التسمم على الرقم 0801000180، أو بالرقم 141 أو 15. احتفظ بقنينة المادة.
+      darija: عيط لسونطر ديال السموم ف0801000180، ولا ل141 ولا 15. خلي القرعة ديال الماده.
+    geste:
+      fr: Secours appelés
+      ar: تم الاتصال بالإسعاف
+      darija: تعيط للإسعاف
+    appel: true
+    telephone: 0801000180
+    suite:
+      fait: fin
+  fin:
+    type: fin
+    pictogramme: eau
+    texte:
+      fr: Continuez à rincer au moins 20 minutes. Ensuite il doit aller à l'hôpital, avec la bouteille du produit.
+      ar: واصل الغسل 20 دقيقة على الأقل. بعد ذلك يجب أن يذهب إلى المستشفى ومعه قنينة المادة.
+      darija: بقا تغسل 20 دقيقة على الأقل. من بعد خاصو يمشي للسبيطار، وهز معاه القرعة ديال الماده.

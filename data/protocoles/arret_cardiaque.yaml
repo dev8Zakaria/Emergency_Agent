@@ -1,81 +1,103 @@
 # BROUILLON — à vérifier contre la source officielle et à faire relire
 # (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
 id: arret_cardiaque
-version: "0.1"
+version: "0.2"
 statut: brouillon
-priorite: 1
+priorite: 5
 titre:
   fr: "Arrêt cardiaque"
   ar: "توقف القلب"
   darija: "وقوف القلب"
+description: "la victime ne respire plus, n'a plus de pouls ou son cœur s'est arrêté"
+urgence_vitale: true
 sources:
-  - nom: "ERC Guidelines 2021 — Basic Life Support"
-    url: "https://cprguidelines.eu/"
-remarque: "Adulte. Réanimation par compressions seules pour un témoin non formé."
-debut: verifier_conscience
-# Étape d'entrée quand on bascule ici depuis un autre protocole (« il ne respire plus »).
+  - nom: "Resuscitation Council UK / ERC 2025"
+    url: "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines"
+remarque: "Adulte. Réanimation par compressions seules pour un témoin non formé. Appel d'abord, une seule vérification ensuite."
+debut: appel
+# « Il ne respire plus » est déjà la réponse à la seule question de la fiche : on ne la repose pas.
+entree_sans_respiration: appel_secours
 entree_escalade: appel_secours
+bilan_escalade: {respiration: absente}
 
 etapes:
-  verifier_conscience:
-    type: question
-    texte:
-      fr: "Parlez-lui fort et secouez doucement ses épaules. Est-ce qu'il réagit ?"
-      ar: "كلّمه بصوت عالٍ وهزّ كتفيه برفق. هل يستجيب؟"
-      darija: "هضر معاه بصوت عالي وحرك ليه كتافو بشوية. واش كيجاوب ولا كيتحرك؟"
-    suite:
-      oui: reagit
-      non: liberer_voies
-      ne_sait_pas: liberer_voies
-
-  reagit:
-    type: fin
-    texte:
-      fr: "Il réagit : ce n'est pas un arrêt cardiaque. Laissez-le dans sa position, restez avec lui et appelez le 141 ou le 15 pour expliquer ce qui s'est passé. Si son état change, dites-le-moi."
-      ar: "إنه يستجيب، فهذه ليست حالة توقف القلب. اتركه في وضعيته، وابقَ بجانبه، واتصل بالرقم 141 أو 15 لشرح ما حدث. إذا تغيرت حالته فأخبرني."
-      darija: "راه كيجاوب، هادي ماشي وقوف القلب. خليه كيف هو، بقا حداه، وعيط ل141 ولا 15 وشرح ليهم شنو وقع. إلا تبدلات حالتو قولها ليا."
-
-  liberer_voies:
+  appel:
     type: consigne
-    texte:
-      fr: "Allongez-le sur le dos. Basculez doucement sa tête en arrière en soulevant son menton."
-      ar: "مدّده على ظهره. أمِل رأسه إلى الخلف برفق مع رفع ذقنه."
-      darija: "نعسو على ظهرو. ميل راسو اللور بشوية وهز ليه الدقن."
+    pictogramme: appel
+    texte: &appel_texte
+      fr: "Appelez le 141 ou le 15 maintenant et mettez le haut-parleur. Allongez-le sur le dos. Si quelqu'un est avec vous, envoyez-le chercher un défibrillateur."
+      ar: "اتصل الآن بالرقم 141 أو 15 وشغّل مكبر الصوت. مدّده على ظهره. إذا كان معك شخص آخر، فأرسله لإحضار جهاز إزالة الرجفان."
+      darija: "عيط دابا ل141 ولا 15 وحل السبيكر. نعسو على ظهرو. إلا كان شي واحد معاك، صيفطو يجيب جهاز الصدمة الكهربائية."
+    geste: &appel_geste
+      fr: "Secours appelés"
+      ar: "تم الاتصال بالإسعاف"
+      darija: "تعيط للإسعاف"
+    appel: true
     suite:
-      fait: verifier_respiration
+      fait: verifier
 
-  verifier_respiration:
+  verifier:
     type: question
+    pictogramme: respiration
     texte:
-      fr: "Regardez sa poitrine et écoutez sa respiration pendant 10 secondes au maximum. Respire-t-il normalement ?"
-      ar: "راقب صدره واستمع إلى تنفسه لمدة 10 ثوانٍ على الأكثر. هل يتنفس بشكل طبيعي؟"
-      darija: "شوف صدرو واش كيطلع وكيهبط وتسمع للنفس ديالو، 10 ثواني ماشي كثر. واش كيتنفس عادي؟"
+      fr: "Secouez ses épaules et regardez sa poitrine, 10 secondes au maximum. Bouge-t-il ou respire-t-il normalement ? Des hoquets ou un ronflement, ce n'est pas respirer."
+      ar: "هزّ كتفيه وراقب صدره، 10 ثوانٍ على الأكثر. هل يتحرك أو يتنفس بشكل طبيعي؟ الشهقات أو الشخير ليست تنفسا."
+      darija: "حرك ليه كتافو وشوف صدرو، 10 ثواني ماشي كثر. واش كيتحرك ولا كيتنفس عادي؟ الشهقات ولا الشخير ماشي تنفس."
+    boutons:
+      oui: {fr: "Oui, il bouge ou respire", ar: "نعم، يتحرك أو يتنفس", darija: "إيه، كيتحرك ولا كيتنفس"}
+      non: {fr: "Non, rien", ar: "لا، لا شيء", darija: "لا، والو"}
+    bilan:
+      oui: {respiration: normale}
+      non: {conscience: absente, respiration: absente}
+      ne_sait_pas: {respiration: inconnue}
     suite:
-      oui: "protocole:inconscience:pls"
-      non: appel_secours
-      ne_sait_pas: appel_secours
+      oui: pas_arret
+      non: compressions
+      ne_sait_pas: compressions
+
+  pas_arret:
+    type: fin
+    pictogramme: rester
+    texte:
+      fr: "Alors pas de massage cardiaque. S'il a mal à la poitrine, asseyez-le au calme. S'il ne se réveille pas, tournez-le sur le côté. Restez avec lui, le 141 en ligne."
+      ar: "إذن لا حاجة لتدليك القلب. إذا كان يشعر بألم في صدره، أجلسه في هدوء. إذا لم يستيقظ، أدِره على جنبه. ابقَ بجانبه والرقم 141 على الخط."
+      darija: "إذن بلا مساج القلب. إلا كان كيضرو صدرو، گلسو يرتاح. إلا ما فاقش، قلبو على جنبو. بقا حداه و141 معاك فالخط."
+    boutons:
+      aggravation: {fr: "Il ne respire plus", ar: "لم يعد يتنفس", darija: "ما بقاش كيتنفس"}
+    suite:
+      aggravation: compressions
 
   appel_secours:
     type: consigne
-    texte:
-      fr: "Appelez le 141 ou le 15 maintenant et mettez le haut-parleur. Si quelqu'un est avec vous, envoyez-le chercher un défibrillateur."
-      ar: "اتصل الآن بالرقم 141 أو 15 وشغّل مكبر الصوت. إذا كان معك شخص آخر، فأرسله لإحضار جهاز إزالة الرجفان."
-      darija: "عيط دابا ل141 ولا 15 وحل السبيكر. إلا كان شي واحد معاك، صيفطو يجيب جهاز الصدمة الكهربائية."
+    pictogramme: appel
+    texte: *appel_texte
+    geste: *appel_geste
+    appel: true
     suite:
       fait: compressions
 
   compressions:
     type: consigne
+    pictogramme: compressions
     texte:
-      fr: "Mettez le talon d'une main au centre de sa poitrine et l'autre main par-dessus. Bras tendus, appuyez fort, 5 à 6 cm, environ 2 fois par seconde. Ne vous arrêtez pas."
-      ar: "ضع راحة يدك في وسط صدره واليد الأخرى فوقها. وذراعاك مستقيمتان، اضغط بقوة بعمق 5 إلى 6 سنتيمترات، بمعدل ضغطتين تقريبا في الثانية. لا تتوقف."
-      darija: "حط لحم يدك فوسط صدرو واليد الأخرى فوقها. ذراعاتك مقادين، ضغط بجهد 5 حتى 6 سنتي، تقريبا جوج ضغطات فكل ثانية. ما توقفش."
+      fr: "S'il ne réagit pas : le talon d'une main au centre de sa poitrine, l'autre main par-dessus, bras tendus. Appuyez fort, 5 à 6 cm, environ 2 fois par seconde. Ne vous arrêtez pas."
+      ar: "إذا كان لا يستجيب: ضع راحة يدك في وسط صدره واليد الأخرى فوقها، وذراعاك مستقيمتان. اضغط بقوة بعمق 5 إلى 6 سنتيمترات، بمعدل ضغطتين تقريبا في الثانية. لا تتوقف."
+      darija: "إلا ما كيجاوبش: حط لحم يدك فوسط صدرو واليد الأخرى فوقها، ذراعاتك مقادين. ضغط بجهد 5 حتى 6 سنتي، تقريبا جوج ضغطات فكل ثانية. ما توقفش."
+    metronome: 110
+    geste:
+      fr: "Massage cardiaque"
+      ar: "تدليك القلب"
+      darija: "مساج القلب"
+    boutons:
+      fait: {fr: "Je masse", ar: "أنا أضغط", darija: "راني كنضغط"}
     suite:
       fait: continuer
 
   continuer:
     type: fin
+    pictogramme: compressions
     texte:
-      fr: "Continuez les compressions sans arrêt jusqu'à l'arrivée des secours. Dès qu'un défibrillateur arrive, allumez-le et suivez ses instructions vocales. Si vous êtes formé, faites 30 compressions puis 2 insufflations."
-      ar: "واصل الضغطات دون توقف حتى وصول الإسعاف. عند وصول جهاز إزالة الرجفان، شغّله واتبع تعليماته الصوتية. إذا كنت مدرَّبا، فقم بـ30 ضغطة ثم نفختين."
-      darija: "بقا ضاغط بلا ما توقف حتى توصل الإسعاف. ملي يوصل جهاز الصدمة، شعلو وتبع شنو كيقول. إلا كنتي متدرب، دير 30 ضغطة من بعد جوج نفخات."
+      fr: "Continuez sans arrêt jusqu'à l'arrivée des secours. Arrêtez seulement s'il se réveille ou respire normalement. Dès qu'un défibrillateur arrive, allumez-le et suivez sa voix."
+      ar: "واصل دون توقف حتى وصول الإسعاف. لا تتوقف إلا إذا استيقظ أو تنفس بشكل طبيعي. عند وصول جهاز إزالة الرجفان، شغّله واتبع تعليماته الصوتية."
+      darija: "بقا ضاغط بلا ما توقف حتى توصل الإسعاف. وقف غير إلا فاق ولا رجع كيتنفس عادي. ملي يوصل جهاز الصدمة، شعلو وتبع شنو كيقول."
+    metronome: 110

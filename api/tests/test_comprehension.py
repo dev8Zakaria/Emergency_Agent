@@ -50,8 +50,10 @@ def test_scenario_le_plus_grave_l_emporte(ag):
 
 
 def test_aggravation_ignore_les_scenarios_moins_graves(ag):
-    priorite_hemorragie = ag.bib.protocole("hemorragie").priorite
-    assert ag.comp.scenario("il s'est brûlé", plus_grave_que=priorite_hemorragie) is None
+    assert ag.comp.scenario("il s'est brûlé", aggravation_de=ag.bib.protocole("hemorragie")) is None
+    # Seule une urgence vitale interrompt une fiche : une brûlure n'interrompt pas l'asthme.
+    assert ag.comp.scenario("il s'est brûlé", aggravation_de=ag.bib.protocole("asthme")) is None
+    assert ag.comp.scenario("il ne respire plus", aggravation_de=ag.bib.protocole("asthme")).label == "arret_cardiaque"
 
 
 def test_jeu_de_test_au_dessus_des_seuils(ag):

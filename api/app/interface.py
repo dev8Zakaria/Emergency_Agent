@@ -17,12 +17,25 @@ class NumeroUrgence(BaseModel):
     nom: Textes
 
 
+class TextesBilan(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    libelles: dict[str, Textes]
+    valeurs: dict[str, Textes]
+    ages: dict[str, Textes]
+
+
 class Interface(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
     numeros_urgence: list[NumeroUrgence]
     messages: dict[str, Textes]
     boutons: dict[str, Textes]
+    bilan: TextesBilan
+    groupes: dict[str, list[str]]  # écran d'accueil : situations par famille, dans l'ordre affiché
+
+    def groupe(self, protocole_id: str) -> str:
+        return next(g for g, ids in self.groupes.items() if protocole_id in ids)
 
 
 def charger_interface(fichier: Path) -> Interface:

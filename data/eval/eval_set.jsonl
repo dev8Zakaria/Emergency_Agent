@@ -81,7 +81,7 @@
 {"tache": "scenario", "langue": "ar", "texte": "وجهه مائل ولا يستطيع الكلام", "attendu": "avc"}
 {"tache": "scenario", "langue": "fr", "texte": "bonjour", "attendu": null}
 {"tache": "scenario", "langue": "fr", "texte": "aidez moi vite", "attendu": null}
-{"tache": "scenario", "langue": "fr", "texte": "il y a eu un accident c'est grave", "attendu": null}
+{"tache": "scenario", "langue": "fr", "texte": "il y a eu un accident c'est grave", "attendu": "accident"}
 {"tache": "scenario", "langue": "darija", "texte": "عاونوني عافاكم", "attendu": null}
 {"tache": "scenario", "langue": "darija", "texte": "واش كاين شي واحد", "attendu": null}
 {"tache": "scenario", "langue": "arabizi", "texte": "3awnouni", "attendu": null}

@@ -1,0 +1,93 @@
+# BROUILLON — à vérifier contre la source officielle et à faire relire
+# (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
+id: accident
+version: '0.1'
+statut: brouillon
+priorite: 18
+titre:
+  fr: Accident ou grosse chute
+  ar: حادثة سير أو سقوط خطير
+  darija: كسيدة ولا طيحة قاصحة
+description: 'accident de la route, de moto ou de travail, ou chute de haut : risque de blessure au cou ou au dos'
+sources:
+- nom: Resuscitation Council UK / ERC 2025
+  url: https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines
+- nom: St John Ambulance — First aid advice
+  url: https://www.sja.org.uk/first-aid-advice/
+remarque: Ne pas déplacer la victime ; maintenir la tête ; garder le casque.
+debut: proteger
+etapes:
+  proteger:
+    type: consigne
+    pictogramme: danger
+    texte:
+      fr: Allumez les feux de détresse et faites ralentir les voitures. Ne déplacez pas le blessé, sauf s'il y a le feu. N'enlevez pas son casque.
+      ar: شغّل أضواء الخطر واطلب من السيارات أن تخفف السرعة. لا تحرك المصاب إلا إذا كانت هناك نار. لا تنزع خوذته.
+      darija: شعل الفلاشات ونقص الطوموبيلات. ما تحركش المجروح، غير إلا كانت العافية. ما تحيدش ليه الكاسك.
+    geste:
+      fr: Lieu protégé
+      ar: تأمين المكان
+      darija: البلاصة تأمنات
+    suite:
+      fait: appel
+  appel:
+    type: consigne
+    pictogramme: appel
+    texte:
+      fr: Appelez le 15 ou le 141. Dites où vous êtes, combien il y a de blessés, et si quelqu'un est coincé.
+      ar: اتصل بالرقم 15 أو 141. قل أين أنت، وكم عدد المصابين، وهل هناك شخص عالق.
+      darija: عيط ل15 ولا 141. قول ليهم فين نتا، شحال من مجروح، وواش شي واحد محصور.
+    geste:
+      fr: Secours appelés
+      ar: تم الاتصال بالإسعاف
+      darija: تعيط للإسعاف
+    appel: true
+    suite:
+      fait: saigne
+  saigne:
+    type: question
+    pictogramme: sang
+    texte:
+      fr: Voyez-vous un gros saignement ?
+      ar: هل ترى نزيفا قويا؟
+      darija: واش كتشوف الدم كيسيل بزاف؟
+    boutons:
+      oui:
+        fr: Oui, beaucoup
+        ar: نعم، كثيرا
+        darija: إيه، بزاف
+      non:
+        fr: Non
+        ar: لا
+        darija: لا
+    suite:
+      oui: protocole:hemorragie:comprimer
+      non: tete
+      ne_sait_pas: tete
+  tete:
+    type: consigne
+    pictogramme: tenir_tete
+    texte:
+      fr: Dites-lui de ne pas bouger. Mettez-vous derrière sa tête et tenez-la droite, une main de chaque côté.
+      ar: قل له ألا يتحرك. ضع نفسك خلف رأسه وأمسكه مستقيما، يد على كل جانب.
+      darija: قول ليه ما يتحركش. وقف ولا گلس من ور راسو وشدو نيشان، يد من كل جيهة.
+    geste:
+      fr: Tête maintenue
+      ar: تثبيت الرأس
+      darija: الراس مشدود
+    suite:
+      fait: fin
+  fin:
+    type: fin
+    pictogramme: tenir_tete
+    texte:
+      fr: Continuez à tenir sa tête, parlez-lui et couvrez-le jusqu'à l'arrivée des secours.
+      ar: واصل إمساك رأسه، وكلّمه وغطّه حتى وصول الإسعاف.
+      darija: بقا شاد ليه راسو، هضر معاه وغطيه حتى توصل الإسعاف.
+    boutons:
+      aggravation:
+        fr: Il ne répond plus
+        ar: لم يعد يجيب
+        darija: ما بقاش كيجاوب
+    suite:
+      aggravation: protocole:inconscience:verifier_respiration

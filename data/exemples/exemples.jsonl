@@ -1,0 +1,612 @@
+{"langue": "ar", "texte": "السلام عليكم", "attendu": null}
+{"langue": "ar", "texte": "المرجو المساعدة بسرعة", "attendu": null}
+{"langue": "ar", "texte": "عندي استفسار من فضلك", "attendu": null}
+{"langue": "ar", "texte": "هل يمكنني طرح سؤال مهم هنا", "attendu": null}
+{"langue": "ar", "texte": "أرجوكم ردوا علي في أقرب وقت ممكن", "attendu": null}
+{"langue": "ar", "texte": "كيف يمكنني الحصول على وثيقة إدارية رسمية", "attendu": null}
+{"langue": "ar", "texte": "أنا في موقف صعب جدا ولا أعرف ماذا أفعل", "attendu": null}
+{"langue": "ar", "texte": "صباح الخير هل هذا التطبيق يعمل بشكل جيد اليوم", "attendu": null}
+{"langue": "ar", "texte": "لدي مشكلة تقنية في الهاتف ولا أستطيع الاتصال بالأهل", "attendu": null}
+{"langue": "ar", "texte": "أريد معرفة أوقات العمل الرسمية للإدارات العمومية في هذه المدينة", "attendu": null}
+{"langue": "ar", "texte": "مرحبا أبحث عن عنوان مؤسسة حكومية قريبة من موقعي الحالي من فضلك", "attendu": null}
+{"langue": "ar", "texte": "السلام عليكم ورحمة الله تعالى وبركاته هل يستطيع أحد مساعدتي في استفسار بسيط", "attendu": null}
+{"langue": "arabizi", "texte": "Salam", "attendu": null}
+{"langue": "arabizi", "texte": "Afakom msa3da", "attendu": null}
+{"langue": "arabizi", "texte": "wach kayn chi hal hna", "attendu": null}
+{"langue": "arabizi", "texte": "salam 3afakom 3awnouni rani flmouchkil", "attendu": null}
+{"langue": "arabizi", "texte": "salamo 3alaykom, kifach ndir nwasl blad lmaghrib", "attendu": null}
+{"langue": "arabizi", "texte": "wach had l aplikasiya kat3awan f lwraq dyal douane", "attendu": null}
+{"langue": "arabizi", "texte": "salam 3afakom bghit na3raf tariq l madina", "attendu": null}
+{"langue": "arabizi", "texte": "wach had lkhdma kat3awn f dawla", "attendu": null}
+{"langue": "arabizi", "texte": "salam", "attendu": null}
+{"langue": "arabizi", "texte": "3afakom chi musa3ada darouriya", "attendu": null}
+{"langue": "arabizi", "texte": "salam 3afakom wach hadchi b flous", "attendu": null}
+{"langue": "arabizi", "texte": "wach momkin nswalkoum f chi haja makatsawash", "attendu": null}
+{"langue": "arabizi", "texte": "3te9ouni", "attendu": null}
+{"langue": "arabizi", "texte": "chno ndir daba", "attendu": null}
+{"langue": "arabizi", "texte": "kayn chi we7ed hna", "attendu": null}
+{"langue": "arabizi", "texte": "w9e3 mouchkil", "attendu": null}
+{"langue": "arabizi", "texte": "wa9ila kherba", "attendu": null}
+{"langue": "arabizi", "texte": "3afak jaweb", "attendu": null}
+{"langue": "darija", "texte": "سلام عليكم", "attendu": null}
+{"langue": "darija", "texte": "فينكم", "attendu": null}
+{"langue": "darija", "texte": "عندي مشكيلة كبيرة بزاف هنا", "attendu": null}
+{"langue": "darija", "texte": "شكون نمرتو هنا عافاكم", "attendu": null}
+{"langue": "darija", "texte": "الله يرحم الوالدين طريقي مقطوعة", "attendu": null}
+{"langue": "darija", "texte": "واش هاد التطبيق كيجاوب دغيا", "attendu": null}
+{"langue": "darija", "texte": "عاونوني الله يجازيكم بخير", "attendu": null}
+{"langue": "darija", "texte": "عندي واحد الاستفسار عافاكم", "attendu": null}
+{"langue": "darija", "texte": "السلام بغيت نسولكم واش ممكن", "attendu": null}
+{"langue": "darija", "texte": "الحالة خطيرة بزاف عندي عاونوني", "attendu": null}
+{"langue": "darija", "texte": "بغيت نهضر مع شي مسؤول دابا عافاكم", "attendu": null}
+{"langue": "darija", "texte": "عتقوني", "attendu": null}
+{"langue": "darija", "texte": "شنو ندير دابا", "attendu": null}
+{"langue": "darija", "texte": "كاين شي واحد هنا؟", "attendu": null}
+{"langue": "darija", "texte": "جيو دغيا", "attendu": null}
+{"langue": "darija", "texte": "وقعات كسيدة", "attendu": null}
+{"langue": "darija", "texte": "عندي سؤال", "attendu": null}
+{"langue": "fr", "texte": "Au secours", "attendu": null}
+{"langue": "fr", "texte": "Aidez moi vite s il vous plait", "attendu": null}
+{"langue": "fr", "texte": "Bonjour est ce que vous etes la", "attendu": null}
+{"langue": "fr", "texte": "Je ne sais pas quoi faire maintenant", "attendu": null}
+{"langue": "fr", "texte": "Il y a un gros probleme", "attendu": null}
+{"langue": "fr", "texte": "Venez tout de suite ici", "attendu": null}
+{"langue": "fr", "texte": "Est ce que quelqu un peut me repondre", "attendu": null}
+{"langue": "fr", "texte": "C est urgent", "attendu": null}
+{"langue": "fr", "texte": "J ai besoin d assistance immediate svp", "attendu": null}
+{"langue": "fr", "texte": "Comment renouveler mes papiers d identite rapidement", "attendu": null}
+{"langue": "fr", "texte": "Allô il y a quelqu un", "attendu": null}
+{"langue": "fr", "texte": "Je veux juste poser une question administrative", "attendu": null}
+{"langue": "fr", "texte": "il y a eu un accident", "attendu": null}
+{"langue": "fr", "texte": "je ne me sens pas bien", "attendu": null}
+{"langue": "fr", "texte": "c'est grave", "attendu": null}
+{"langue": "fr", "texte": "quel temps fait-il", "attendu": null}
+{"langue": "fr", "texte": "mon père va mal", "attendu": null}
+{"langue": "ar", "texte": "توقف التنفس", "attendu": "arret_cardiaque"}
+{"langue": "ar", "texte": "القلب متوقف", "attendu": "arret_cardiaque"}
+{"langue": "ar", "texte": "لا يوجد تنفس", "attendu": "arret_cardiaque"}
+{"langue": "ar", "texte": "المصاب لا يتنفس نهائيا الآن", "attendu": "arret_cardiaque"}
+{"langue": "ar", "texte": "توقف قلب الشخص بشكل مفاجئ وخطير", "attendu": "arret_cardiaque"}
+{"langue": "ar", "texte": "الشقق مقفلة والمصاب لا يظهر أي علامة حياة", "attendu": "arret_cardiaque"}
+{"langue": "ar", "texte": "الرجاء إرسال إسعاف عاجل فهذا الشخص لا يتنفس", "attendu": "arret_cardiaque"}
+{"langue": "ar", "texte": "توقفت نبضات قلب المصاب تماما وهو فاقد للوعي", "attendu": "arret_cardiaque"}
+{"langue": "ar", "texte": "ساعدوني أرجوكم الرجل سقط أرضا وهو فاقد للنبض والتنفس", "attendu": "arret_cardiaque"}
+{"langue": "ar", "texte": "الحالة خطيرة جدا، لا توجد أي استجابة ولا حركة تنفسية نهائيا", "attendu": "arret_cardiaque"}
+{"langue": "ar", "texte": "أنقذونا أسرعوا، الشخص الذي معي توقف قلبه عن الدوران ولا يتدفق الهواء لصدره", "attendu": "arret_cardiaque"}
+{"langue": "ar", "texte": "كارثة، مريضنا لا ينبض قلبه ولا يأخذ أي شهيق أو زفير منذ عدة دقائق طويلة", "attendu": "arret_cardiaque"}
+{"langue": "arabizi", "texte": "ma kaytnfch", "attendu": "arret_cardiaque"}
+{"langue": "arabizi", "texte": "l9lb w9f", "attendu": "arret_cardiaque"}
+{"langue": "arabizi", "texte": "lmrid matytnfch wma kaythrkch", "attendu": "arret_cardiaque"}
+{"langue": "arabizi", "texte": "siyed ta7 ma kaytnfsch ga3 3awnouna", "attendu": "arret_cardiaque"}
+{"langue": "arabizi", "texte": "drobni l39l l9lb w9f liha", "attendu": "arret_cardiaque"}
+{"langue": "arabizi", "texte": "la personne ne respire plus du tout il faut bouger", "attendu": "arret_cardiaque"}
+{"langue": "arabizi", "texte": "l7ala 5tira bzaf l9lb dyalo t3tl ma b9a kaydrb", "attendu": "arret_cardiaque"}
+{"langue": "arabizi", "texte": "almarid la yotnfs wa la yanbod bi chkl niha2i 3ajilo", "attendu": "arret_cardiaque"}
+{"langue": "arabizi", "texte": "sarikhona arjokom rajol sa9ota arda wa la yanfos wala ynabid", "attendu": "arret_cardiaque"}
+{"langue": "arabizi", "texte": "ma b9ach fih nefs", "attendu": "arret_cardiaque"}
+{"langue": "arabizi", "texte": "9albo hbes", "attendu": "arret_cardiaque"}
+{"langue": "arabizi", "texte": "makaynch nabd", "attendu": "arret_cardiaque"}
+{"langue": "arabizi", "texte": "sdro ma kaytle3 ma kayhbet", "attendu": "arret_cardiaque"}
+{"langue": "arabizi", "texte": "wjho zre9 w makaytnefsch", "attendu": "arret_cardiaque"}
+{"langue": "arabizi", "texte": "bba ma b9ach kaytnefs 3te9ouni", "attendu": "arret_cardiaque"}
+{"langue": "darija", "texte": "راه ما كيتفسش", "attendu": "arret_cardiaque"}
+{"langue": "darija", "texte": "قلبو وقف الحاكو مزيان", "attendu": "arret_cardiaque"}
+{"langue": "darija", "texte": "راه ازمة قلبية سيارة الإسعاف ضروري", "attendu": "arret_cardiaque"}
+{"langue": "darija", "texte": "مابقاش كيتنفس مزيان وعينيه مغمضين", "attendu": "arret_cardiaque"}
+{"langue": "darija", "texte": "واش كاين شي طبيب هنا المريض حبس ليه القلب", "attendu": "arret_cardiaque"}
+{"langue": "darija", "texte": "راه طاح على وجهه ومبقاش فيه النفس نهائيا عاونوني", "attendu": "arret_cardiaque"}
+{"langue": "darija", "texte": "عاجل عاجل الشخص طاح وما بقاش كيتنفس والقلب حبس عتقو الروح", "attendu": "arret_cardiaque"}
+{"langue": "darija", "texte": "بنادم ما بقاش فيه النفس", "attendu": "arret_cardiaque"}
+{"langue": "darija", "texte": "ما كاينش النبض ديالو", "attendu": "arret_cardiaque"}
+{"langue": "darija", "texte": "قلبو ما كيضربش", "attendu": "arret_cardiaque"}
+{"langue": "darija", "texte": "وجهو زراق وما كيتنفسش", "attendu": "arret_cardiaque"}
+{"langue": "darija", "texte": "صدرو ما كيطلع ما كيهبط", "attendu": "arret_cardiaque"}
+{"langue": "darija", "texte": "حبس ليه النفس عتقوني", "attendu": "arret_cardiaque"}
+{"langue": "fr", "texte": "Arrêt cardiaque.", "attendu": "arret_cardiaque"}
+{"langue": "fr", "texte": "Il ne respire plus.", "attendu": "arret_cardiaque"}
+{"langue": "fr", "texte": "La victime ne respire pas.", "attendu": "arret_cardiaque"}
+{"langue": "fr", "texte": "Mon collègue est inconscient et ne respire plus du tout.", "attendu": "arret_cardiaque"}
+{"langue": "fr", "texte": "Urgence absolue, le cœur de mon père s'est arrêté de battre.", "attendu": "arret_cardiaque"}
+{"langue": "fr", "texte": "Secours vite, la victime ne respire plus et n'a plus de pouls.", "attendu": "arret_cardiaque"}
+{"langue": "fr", "texte": "Arrêt respiratoire.", "attendu": "arret_cardiaque"}
+{"langue": "fr", "texte": "Le cœur s'est arrêté.", "attendu": "arret_cardiaque"}
+{"langue": "fr", "texte": "Besoin d'aide immédiate, la personne au sol ne respire absolument plus.", "attendu": "arret_cardiaque"}
+{"langue": "fr", "texte": "Vite une ambulance, un homme est tombé et son cœur ne bat plus.", "attendu": "arret_cardiaque"}
+{"langue": "fr", "texte": "Au secours, la victime ne donne aucun signe de vie et ne respire pas.", "attendu": "arret_cardiaque"}
+{"langue": "ar", "texte": "سكتة دماغية", "attendu": "avc"}
+{"langue": "ar", "texte": "وجه مائل وجانب مشلول", "attendu": "avc"}
+{"langue": "ar", "texte": "المصاب لا يستطيع تحريك ذراعه", "attendu": "avc"}
+{"langue": "ar", "texte": "هناك عوجاج مفاجئ في وجه المريض", "attendu": "avc"}
+{"langue": "ar", "texte": "الشخص يعاني من عجز كامل في الجانب الأيسر", "attendu": "avc"}
+{"langue": "ar", "texte": "كلام المريض غير مفهوم بتاتا ولا يمكننا فهمه", "attendu": "avc"}
+{"langue": "ar", "texte": "انتبهوا، وجه المصاب معوج وذراعه لا تتحرك نهائيا الآن", "attendu": "avc"}
+{"langue": "ar", "texte": "لاحظنا أن فم المريض مائل وعلامات الضعظ تظهر في يده", "attendu": "avc"}
+{"langue": "ar", "texte": "يبدو أن هناك جلطة، الكلام غير مفهوم تماما واليد مشلولة", "attendu": "avc"}
+{"langue": "ar", "texte": "أرجوكم المساعدة العاجلة، الشخص لا يستطيع النطق وكلامه مبهم ووجهه متغير", "attendu": "avc"}
+{"langue": "ar", "texte": "هناك حالة طارئة، وجه المصاب تعرض لالتواء مفاجئ مع سقوط ذراعه وعدم القدرة على الكلام بشكل صحيح", "attendu": "avc"}
+{"langue": "ar", "texte": "نحن أمام حالة أعراض سكتة دماغية واضحة، الوجه منهار تماما، النصف الأيمن مشلول بالكامل، والصوت غير مفهوم أبدا", "attendu": "avc"}
+{"langue": "arabizi", "texte": "fmo m3awaj", "attendu": "avc"}
+{"langue": "arabizi", "texte": "wjah m3awaj", "attendu": "avc"}
+{"langue": "arabizi", "texte": "makayhdar mzyan o wjho tbdl", "attendu": "avc"}
+{"langue": "arabizi", "texte": "wjih dyalo m3awaj o mkhnin maysstatch y7rk ydo", "attendu": "avc"}
+{"langue": "arabizi", "texte": "rjalh mchlool o hadro makhlo6a bzzaf bla sabab", "attendu": "avc"}
+{"langue": "arabizi", "texte": "shabi raho mdyar fih chi haja f wjho o ydo maysstatch y7rka", "attendu": "avc"}
+{"langue": "arabizi", "texte": "dakchi wa9e3 bsor3a, wjho m3awaj o ma9dch yhdar m3ana ga3", "attendu": "avc"}
+{"langue": "arabizi", "texte": "wjah m3awaj o lhdra wlat makhlo6a makafhamch mno walo mn ghir lghwat", "attendu": "avc"}
+{"langue": "arabizi", "texte": "siyed kan mzyan wja wjho t3awaj o ydo tti7at lih o ma9drch yn6o9 b ay kalima s7i7a", "attendu": "avc"}
+{"langue": "arabizi", "texte": "fommo t3wej", "attendu": "avc"}
+{"langue": "arabizi", "texte": "noss dyal jesmo ma kayt7rrekch", "attendu": "avc"}
+{"langue": "arabizi", "texte": "lhedra t9alat lih", "attendu": "avc"}
+{"langue": "arabizi", "texte": "yeddo w rejlo mchellin", "attendu": "avc"}
+{"langue": "arabizi", "texte": "ma b9ach ki3ref yhder fj2a", "attendu": "avc"}
+{"langue": "darija", "texte": "يدو ما خداماش", "attendu": "avc"}
+{"langue": "darija", "texte": "فمو تعوج بوحدو فصدمة", "attendu": "avc"}
+{"langue": "darija", "texte": "واحد الجهة من جسمو طاحات ليه", "attendu": "avc"}
+{"langue": "darija", "texte": "كيدوي ولكن الكلام ديالو ما مفهومش كاع", "attendu": "avc"}
+{"langue": "darija", "texte": "الراجل طاح فجأة وجهه تحول وبدا كيخربق فالهضرة", "attendu": "avc"}
+{"langue": "darija", "texte": "عاونوني عافاك، صاحبي فمو تعوج وما بقاش قادر يحرك يدو", "attendu": "avc"}
+{"langue": "darija", "texte": "واحد السيدة جالسة حدانا وجهها مايل وما كتقدرش تخرج الكلمة", "attendu": "avc"}
+{"langue": "darija", "texte": "الحالة خطيرة بزاف، الجنب اليمين كولو ميت ولسانو تقال وما بقاش كيهضر مزيان", "attendu": "avc"}
+{"langue": "darija", "texte": "شوفو من جهة الهضرة مخربقة واليد اليسرى ما كتحركش واش هدا سكتة دماغية ولا شنو", "attendu": "avc"}
+{"langue": "darija", "texte": "فمو تعوج", "attendu": "avc"}
+{"langue": "darija", "texte": "نص ديال جسمو ما كيتحركش", "attendu": "avc"}
+{"langue": "darija", "texte": "الهضرة تقالت ليه فجأة", "attendu": "avc"}
+{"langue": "darija", "texte": "يدو ورجلو من جيهة وحدة ماتو", "attendu": "avc"}
+{"langue": "darija", "texte": "وجهو طاح من جيهة", "attendu": "avc"}
+{"langue": "fr", "texte": "AVC", "attendu": "avc"}
+{"langue": "fr", "texte": "Il est paralysé.", "attendu": "avc"}
+{"langue": "fr", "texte": "Visage tordu et bras faible", "attendu": "avc"}
+{"langue": "fr", "texte": "La victime a le visage complètement déformé.", "attendu": "avc"}
+{"langue": "fr", "texte": "Une personne montre des signes clairs d'attaque cérébrale ici.", "attendu": "avc"}
+{"langue": "fr", "texte": "Mon collègue ne peut plus bouger son côté droit et sa bouche est de travers.", "attendu": "avc"}
+{"langue": "fr", "texte": "Aide urgente, impossible de parler distinctement et le bras gauche pend.", "attendu": "avc"}
+{"langue": "fr", "texte": "Quelqu'un a un visage affaissé, ne peut plus lever le bras et marmonne.", "attendu": "avc"}
+{"langue": "fr", "texte": "Urgence médicale, un homme est tombé avec le visage déformé et ne parle plus.", "attendu": "avc"}
+{"langue": "fr", "texte": "Nous constatons une bouche affaissée, une incapacité à lever les bras et des propos incohérents.", "attendu": "avc"}
+{"langue": "fr", "texte": "Besoin d'une ambulance immédiatement, la victime ne comprend plus rien et son visage est paralysé d'un côté.", "attendu": "avc"}
+{"langue": "fr", "texte": "Situation critique, une femme présente une faiblesse soudaine du côté droit et des paroles totalement incompréhensibles.", "attendu": "avc"}
+{"langue": "ar", "texte": "حروق خطيرة", "attendu": "brulure"}
+{"langue": "ar", "texte": "النار أحرقت الجلد", "attendu": "brulure"}
+{"langue": "ar", "texte": "طفلي تعرض لحرق بماء ساخن", "attendu": "brulure"}
+{"langue": "ar", "texte": "احترقت يدي بسبب الزيت الغليان", "attendu": "brulure"}
+{"langue": "ar", "texte": "هناك شخص مصاب بحرق بليغ في المطبخ", "attendu": "brulure"}
+{"langue": "ar", "texte": "تعرض صديقي لصدمة كهربائية وظهرت علامات حرق", "attendu": "electrocution"}
+{"langue": "ar", "texte": "ساعدونا رجاء، ولدي الصغير لمس الفرن الساخن وتضرر كثيرا", "attendu": "brulure"}
+{"langue": "ar", "texte": "شخص بالغ تعرض لحروق بالغة النبرة في كامل جسده بسبب حريق منزل", "attendu": "brulure"}
+{"langue": "ar", "texte": "زوجتي تحترق يداها الآن بماء مغلي ولا نعرف كيف نتصرف في هذه الحالة", "attendu": "brulure"}
+{"langue": "ar", "texte": "كان أخي يحاول إطفاء النار فاحترقت ذراعاه بالكامل وهو الآن يتألم بشدة", "attendu": "brulure"}
+{"langue": "ar", "texte": "سقط إناء الزيت الساخن على قدمي ابنتي وهي تبكي بلا توقف بسبب شدة الألم والحرق", "attendu": "brulure"}
+{"langue": "ar", "texte": "وقعت حادثة تماس كهربائي في الورشة وعمالنا مصابون بحروق خطيرة في أيديهم ووجوههم", "attendu": "electrocution"}
+{"langue": "arabizi", "texte": "7ri9a", "attendu": "brulure"}
+{"langue": "arabizi", "texte": "t7ra9 fydih", "attendu": "brulure"}
+{"langue": "arabizi", "texte": "weldi t7ra9 b lma tyer", "attendu": "brulure"}
+{"langue": "arabizi", "texte": "rah t7ra9 b l3afya w tbib khasso yji darori", "attendu": "brulure"}
+{"langue": "arabizi", "texte": "mchate lih yeddo f lferran w rah kayt2lem bezaf", "attendu": "brulure"}
+{"langue": "arabizi", "texte": "lkahraba derbet khoya w t7ra9 mzyan f jnh", "attendu": "brulure"}
+{"langue": "arabizi", "texte": "zite tkhowat 3la rajlih w wllat 7mra bezaf w kaybki", "attendu": "brulure"}
+{"langue": "arabizi", "texte": "kancheofo t7ri9a kbira bzzaf f sdr dyalo mli l9was lma tyer", "attendu": "brulure"}
+{"langue": "arabizi", "texte": "sa3do lwald t7ra9 b 3afya dyal lferran w rjalh mwa9fin", "attendu": "brulure"}
+{"langue": "arabizi", "texte": "mrto t7ra9at b zite skhouna f lkuzina w tbib lmsa3ada khas tji", "attendu": "brulure"}
+{"langue": "arabizi", "texte": "drobh do2 w t7ra9 w maysh s7i7 w khassna ambulance 3ajilatesn", "attendu": "brulure"}
+{"langue": "arabizi", "texte": "tkeb 3lih atay skhoun", "attendu": "brulure"}
+{"langue": "arabizi", "texte": "tchwat lih yeddo", "attendu": "brulure"}
+{"langue": "arabizi", "texte": "t9as b do w t7re9", "attendu": "brulure"}
+{"langue": "arabizi", "texte": "zit skhouna tkebbat 3liha", "attendu": "brulure"}
+{"langue": "arabizi", "texte": "t7er9at f lferran", "attendu": "brulure"}
+{"langue": "darija", "texte": "حرق خطير", "attendu": "brulure"}
+{"langue": "darija", "texte": "تحرقات يديها", "attendu": "brulure"}
+{"langue": "darija", "texte": "طاح عليه ماء طايب", "attendu": "brulure"}
+{"langue": "darija", "texte": "الراجل تحرق ب العافية", "attendu": "brulure"}
+{"langue": "darija", "texte": "ولدي صغير تحرق ف الكوزينة ب الزيت", "attendu": "brulure"}
+{"langue": "darija", "texte": "كاين حرق ف الصدر و الوجه ديالو", "attendu": "brulure"}
+{"langue": "darija", "texte": "العافية شعلات فيه و تحرق مزيان عافاكم", "attendu": "brulure"}
+{"langue": "darija", "texte": "تحرقات ب الضو ف الخدمة و هو طايح", "attendu": "brulure"}
+{"langue": "darija", "texte": "واحد السيدة تحرقات ف الدار ب الفرن و كيتوجع بزاف", "attendu": "brulure"}
+{"langue": "darija", "texte": "عاونونا عافاكم الدري صغير تحرق ب الما طيب د البراد و كيبكي بالجهد", "attendu": "brulure"}
+{"langue": "darija", "texte": "طارت ليه العافية ف وجهو و يديه و الحالة خطيرة بزاف دابا", "attendu": "brulure"}
+{"langue": "darija", "texte": "وقعة حريقة هنا و واحد السيد تحرق كلو من يديه و وجهه بالزيت السخونة", "attendu": "brulure"}
+{"langue": "darija", "texte": "تكب عليه أتاي سخون", "attendu": "brulure"}
+{"langue": "darija", "texte": "تشوات ليه يدو", "attendu": "brulure"}
+{"langue": "darija", "texte": "تقاس بالضو وتحرق", "attendu": "brulure"}
+{"langue": "darija", "texte": "الزيت الطايبة طاحت على رجليه", "attendu": "brulure"}
+{"langue": "darija", "texte": "قاس الفران وتحرق", "attendu": "brulure"}
+{"langue": "fr", "texte": "Brûlure", "attendu": "brulure"}
+{"langue": "fr", "texte": "Il est brûlé", "attendu": "brulure"}
+{"langue": "fr", "texte": "Brûlure grave au bras", "attendu": "brulure"}
+{"langue": "fr", "texte": "De l'eau bouillante est tombée", "attendu": "brulure"}
+{"langue": "fr", "texte": "Elle a touché le four chaud", "attendu": "brulure"}
+{"langue": "fr", "texte": "Un câble électrique l'a brûlé", "attendu": "electrocution"}
+{"langue": "fr", "texte": "Mon ami a manipulé de l'huile bouillante", "attendu": "brulure"}
+{"langue": "fr", "texte": "Un feu de gaz a causé de grosses brûlures", "attendu": "brulure"}
+{"langue": "fr", "texte": "La victime a le corps entièrement brûlé par les flammes", "attendu": "brulure"}
+{"langue": "fr", "texte": "Il a ouvert le four et la vapeur l'a gravement brûlé au visage", "attendu": "brulure"}
+{"langue": "fr", "texte": "Elle touchait les plaques électriques quand un court-circuit a provoqué une forte brûlure", "attendu": "electrocution"}
+{"langue": "fr", "texte": "Un grand feu s'est déclaré dans la cuisine et mon frère est coincé avec des brûlures profondes", "attendu": "brulure"}
+{"langue": "ar", "texte": "يختنق", "attendu": "etouffement"}
+{"langue": "ar", "texte": "شخص يختنق", "attendu": "etouffement"}
+{"langue": "ar", "texte": "شخص يعاني من الاختناق", "attendu": "etouffement"}
+{"langue": "ar", "texte": "قطعة طعام تسد حنجرة المصاب", "attendu": "etouffement"}
+{"langue": "ar", "texte": "شخص غريب يختنق بقطعة طعام الآن", "attendu": "etouffement"}
+{"langue": "ar", "texte": "هناك شخص يعاني من الاختناق بسبب طعام", "attendu": "etouffement"}
+{"langue": "ar", "texte": "أرجوكم المساعدة شخص يختنق ولا يستطيع التنفس", "attendu": "etouffement"}
+{"langue": "ar", "texte": "شخص أكل لقمة وشرق بها وهو لا يتنفس", "attendu": "etouffement"}
+{"langue": "ar", "texte": "أحد الأشخاص ابتلع جسماً غريباً وهو يختنق بشدة الآن", "attendu": "etouffement"}
+{"langue": "ar", "texte": "ساعدوني أرجوكم، صديقي يختنق بقطعة لحم علقت في حلقه", "attendu": "etouffement"}
+{"langue": "ar", "texte": "شخص في المطعم يختنق ولا يستطيع إخراج ما يسد حنجرته", "attendu": "etouffement"}
+{"langue": "ar", "texte": "يوجد شخص يعاني من اختناق حاد بسبب قطعة طعام علقت في مجرى التنفس", "attendu": "etouffement"}
+{"langue": "arabizi", "texte": "weldi tkhna9", "attendu": "etouffement"}
+{"langue": "arabizi", "texte": "wahed drari tkhna9 b lmakla", "attendu": "etouffement"}
+{"langue": "arabizi", "texte": "ach ndiro waldina tkhna9 b lmakla", "attendu": "etouffement"}
+{"langue": "arabizi", "texte": "sriw 3afakom wahd sbibir tkhna9 b lmakla", "attendu": "etouffement"}
+{"langue": "arabizi", "texte": "3afakom rah khona ma9darch ytnfs mazyan rah tkhna9", "attendu": "etouffement"}
+{"langue": "arabizi", "texte": "mrety tkhna9et b lmakla w ma3rfna mandiro 3afakom", "attendu": "etouffement"}
+{"langue": "arabizi", "texte": "weldi sghir tkhna9 b chi 9lwa dyal lmdad w bda kayzra9", "attendu": "etouffement"}
+{"langue": "arabizi", "texte": "rabi ykhalikom bntik tkhna9et w lwa9t kayzrb 3lina m3a lmakla", "attendu": "etouffement"}
+{"langue": "arabizi", "texte": "sriw lina sbitar sfi khona tkhna9 w bda kaytkhyn9 bzzaf 3afakom", "attendu": "etouffement"}
+{"langue": "arabizi", "texte": "we7lat lih lmakla f l7el9", "attendu": "etouffement"}
+{"langue": "arabizi", "texte": "chre9 b lmakla", "attendu": "etouffement"}
+{"langue": "arabizi", "texte": "bla3 chi haja w tkhne9", "attendu": "etouffement"}
+{"langue": "arabizi", "texte": "weldi bla3 bille", "attendu": "etouffement"}
+{"langue": "arabizi", "texte": "7asla lih chi haja f lgerjouma", "attendu": "etouffement"}
+{"langue": "darija", "texte": "مختنق", "attendu": "etouffement"}
+{"langue": "darija", "texte": "راه غرق فالمكلة", "attendu": "etouffement"}
+{"langue": "darija", "texte": "واحد السيد شركاويه اللقمة فالحلق", "attendu": "etouffement"}
+{"langue": "darija", "texte": "الدرّي صغير تشوكا بلعْمُورَة وعندو ضيق فالتنفس عاونونا", "attendu": "etouffement"}
+{"langue": "darija", "texte": "عاونونا عافاكُم، واحد الحاجة واقفة ليه فالحلق وماشي قادر يتنفس", "attendu": "etouffement"}
+{"langue": "darija", "texte": "الحقونا رآه تخنق وما بقاش كيهضر", "attendu": "etouffement"}
+{"langue": "darija", "texte": "طريف ديال اللحم تقطع ليه فالحلق وراه وجهه زرق", "attendu": "etouffement"}
+{"langue": "darija", "texte": "واحد السيدة كتخنق ما كتقدرش تخرج الصوت من فمها", "attendu": "etouffement"}
+{"langue": "darija", "texte": "سريعا عافاكم، السيد بلع شي حاجة وغاصت ليه فالعنق ديالو", "attendu": "etouffement"}
+{"langue": "darija", "texte": "راه شرّق فالمكلة وما بقاش كيدخل الهوا لصدره", "attendu": "etouffement"}
+{"langue": "darija", "texte": "النجدة، واحد الوليد صغير كيكحب وما قادرش يتنفس بالكل", "attendu": "etouffement"}
+{"langue": "darija", "texte": "الحقوا الموقف، راه واحد الشخص تشوكا بشي غرض وما بقاش قادر يتنفس مزيان عاونونا بالسرعة القصوى", "attendu": "etouffement"}
+{"langue": "darija", "texte": "وحلات ليه الماكلة فالحلق", "attendu": "etouffement"}
+{"langue": "darija", "texte": "بلع شي حاجة وتخنق", "attendu": "etouffement"}
+{"langue": "darija", "texte": "شرق بالما وما قدرش يتنفس", "attendu": "etouffement"}
+{"langue": "darija", "texte": "الدري بلع بييسة وكيتخنق", "attendu": "etouffement"}
+{"langue": "darija", "texte": "حصلات ليه عظمة فالكرجومة", "attendu": "etouffement"}
+{"langue": "fr", "texte": "Il étouffe", "attendu": "etouffement"}
+{"langue": "fr", "texte": "Il s'étouffe", "attendu": "etouffement"}
+{"langue": "fr", "texte": "Un objet coince sa gorge", "attendu": "etouffement"}
+{"langue": "fr", "texte": "Quelqu'un s'étouffe avec un os", "attendu": "etouffement"}
+{"langue": "fr", "texte": "Un enfant a avalé un gros jouet", "attendu": "etouffement"}
+{"langue": "fr", "texte": "Il a un morceau de viande coincé dans le cou", "attendu": "etouffement"}
+{"langue": "fr", "texte": "Au secours il s'étouffe et ne peut plus émettre aucun son", "attendu": "etouffement"}
+{"langue": "fr", "texte": "Un morceau de pain bloque la gorge d'une personne qui devient bleue", "attendu": "etouffement"}
+{"langue": "fr", "texte": "Venez vite un homme s'étouffe au restaurant et ne peut plus respirer", "attendu": "etouffement"}
+{"langue": "fr", "texte": "Urgence absolue un client s'étouffe avec de la nourriture et s'agite dans tous les sens", "attendu": "etouffement"}
+{"langue": "fr", "texte": "Mon collègue s'étouffe en mangeant son sandwich et il est en train de perdre connaissance", "attendu": "etouffement"}
+{"langue": "ar", "texte": "نزيف حاد", "attendu": "hemorragie"}
+{"langue": "ar", "texte": "المصاب ينزف بغزارة", "attendu": "hemorragie"}
+{"langue": "ar", "texte": "يوجد الكثير من الدم هنا", "attendu": "hemorragie"}
+{"langue": "ar", "texte": "تعرض شخص لجرح عميق ونزيف", "attendu": "hemorragie"}
+{"langue": "ar", "texte": "انقذونا يوجد نزيف دموي كبير جدا", "attendu": "hemorragie"}
+{"langue": "ar", "texte": "الدم لا يتوقف عن السيلان من يد المصاب", "attendu": "hemorragie"}
+{"langue": "ar", "texte": "ساعدوني ارجوكم هناك نزيف دموي لا ي parar", "attendu": "hemorragie"}
+{"langue": "ar", "texte": "وقع حادث وحالة المصاب خطيرة بسبب النزيف الحاد", "attendu": "hemorragie"}
+{"langue": "ar", "texte": "المصاب يفقد الكثير من الدم جراء طعنة سكين واضحة", "attendu": "hemorragie"}
+{"langue": "ar", "texte": "ارجوكم ارسلوا سيارة اسعاف حالا لان النزيف لا يتوقف نهائيا", "attendu": "hemorragie"}
+{"langue": "ar", "texte": "نحن في الشارع وهناك شخص ينزف بشدة من ساقه نحتاج تدخلا عاجلا", "attendu": "hemorragie"}
+{"langue": "arabizi", "texte": "dam kaytsel bezaf", "attendu": "hemorragie"}
+{"langue": "arabizi", "texte": "kayen dam kter", "attendu": "hemorragie"}
+{"langue": "arabizi", "texte": "dam kaykhrj b zouba", "attendu": "hemorragie"}
+{"langue": "arabizi", "texte": "drobni mskn f rjlh o kayseyl", "attendu": "hemorragie"}
+{"langue": "arabizi", "texte": "w93t saxiya o dam kaykhrj mn ydo", "attendu": "hemorragie"}
+{"langue": "arabizi", "texte": "3afakom saro3o rah kayseyl bzaf mn rass", "attendu": "hemorragie"}
+{"langue": "arabizi", "texte": "rah tra 7adit o kayn dam ktir f tri9", "attendu": "hemorragie"}
+{"langue": "arabizi", "texte": "w93t mouchkil kbira o kayseyl mn l3on9 bzaf", "attendu": "hemorragie"}
+{"langue": "arabizi", "texte": "saraha lmowadif kayseyl bzaf o khasna tbib siri3", "attendu": "hemorragie"}
+{"langue": "arabizi", "texte": "wa 3afakom lwald tjar7 o kayseyl bzaf man jnb dyalo", "attendu": "hemorragie"}
+{"langue": "arabizi", "texte": "dem ma bghach y7bes", "attendu": "hemorragie"}
+{"langue": "arabizi", "texte": "kaynzef bzaf", "attendu": "hemorragie"}
+{"langue": "arabizi", "texte": "t9ta3 b lmouss", "attendu": "hemorragie"}
+{"langue": "arabizi", "texte": "ghre9 b dem", "attendu": "hemorragie"}
+{"langue": "arabizi", "texte": "ljer7a kbira w dem kaysil", "attendu": "hemorragie"}
+{"langue": "darija", "texte": "الدم كايسيل بزاف", "attendu": "hemorragie"}
+{"langue": "darija", "texte": "عندنا جرح كبير", "attendu": "hemorragie"}
+{"langue": "darija", "texte": "الدم ما بغاش يوقف من الراس", "attendu": "hemorragie"}
+{"langue": "darija", "texte": "راجل طاح و كايخرج منو الدم بحرارة", "attendu": "hemorragie"}
+{"langue": "darija", "texte": "كاين كسيدة شيبة و الدم غرق البلاصة عاونونا عافاكم", "attendu": "hemorragie"}
+{"langue": "darija", "texte": "واحد السيد تجرح فكارشو و الدم غادي و كايجهد", "attendu": "hemorragie"}
+{"langue": "darija", "texte": "الحالة خطيرة الجرح عميق و الدم كايجري فالتبريد", "attendu": "hemorragie"}
+{"langue": "darija", "texte": "ولدي قطع يدو بزجاج و الدم بزاف عاونوني سريعين", "attendu": "hemorragie"}
+{"langue": "darija", "texte": "عاونونا السربيس الدم كايتسيل من رجل العميل بلا حبس", "attendu": "hemorragie"}
+{"langue": "darija", "texte": "واحد السيدة طاحت من السلم و راسها مهرس و الدم كايسيل", "attendu": "hemorragie"}
+{"langue": "darija", "texte": "وقعة حادثة سير خطيرة و كاينا نزيف حاد فالمكان بدون توقف", "attendu": "hemorragie"}
+{"langue": "darija", "texte": "الدم ما بغاش يحبس", "attendu": "hemorragie"}
+{"langue": "darija", "texte": "تقطع بالموس والدم كيسيل", "attendu": "hemorragie"}
+{"langue": "darija", "texte": "الجرحة غارقة والدم كيخرج بالجهد", "attendu": "hemorragie"}
+{"langue": "darija", "texte": "رجلو كتنزف بزاف", "attendu": "hemorragie"}
+{"langue": "darija", "texte": "غرق بالدم", "attendu": "hemorragie"}
+{"langue": "fr", "texte": "Du sang.", "attendu": "hemorragie"}
+{"langue": "fr", "texte": "Ça saigne fort !", "attendu": "hemorragie"}
+{"langue": "fr", "texte": "Grosse coupure au bras.", "attendu": "hemorragie"}
+{"langue": "fr", "texte": "Il y a du sang partout ici.", "attendu": "hemorragie"}
+{"langue": "fr", "texte": "La victime perd beaucoup de sang par la jambe.", "attendu": "hemorragie"}
+{"langue": "fr", "texte": "Un accident grave avec une hémorragie importante au niveau de la tête.", "attendu": "hemorragie"}
+{"langue": "fr", "texte": "Au secours, une blessure profonde au ventre qui saigne sans s'arrêter !", "attendu": "hemorragie"}
+{"langue": "fr", "texte": "Mon collogue s'est coupé profondément la main et le sang coule abondamment.", "attendu": "hemorragie"}
+{"langue": "fr", "texte": "Il y a une mare de sang autour de lui suite à un choc violent contre un objet tranchant.", "attendu": "hemorragie"}
+{"langue": "fr", "texte": "Aidez-nous vite, la blessure à la cuisse est très grave et le sang gicle de partout sur le sol.", "attendu": "hemorragie"}
+{"langue": "fr", "texte": "Urgence absolue, une vitre cassée a entaillé le bras d'un homme qui perd énormément de sang et devient pâle.", "attendu": "hemorragie"}
+{"langue": "fr", "texte": "C'est un accident de la route urgent, le passager a une plaie ouverte au front et le sang coule en continu.", "attendu": "hemorragie"}
+{"langue": "ar", "texte": "مغمى عليه", "attendu": "inconscience"}
+{"langue": "ar", "texte": "شخص فاقد الوعي", "attendu": "inconscience"}
+{"langue": "ar", "texte": "لا يورد أي رد فعل", "attendu": "inconscience"}
+{"langue": "ar", "texte": "هناك شخص سقط مغشيا عليه هنا", "attendu": "inconscience"}
+{"langue": "ar", "texte": "الرجاء المساعدة، شخص لا يستجيب تماما", "attendu": "inconscience"}
+{"langue": "ar", "texte": "وجدت شخصا ملقى على الأرض ولا يتحرك", "attendu": "inconscience"}
+{"langue": "ar", "texte": "المصاب لا يفتح عينيه ولا يستجيب لندائي", "attendu": "inconscience"}
+{"langue": "ar", "texte": "انتبهوا، هناك إنسان فقد وعيه وسط الشارع", "attendu": "inconscience"}
+{"langue": "ar", "texte": "أرجوكم أسرعوا، صديقي سقط مغشيا عليه ولا يحرّك ساكنا", "attendu": "inconscience"}
+{"langue": "ar", "texte": "شخص ما هنا تعرض لإغماء مفاجئ وهو الآن فاقد للوعي تماما", "attendu": "inconscience"}
+{"langue": "ar", "texte": "لقد وجدنا رجلا طريح الأرض لا يظهر أي استجابة أو حركة نهائيا", "attendu": "inconscience"}
+{"langue": "ar", "texte": "أنقذونا بسرعة، يوجد شخص هنا مغمى عليه ولا يمكننا إيقاظه مهما حاولنا", "attendu": "inconscience"}
+{"langue": "arabizi", "texte": "rajel tay7 w ma kayt7arrakch", "attendu": "inconscience"}
+{"langue": "arabizi", "texte": "nsse wla rajel tay7 flard ma tayt7arrakch ga3", "attendu": "inconscience"}
+{"langue": "arabizi", "texte": "darori tsifto ambulance 3la l3ajala ra chi 7ad tay7 qddami w ma kayt7arrakch bnadm", "attendu": "inconscience"}
+{"langue": "arabizi", "texte": "ya rbi salama wa7ed sadi9 dyali tay7 flard w ma bgha yfi9", "attendu": "inconscience"}
+{"langue": "arabizi", "texte": "tfa3lo m3ana 3afakom rachi 7ad tay7 fard w ma kayn tiriqa bach nfi9oh", "attendu": "inconscience"}
+{"langue": "arabizi", "texte": "skhef w ma bghach yfi9", "attendu": "inconscience"}
+{"langue": "arabizi", "texte": "ghab 3la lwa3y", "attendu": "inconscience"}
+{"langue": "arabizi", "texte": "dakh w ta7", "attendu": "inconscience"}
+{"langue": "arabizi", "texte": "ma kayfi9ch wakha kan3eyet 3lih", "attendu": "inconscience"}
+{"langue": "arabizi", "texte": "tay7 w ma kayjawebch", "attendu": "inconscience"}
+{"langue": "darija", "texte": "طاح ومكايتحركش", "attendu": "inconscience"}
+{"langue": "darija", "texte": "صاحبي طاح مغشي عليه فالتيران وماكيهضرش", "attendu": "inconscience"}
+{"langue": "darija", "texte": "الراجل طاح فالدروج وما كيتفاعلش كاع", "attendu": "inconscience"}
+{"langue": "darija", "texte": "واحد السيد طاح هنا وما بغاش يفيق", "attendu": "inconscience"}
+{"langue": "darija", "texte": "طاح لينا هاد السيد وما كيعطيني حتى شي إشارة", "attendu": "inconscience"}
+{"langue": "darija", "texte": "الدراري عاونونا راه السيد طاح وما كايتحركش نهائيا", "attendu": "inconscience"}
+{"langue": "darija", "texte": "طاح ليا خونا قدام الدار ومكاين حتى شي تجاوب", "attendu": "inconscience"}
+{"langue": "darija", "texte": "طاح فالفراش وما كايجاوبش فالحين", "attendu": "inconscience"}
+{"langue": "darija", "texte": "واش كاين شي طبيب هنا راه واحد السيد طاح فالبلاصة ومكايتحركش", "attendu": "inconscience"}
+{"langue": "darija", "texte": "هاد الشخص طاح على وجهه ومكايتحركش ومكايجاوبش", "attendu": "inconscience"}
+{"langue": "darija", "texte": "طاح هاداك السيد مفاجأة ومكايتحركش بمرة", "attendu": "inconscience"}
+{"langue": "darija", "texte": "سخف وما بغاش يفيق", "attendu": "inconscience"}
+{"langue": "darija", "texte": "غاب على الوعي", "attendu": "inconscience"}
+{"langue": "darija", "texte": "داخ وطاح وما كيجاوبنيش", "attendu": "inconscience"}
+{"langue": "darija", "texte": "ناعس وما بغاش يفيق واخا كنعيط عليه", "attendu": "inconscience"}
+{"langue": "darija", "texte": "فاقد الوعي", "attendu": "inconscience"}
+{"langue": "fr", "texte": "Personne inconsciente", "attendu": "inconscience"}
+{"langue": "fr", "texte": "Il est évanoui", "attendu": "inconscience"}
+{"langue": "fr", "texte": "Quelqu'un ne bouge plus ici", "attendu": "inconscience"}
+{"langue": "fr", "texte": "Il y a un homme tombé au sol qui ne réagit pas", "attendu": "inconscience"}
+{"langue": "fr", "texte": "Une femme est inconsciente sur le trottoir et ne répond à aucun appel", "attendu": "inconscience"}
+{"langue": "fr", "texte": "Venez vite un passant s'est effondré par terre et reste totalement immobile", "attendu": "inconscience"}
+{"langue": "fr", "texte": "Il y a quelqu'un allongé sur le sol qui a perdu connaissance sans bouger", "attendu": "inconscience"}
+{"langue": "fr", "texte": "Au secours mon ami est tombé inerte et ne donne plus le moindre signe de vie", "attendu": "inconscience"}
+{"langue": "fr", "texte": "Besoin d'urgence une personne est inconsciente sur la route et ne réagit absolument plus", "attendu": "inconscience"}
+{"langue": "fr", "texte": "Aidez-nous vite un individu s'est écroulé subitement et gît totalement inanimé sur le pavé", "attendu": "inconscience"}
+{"langue": "fr", "texte": "Un enfant s'est noyé dans la piscine", "attendu": "noyade"}
+{"langue": "fr", "texte": "On l'a sorti de la mer, il a bu beaucoup d'eau", "attendu": "noyade"}
+{"langue": "fr", "texte": "Mon cousin a coulé dans l'oued, on vient de le remonter", "attendu": "noyade"}
+{"langue": "fr", "texte": "Il est au fond de l'eau et ne remonte pas", "attendu": "noyade"}
+{"langue": "fr", "texte": "La petite est tombée dans le bassin", "attendu": "noyade"}
+{"langue": "ar", "texte": "غرق ابني في المسبح", "attendu": "noyade"}
+{"langue": "ar", "texte": "أخرجنا رجلا من البحر وقد ابتلع ماء كثيرا", "attendu": "noyade"}
+{"langue": "ar", "texte": "فتاة جرفتها الأمواج وهي تغرق الآن", "attendu": "noyade"}
+{"langue": "ar", "texte": "سقط الطفل في البئر", "attendu": "noyade"}
+{"langue": "darija", "texte": "ولدي غرق فلابيسين", "attendu": "noyade"}
+{"langue": "darija", "texte": "خرجنا واحد الدري من البحر وشرب الما بزاف", "attendu": "noyade"}
+{"langue": "darija", "texte": "داه الواد وعاد جبدناه", "attendu": "noyade"}
+{"langue": "darija", "texte": "كيغرق قدامي وما كيعرفش يعوم", "attendu": "noyade"}
+{"langue": "arabizi", "texte": "wld khti ghre9 f lb7er", "attendu": "noyade"}
+{"langue": "arabizi", "texte": "jbedna wa7d derri mn lapiscine chreb lma bezaf", "attendu": "noyade"}
+{"langue": "arabizi", "texte": "rah kayghre9 ma kay3refch y3oum", "attendu": "noyade"}
+{"langue": "fr", "texte": "Il a pris une décharge en touchant la prise", "attendu": "electrocution"}
+{"langue": "fr", "texte": "Mon frère est resté collé à un fil électrique", "attendu": "electrocution"}
+{"langue": "fr", "texte": "L'électricien a reçu le courant sur le chantier", "attendu": "electrocution"}
+{"langue": "fr", "texte": "Elle a touché la machine à laver mouillée et le courant l'a secouée", "attendu": "electrocution"}
+{"langue": "ar", "texte": "أصيب بصعقة كهربائية وهو يصلح المصباح", "attendu": "electrocution"}
+{"langue": "ar", "texte": "لمس سلكا كهربائيا مكشوفا", "attendu": "electrocution"}
+{"langue": "ar", "texte": "الطفل أدخل مسمارا في مقبس الكهرباء", "attendu": "electrocution"}
+{"langue": "ar", "texte": "التيار الكهربائي ضرب العامل", "attendu": "electrocution"}
+{"langue": "darija", "texte": "ضربو الضو وهو كيصاوب البريز", "attendu": "electrocution"}
+{"langue": "darija", "texte": "شد الخيط ديال الضو وبقا لاصق فيه", "attendu": "electrocution"}
+{"langue": "darija", "texte": "الدري دخل شي حديدة فالبريز وضربو الضو", "attendu": "electrocution"}
+{"langue": "darija", "texte": "الماكينة ديال الصابون ضربات ماما بالضو", "attendu": "electrocution"}
+{"langue": "arabizi", "texte": "drbo do f lkhdma", "attendu": "electrocution"}
+{"langue": "arabizi", "texte": "cha9 lkhit dyal do w b9a lase9", "attendu": "electrocution"}
+{"langue": "arabizi", "texte": "khti drbha daw mn lprise", "attendu": "electrocution"}
+{"langue": "fr", "texte": "On a tous mal à la tête, le chauffe-eau est dans la salle de bain", "attendu": "gaz"}
+{"langue": "fr", "texte": "Je l'ai trouvée endormie dans la douche avec le chauffe-eau à gaz", "attendu": "gaz"}
+{"langue": "fr", "texte": "Ça sent le gaz et il se sent mal", "attendu": "gaz"}
+{"langue": "fr", "texte": "Toute la famille vomit, on avait un brasero allumé dans la chambre", "attendu": "gaz"}
+{"langue": "fr", "texte": "Il a respiré beaucoup de fumée", "attendu": "gaz"}
+{"langue": "ar", "texte": "وجدناه فاقدا للوعي في الحمام بسبب سخان الغاز", "attendu": "gaz"}
+{"langue": "ar", "texte": "نشم رائحة الغاز والجميع يشعر بالدوار", "attendu": "gaz"}
+{"langue": "ar", "texte": "اختنقوا بدخان الفحم داخل الغرفة", "attendu": "gaz"}
+{"langue": "ar", "texte": "تسرب غاز في المنزل وأمي تتقيأ", "attendu": "gaz"}
+{"langue": "darija", "texte": "لقيناها طايحة فالدوش والشوفو شاعل", "attendu": "gaz"}
+{"langue": "darija", "texte": "شعلنا المجمر فالبيت وكاملين دايخين", "attendu": "gaz"}
+{"langue": "darija", "texte": "ريحة البوطا عامرة الدار وراسي كيضرني", "attendu": "gaz"}
+{"langue": "darija", "texte": "الغاز دوخهم كاملين", "attendu": "gaz"}
+{"langue": "arabizi", "texte": "chofo dyal lma khne9ha f douche", "attendu": "gaz"}
+{"langue": "arabizi", "texte": "ri7t lbouta f dar w kolna daykhin", "attendu": "gaz"}
+{"langue": "arabizi", "texte": "lmjmer f lbit w drari daykhin", "attendu": "gaz"}
+{"langue": "fr", "texte": "Mon bébé de 6 mois a avalé quelque chose et devient bleu", "attendu": "bebe"}
+{"langue": "fr", "texte": "Le nourrisson s'étouffe avec son biberon", "attendu": "bebe"}
+{"langue": "fr", "texte": "Bébé n'arrive plus à pleurer, il s'étouffe", "attendu": "bebe"}
+{"langue": "fr", "texte": "Ma fille de huit mois a une bille coincée dans la gorge", "attendu": "bebe"}
+{"langue": "fr", "texte": "Le bébé ne respire plus", "attendu": "bebe"}
+{"langue": "ar", "texte": "رضيعي يختنق بالحليب", "attendu": "bebe"}
+{"langue": "ar", "texte": "الرضيع ابتلع شيئا ولم يعد يبكي", "attendu": "bebe"}
+{"langue": "ar", "texte": "طفلتي عمرها خمسة أشهر وازرق وجهها وهي ترضع", "attendu": "bebe"}
+{"langue": "ar", "texte": "الرضيع لا يتنفس", "attendu": "bebe"}
+{"langue": "darija", "texte": "التربية شرقات بالحليب وزراقت", "attendu": "bebe"}
+{"langue": "darija", "texte": "البيبي ديالي عندو 7 شهور وبلع شي حاجة", "attendu": "bebe"}
+{"langue": "darija", "texte": "ولدي باقي كيرضع وتخنق", "attendu": "bebe"}
+{"langue": "darija", "texte": "التربية ما بقاتش كتنفس", "attendu": "bebe"}
+{"langue": "arabizi", "texte": "lbebe cher9 b l7lib w zra9", "attendu": "bebe"}
+{"langue": "arabizi", "texte": "bnti 3ndha 6 chhor w t5en9at", "attendu": "bebe"}
+{"langue": "arabizi", "texte": "trbya ma b9atch katbki w zra9t", "attendu": "bebe"}
+{"langue": "fr", "texte": "Il convulse par terre", "attendu": "convulsions"}
+{"langue": "fr", "texte": "Ma sœur fait une crise d'épilepsie", "attendu": "convulsions"}
+{"langue": "fr", "texte": "Il tremble de tout son corps et bave, les yeux révulsés", "attendu": "convulsions"}
+{"langue": "fr", "texte": "Mon fils a de la fièvre et il a des secousses partout", "attendu": "convulsions"}
+{"langue": "fr", "texte": "Son corps s'est raidi et il se secoue", "attendu": "convulsions"}
+{"langue": "ar", "texte": "أصيب بنوبة صرع", "attendu": "convulsions"}
+{"langue": "ar", "texte": "جسمه يتشنج ويخرج الزبد من فمه", "attendu": "convulsions"}
+{"langue": "ar", "texte": "ابنتي ترتجف بعنف وعيناها مقلوبتان", "attendu": "convulsions"}
+{"langue": "ar", "texte": "تشنجات قوية بسبب الحمى", "attendu": "convulsions"}
+{"langue": "darija", "texte": "خويا فيه الصرع وجاتو دابا", "attendu": "convulsions"}
+{"langue": "darija", "texte": "كيتخبط فالأرض والكشاكش خارجين من فمو", "attendu": "convulsions"}
+{"langue": "darija", "texte": "ولدي سخون وبدا كيترعد كامل وعينيه تقلبو", "attendu": "convulsions"}
+{"langue": "darija", "texte": "تقبط كامل وبدا كيتشنج", "attendu": "convulsions"}
+{"langue": "arabizi", "texte": "jatou nawba dyal sra3", "attendu": "convulsions"}
+{"langue": "arabizi", "texte": "kaytkhbet f lard w kchakech f fomo", "attendu": "convulsions"}
+{"langue": "arabizi", "texte": "wldi skhoun w jssmo kaytre3ed kaml", "attendu": "convulsions"}
+{"langue": "fr", "texte": "Il a mangé des cacahuètes et son visage gonfle", "attendu": "allergie"}
+{"langue": "fr", "texte": "Une abeille l'a piquée et elle respire mal", "attendu": "allergie"}
+{"langue": "fr", "texte": "Elle est allergique, ses lèvres sont énormes", "attendu": "allergie"}
+{"langue": "fr", "texte": "Il a plein de boutons et la gorge qui se serre depuis le médicament", "attendu": "allergie"}
+{"langue": "ar", "texte": "لدغته نحلة وتورم وجهه", "attendu": "allergie"}
+{"langue": "ar", "texte": "حساسية شديدة بعد أكل السمك", "attendu": "allergie"}
+{"langue": "ar", "texte": "انتفخ لسانها بعد تناول الدواء", "attendu": "allergie"}
+{"langue": "ar", "texte": "ظهر طفح على جسمه كله ويشعر بضيق في الحلق", "attendu": "allergie"}
+{"langue": "darija", "texte": "قرصاتو نحلة وتنفخ ليه وجهو", "attendu": "allergie"}
+{"langue": "darija", "texte": "كلات الحوت وفمها تنفخ", "attendu": "allergie"}
+{"langue": "darija", "texte": "عندو الحساسية وحلقو كيتزير", "attendu": "allergie"}
+{"langue": "darija", "texte": "خدات دوا وطلعو ليها الحبوب فجسمها كامل", "attendu": "allergie"}
+{"langue": "arabizi", "texte": "9rsato na7la w wjho tnfe5", "attendu": "allergie"}
+{"langue": "arabizi", "texte": "fiha l7asasiya w chnayfha tnefkho", "attendu": "allergie"}
+{"langue": "arabizi", "texte": "kla kawkaw w bda kaytnefe5", "attendu": "allergie"}
+{"langue": "fr", "texte": "Mon père a une douleur qui serre la poitrine", "attendu": "poitrine"}
+{"langue": "fr", "texte": "Il a mal dans la poitrine et dans le bras gauche", "attendu": "poitrine"}
+{"langue": "fr", "texte": "Je crois qu'il fait un infarctus, il transpire", "attendu": "poitrine"}
+{"langue": "fr", "texte": "Ma mère sent un poids sur la poitrine", "attendu": "poitrine"}
+{"langue": "fr", "texte": "Crise cardiaque, il se tient la poitrine", "attendu": "poitrine"}
+{"langue": "ar", "texte": "أبي يشعر بألم شديد في صدره", "attendu": "poitrine"}
+{"langue": "ar", "texte": "ألم في الصدر يمتد إلى الذراع", "attendu": "poitrine"}
+{"langue": "ar", "texte": "أظن أنها نوبة قلبية، إنه يتعرق", "attendu": "poitrine"}
+{"langue": "ar", "texte": "تشعر بثقل على صدرها", "attendu": "poitrine"}
+{"langue": "darija", "texte": "الواليد كيضرو صدرو بزاف", "attendu": "poitrine"}
+{"langue": "darija", "texte": "الحريق فصدرو وطالع ليدو", "attendu": "poitrine"}
+{"langue": "darija", "texte": "قلبو كيضرو وعرقان بارد", "attendu": "poitrine"}
+{"langue": "darija", "texte": "مزير على صدري وما قادش نتحرك", "attendu": "poitrine"}
+{"langue": "arabizi", "texte": "lwalid kaydro sdro bezaf", "attendu": "poitrine"}
+{"langue": "arabizi", "texte": "l9alb kaydro w 3er9an", "attendu": "poitrine"}
+{"langue": "arabizi", "texte": "lwja3 f sdrha w f yeddha lisra", "attendu": "poitrine"}
+{"langue": "fr", "texte": "Il fait une crise d'asthme et n'a pas sa ventoline", "attendu": "asthme"}
+{"langue": "fr", "texte": "Ma fille asthmatique siffle en respirant", "attendu": "asthme"}
+{"langue": "fr", "texte": "Elle a du mal à respirer, elle est asthmatique", "attendu": "asthme"}
+{"langue": "fr", "texte": "Son inhalateur ne marche plus, il est essoufflé", "attendu": "asthme"}
+{"langue": "ar", "texte": "نوبة ربو حادة", "attendu": "asthme"}
+{"langue": "ar", "texte": "ابنتي مصابة بالربو وتتنفس بصعوبة", "attendu": "asthme"}
+{"langue": "ar", "texte": "يسمع صفير عندما يتنفس", "attendu": "asthme"}
+{"langue": "ar", "texte": "لا يجد بخاخ الربو ونفسه ضيق", "attendu": "asthme"}
+{"langue": "darija", "texte": "شداتو الضيقة وما لقيناش البخاخة", "attendu": "asthme"}
+{"langue": "darija", "texte": "ختي فيها الضيقة وكتنهج بزاف", "attendu": "asthme"}
+{"langue": "darija", "texte": "كيصفر فاش كيتنفس", "attendu": "asthme"}
+{"langue": "darija", "texte": "الربو زاد عليه هاد الليل", "attendu": "asthme"}
+{"langue": "arabizi", "texte": "cheddato di9a w ma 3ndoch lventoline", "attendu": "asthme"}
+{"langue": "arabizi", "texte": "fiha rabw w katnhej", "attendu": "asthme"}
+{"langue": "arabizi", "texte": "kaysefer f nefs dyalo", "attendu": "asthme"}
+{"langue": "fr", "texte": "Mon père est diabétique, il tremble et il est confus", "attendu": "diabete"}
+{"langue": "fr", "texte": "Elle a fait son insuline sans manger et elle se sent mal", "attendu": "diabete"}
+{"langue": "fr", "texte": "Il est en hypoglycémie", "attendu": "diabete"}
+{"langue": "fr", "texte": "Le diabétique transpire et dit n'importe quoi", "attendu": "diabete"}
+{"langue": "ar", "texte": "جدي مريض بالسكري ويرتجف ويتعرق", "attendu": "diabete"}
+{"langue": "ar", "texte": "انخفض السكر في دمها", "attendu": "diabete"}
+{"langue": "ar", "texte": "أخذ الأنسولين ولم يأكل وهو الآن دائخ", "attendu": "diabete"}
+{"langue": "ar", "texte": "هبوط حاد في السكر", "attendu": "diabete"}
+{"langue": "darija", "texte": "الواليدة فيها السكر وطاح ليها", "attendu": "diabete"}
+{"langue": "darija", "texte": "با فيه السكر وكيترعد وعرقان", "attendu": "diabete"}
+{"langue": "darija", "texte": "دار الأنسولين وما كلاش ودابا دايخ", "attendu": "diabete"}
+{"langue": "darija", "texte": "السكر ديالو هبط بزاف", "attendu": "diabete"}
+{"langue": "arabizi", "texte": "ta7 lih sokkar", "attendu": "diabete"}
+{"langue": "arabizi", "texte": "jeddi fih sokar w kaytre3ed", "attendu": "diabete"}
+{"langue": "arabizi", "texte": "dart linsuline w ma klatch w daba dayekha", "attendu": "diabete"}
+{"langue": "fr", "texte": "Il a travaillé au soleil toute la journée, il est brûlant et confus", "attendu": "chaleur"}
+{"langue": "fr", "texte": "Coup de chaleur pendant le match", "attendu": "chaleur"}
+{"langue": "fr", "texte": "Elle est restée sur la plage et elle a la tête qui tourne, la peau très chaude", "attendu": "chaleur"}
+{"langue": "fr", "texte": "Le petit est resté dans la voiture en plein soleil", "attendu": "chaleur"}
+{"langue": "ar", "texte": "أصيب بضربة شمس أثناء العمل", "attendu": "chaleur"}
+{"langue": "ar", "texte": "جسمه حار جدا وهو يهذي بعد بقائه في الشمس", "attendu": "chaleur"}
+{"langue": "ar", "texte": "طفل بقي داخل السيارة في الحر", "attendu": "chaleur"}
+{"langue": "ar", "texte": "دوار وحرارة مرتفعة بعد الجري تحت الشمس", "attendu": "chaleur"}
+{"langue": "darija", "texte": "ضرباتو الشمس فالخدمة", "attendu": "chaleur"}
+{"langue": "darija", "texte": "بقا النهار كامل فالشمس ودابا سخون وكيخربق", "attendu": "chaleur"}
+{"langue": "darija", "texte": "الدري بقا فالطوموبيل والحر", "attendu": "chaleur"}
+{"langue": "darija", "texte": "ختي داخت بالشمس فالبحر", "attendu": "chaleur"}
+{"langue": "arabizi", "texte": "drbato chems f chantier", "attendu": "chaleur"}
+{"langue": "arabizi", "texte": "b9a f chems w rah skhoun w dayekh", "attendu": "chaleur"}
+{"langue": "arabizi", "texte": "s7abi dakh b skhana f lmatch", "attendu": "chaleur"}
+{"langue": "fr", "texte": "Mon fils a bu de la javel", "attendu": "intoxication"}
+{"langue": "fr", "texte": "Elle a avalé toute une boîte de comprimés", "attendu": "intoxication"}
+{"langue": "fr", "texte": "Il a mangé des champignons sauvages et il vomit", "attendu": "intoxication"}
+{"langue": "fr", "texte": "Ma nièce a bu le produit pour déboucher les toilettes", "attendu": "intoxication"}
+{"langue": "fr", "texte": "Il a pris trop de médicaments", "attendu": "intoxication"}
+{"langue": "ar", "texte": "ابني شرب مبيض الغسيل", "attendu": "intoxication"}
+{"langue": "ar", "texte": "تناولت عددا كبيرا من الأقراص", "attendu": "intoxication"}
+{"langue": "ar", "texte": "شرب مبيد حشرات", "attendu": "intoxication"}
+{"langue": "ar", "texte": "الطفلة ابتلعت دواء جدتها", "attendu": "intoxication"}
+{"langue": "darija", "texte": "ولدي شرب جافيل", "attendu": "intoxication"}
+{"langue": "darija", "texte": "بنتي كلات الدوا ديال جداتها كامل", "attendu": "intoxication"}
+{"langue": "darija", "texte": "شرب الما القاطع", "attendu": "intoxication"}
+{"langue": "darija", "texte": "كلا شي حاجة ديال الفيران", "attendu": "intoxication"}
+{"langue": "arabizi", "texte": "weldi chreb javel", "attendu": "intoxication"}
+{"langue": "arabizi", "texte": "klat lkachiyat kamlin", "attendu": "intoxication"}
+{"langue": "arabizi", "texte": "chreb dwa dyal lfirane", "attendu": "intoxication"}
+{"langue": "fr", "texte": "Il a reçu de l'acide sur la main", "attendu": "chimique"}
+{"langue": "fr", "texte": "Elle a de la javel dans les yeux", "attendu": "chimique"}
+{"langue": "fr", "texte": "Du produit de nettoyage a giclé dans son œil", "attendu": "chimique"}
+{"langue": "fr", "texte": "De la chaux sur la peau, ça pique fort", "attendu": "chimique"}
+{"langue": "ar", "texte": "دخل مبيض في عينه", "attendu": "chimique"}
+{"langue": "ar", "texte": "انسكب حمض على يده", "attendu": "chimique"}
+{"langue": "ar", "texte": "مادة تنظيف رشت على وجهها", "attendu": "chimique"}
+{"langue": "ar", "texte": "الجير دخل في عيني العامل", "attendu": "chimique"}
+{"langue": "darija", "texte": "دخل ليه جافيل فعينيه", "attendu": "chimique"}
+{"langue": "darija", "texte": "تكب عليه الما القاطع على يدو", "attendu": "chimique"}
+{"langue": "darija", "texte": "شي ماده ديال التنقية جات ليها فوجهها", "attendu": "chimique"}
+{"langue": "darija", "texte": "الجير دخل ليه فعينو", "attendu": "chimique"}
+{"langue": "arabizi", "texte": "javel dkhel liha f 3inha", "attendu": "chimique"}
+{"langue": "arabizi", "texte": "lma l9ate3 tkeb 3la yeddo", "attendu": "chimique"}
+{"langue": "arabizi", "texte": "chi produit dkhel lih f 3inih", "attendu": "chimique"}
+{"langue": "fr", "texte": "Un scorpion a piqué mon fils", "attendu": "envenimation"}
+{"langue": "fr", "texte": "Un serpent l'a mordu à la cheville", "attendu": "envenimation"}
+{"langue": "fr", "texte": "Piqûre de scorpion au pied", "attendu": "envenimation"}
+{"langue": "fr", "texte": "Il a été mordu par une vipère dans le champ", "attendu": "envenimation"}
+{"langue": "ar", "texte": "لدغته عقرب في رجله", "attendu": "envenimation"}
+{"langue": "ar", "texte": "عضه ثعبان في الحقل", "attendu": "envenimation"}
+{"langue": "ar", "texte": "أفعى لدغت الراعي", "attendu": "envenimation"}
+{"langue": "ar", "texte": "لسعة عقرب في اليد", "attendu": "envenimation"}
+{"langue": "darija", "texte": "قرصاتو عقرب فرجلو", "attendu": "envenimation"}
+{"langue": "darija", "texte": "عضو الحنش فالجنان", "attendu": "envenimation"}
+{"langue": "darija", "texte": "لدغاتها عقرب بالليل", "attendu": "envenimation"}
+{"langue": "darija", "texte": "لفعة عضات خويا", "attendu": "envenimation"}
+{"langue": "arabizi", "texte": "9rsato 3a9reb", "attendu": "envenimation"}
+{"langue": "arabizi", "texte": "3eddo l7nech f rejlo", "attendu": "envenimation"}
+{"langue": "arabizi", "texte": "l3a9rab derbat bnti", "attendu": "envenimation"}
+{"langue": "fr", "texte": "Une voiture a renversé un piéton", "attendu": "accident"}
+{"langue": "fr", "texte": "Accident de moto, il est par terre avec son casque", "attendu": "accident"}
+{"langue": "fr", "texte": "Il est tombé du troisième étage", "attendu": "accident"}
+{"langue": "fr", "texte": "Mon collègue a chuté d'un échafaudage et ne peut plus bouger ses jambes", "attendu": "accident"}
+{"langue": "fr", "texte": "Il y a eu un accident sur l'autoroute", "attendu": "accident"}
+{"langue": "ar", "texte": "حادثة سير خطيرة على الطريق", "attendu": "accident"}
+{"langue": "ar", "texte": "سقط العامل من السطح", "attendu": "accident"}
+{"langue": "ar", "texte": "دهست سيارة طفلا", "attendu": "accident"}
+{"langue": "ar", "texte": "اصطدمت دراجتان ناريتان", "attendu": "accident"}
+{"langue": "darija", "texte": "وقعات كسيدة ديال الطوموبيلات", "attendu": "accident"}
+{"langue": "darija", "texte": "طاح من السطح وما قادش يتحرك", "attendu": "accident"}
+{"langue": "darija", "texte": "ضرباتو طوموبيل وهو قاطع الطريق", "attendu": "accident"}
+{"langue": "darija", "texte": "طاح من الموطور وباقي لابس الكاسك", "attendu": "accident"}
+{"langue": "arabizi", "texte": "w9e3 wa7d l'accident f triq", "attendu": "accident"}
+{"langue": "arabizi", "texte": "ta7 mn lbalcon", "attendu": "accident"}
+{"langue": "arabizi", "texte": "drbato tonobil w hreb chifor", "attendu": "accident"}
+{"langue": "fr", "texte": "Je crois qu'elle s'est cassé le poignet", "attendu": "fracture"}
+{"langue": "fr", "texte": "Son bras est tordu, l'os doit être cassé", "attendu": "fracture"}
+{"langue": "fr", "texte": "Il s'est tordu la cheville, elle est toute gonflée", "attendu": "fracture"}
+{"langue": "fr", "texte": "Il est tombé au foot et sa jambe est déformée", "attendu": "fracture"}
+{"langue": "ar", "texte": "انكسرت ذراعه", "attendu": "fracture"}
+{"langue": "ar", "texte": "أظن أن ساقه مكسورة", "attendu": "fracture"}
+{"langue": "ar", "texte": "كاحلها ملتو ومتورم", "attendu": "fracture"}
+{"langue": "ar", "texte": "سقطت جدتي ولا تستطيع الوقوف، وركها يؤلمها", "attendu": "fracture"}
+{"langue": "darija", "texte": "تهرسات ليه يدو", "attendu": "fracture"}
+{"langue": "darija", "texte": "رجلو تعوجات من بعد الماتش وتنفخات", "attendu": "fracture"}
+{"langue": "darija", "texte": "طاح على يدو والعظم تهرس", "attendu": "fracture"}
+{"langue": "darija", "texte": "جداتي زلقات وفخضها كيضرها بزاف", "attendu": "fracture"}
+{"langue": "arabizi", "texte": "therres lih lktef", "attendu": "fracture"}
+{"langue": "arabizi", "texte": "tkeserat rejlo f lkora", "attendu": "fracture"}
+{"langue": "arabizi", "texte": "te7 3la yeddo w l3dem therres", "attendu": "fracture"}

@@ -3,11 +3,15 @@ import pytest
 from app.config import LANGUES
 from app.protocoles import Bibliotheque, Protocole
 
-SCENARIOS = {"arret_cardiaque", "etouffement", "hemorragie", "brulure", "inconscience", "avc"}
+SCENARIOS = {"arret_cardiaque", "etouffement", "hemorragie", "brulure", "inconscience", "avc", "noyade",
+             "electrocution", "gaz", "bebe", "allergie", "poitrine", "convulsions", "asthme", "intoxication",
+             "chimique", "envenimation", "chaleur", "accident", "diabete", "fracture"}
 
 
-def test_les_six_scenarios_sont_charges(ag):
+def test_les_21_scenarios_sont_charges_et_ranges(ag):
     assert set(ag.bib.protocoles) == SCENARIOS
+    ranges = [pid for ids in ag.ui.groupes.values() for pid in ids]
+    assert sorted(ranges) == sorted(SCENARIOS)
 
 
 def test_chaque_etape_a_un_texte_dans_chaque_langue(ag):
@@ -28,7 +32,7 @@ def test_chaque_etape_est_atteignable(ag):
     """Aucune étape morte : chacune est atteinte depuis un début, une entrée d'escalade ou une transition."""
     atteintes = set()
     for p in ag.bib.protocoles.values():
-        atteintes |= {(p.id, p.debut), (p.id, p.entree)}
+        atteintes |= {(p.id, e) for e in (p.debut, p.entree, p.entree_message, p.entree_sans_respiration) if e}
         for etape in p.etapes.values():
             atteintes |= {tuple(ag.bib.resoudre(p.id, c)) for c in etape.suite.values()}
     toutes = {(p.id, e) for p in ag.bib.protocoles.values() for e in p.etapes}
@@ -52,7 +56,7 @@ def test_chaque_protocole_peut_se_terminer(ag):
 def _fiche(**modifs):
     base = {
         "id": "test", "version": "0.1", "statut": "brouillon", "priorite": 1,
-        "titre": {"fr": "t", "ar": "t", "darija": "t"}, "sources": [{"nom": "s"}],
+        "titre": {"fr": "t", "ar": "t", "darija": "t"}, "description": "d", "sources": [{"nom": "s"}],
         "debut": "a",
         "etapes": {"a": {"type": "consigne", "texte": {"fr": "x", "ar": "x", "darija": "x"},
                          "suite": {"fait": "b"}},
