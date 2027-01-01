@@ -1,4 +1,7 @@
 # Mots-clés de la couche 1 (réponses de l'utilisateur à une étape).
+# « oui », « non », « ne_sait_pas » et « fait » valent pour toute étape. Les phrases qui décrivent
+# la victime (« il respire ») dépendent de la question posée : elles sont dans « sujets » et ne
+# servent qu'aux étapes dont le bilan porte sur ce sujet (voir « bilan » dans les fiches).
 # Seules les étiquettes attendues à l'étape en cours sont testées.
 # Si plusieurs étiquettes correspondent, le motif le plus long l'emporte :
 # « il respire pas » (non) bat « il respire » (oui).
@@ -12,28 +15,12 @@ oui:
     - yes
     - exact
     - bien sur
-    - il respire
-    - elle respire
-    - respire normalement
-    - il reagit
-    - elle reagit
-    - il repond
-    - elle repond
-    - il bouge
-    - il tousse
-    - c est sorti
   arabe:
     - ايه
     - اييه
     - واه
     - اه
     - نعم
-    - كيتنفس
-    - يتنفس
-    - كيجاوب
-    - كيتحرك
-    - كيكح
-    - خرجات
   arabizi:
     - ih
     - iyeh
@@ -41,12 +28,6 @@ oui:
     - wah
     - eh
     - na3am
-    - kaytnfs
-    - kaytnefs
-    - kayjaweb
-    - kayt7rk
-    - 5rjat
-    - khrjat
 
 non:
   fr:
@@ -56,35 +37,16 @@ non:
     - "no"
     - pas du tout
     - absolument pas
-    - il respire pas
-    - elle respire pas
-    - ne respire pas
-    - respire plus
-    - reagit pas
-    - repond pas
-    - bouge pas
-    - pas sorti
   arabe:
     - لا
     - لالا
     - ماشي
     - والو
-    - ما كيتنفسش
-    - ماكيتنفسش
-    - لا يتنفس
-    - ما كيجاوبش
-    - ما كيتحركش
-    - ما خرجاتش
   arabizi:
     - la
     - lala
     - machi
     - walo
-    - ma kaytnfsch
-    - makaytnfsch
-    - ma kayjawbch
-    - ma kayt7rkch
-    - ma 5rjatch
 
 ne_sait_pas:
   fr:
@@ -94,12 +56,26 @@ ne_sait_pas:
     - jsp
     - aucune idee
     - pas sur
+    - pas sure
+    - je vois rien
+    - aucune certitude
+    - difficile a dire
     - je vois pas
   arabe:
     - ما عرفتش
     - معرفتش
     - ماعرفتش
     - ما عارفش
+    - ماشي متأكد
+    - ما متأكدش
+    - ما بانش ليا
+    - ما كيبانش
+    - ما شفتش
+    - ما قدرتش نشوف
+    - لا أعلم
+    - لا علم لي
+    - لا أستطيع الرؤية
+    - غير متأكد
     - الله أعلم
     - لا أعرف
     - لا أدري
@@ -109,6 +85,11 @@ ne_sait_pas:
     - m3reftch
     - ma3reftch
     - ma 3arfch
+    - ma 3rftch
+    - machi mt2ked
+    - machi met2eked
+    - ma chftch
+    - ma banch lia
     - allah a3lam
 
 fait:
@@ -125,6 +106,12 @@ fait:
     - suivant
     - ensuite
     - pret
+    - j ai appele
+    - j appelle
+    - je l ai fait
+    - je le fais
+    - et maintenant
+    - et apres
   arabe:
     - ديرتها
     - درتها
@@ -135,6 +122,16 @@ fait:
     - تم
     - حسنا
     - انتهيت
+    - عيطت
+    - تاصلت
+    - اتصلت
+    - فعلت ذلك
+    - درت اللي قلتي
+    - راني كندير
+    - راني ضاغط
+    - وجدت
+    - كملت
+    - سالي
     - التالي
   arabizi:
     - dertha
@@ -144,3 +141,197 @@ fait:
     - waxa
     - salina
     - daba chno
+    - 3eyt
+    - 3ayt
+    - 3iyt
+    - tasalt
+    - kmlt
+    - drtha
+    - dartha
+
+sujets:
+  respiration:
+    oui:
+      fr:
+        - il respire
+        - elle respire
+        - respire normalement
+      arabe:
+        - كيتنفس
+        - يتنفس
+      arabizi:
+        - kaytnfs
+        - kaytnefs
+    non:
+      fr:
+        - il respire pas
+        - elle respire pas
+        - ne respire pas
+        - respire plus
+        - respire mal
+        - respire bizarre
+        - respire bizarement
+        - respire difficilement
+        - respire a peine
+        - respire faiblement
+        - respire par moments
+      arabe:
+        - ما كيتنفسش
+        - ماكيتنفسش
+        - لا يتنفس
+        - كيتنفس بصعوبة
+        - يتنفس بصعوبة
+        - كيتنفس بزز
+        - كيتنفس شوية
+        - كيشخر
+      arabizi:
+        - ma kaytnfsch
+        - makaytnfsch
+        - ma kaytnefsch
+        - kaytnfs b so3oba
+        - kaytnfs bzez
+        - kaytnefs bzez
+        - kaychkher
+  conscience:
+    oui:
+      fr:
+        - il reagit
+        - elle reagit
+        - il repond
+        - elle repond
+        - il bouge
+      arabe:
+        - كيجاوب
+        - كيتحرك
+      arabizi:
+        - kayjaweb
+        - kayt7rk
+    non:
+      fr:
+        - reagit pas
+        - repond pas
+        - bouge pas
+      arabe:
+        - ما كيجاوبش
+        - ما كيتحركش
+      arabizi:
+        - ma kayjawbch
+        - ma kayt7rkch
+  # « C'est sorti ? » (étouffement)
+  sortie:
+    oui:
+      fr:
+        - c est sorti
+        - est sorti
+        - il a crache
+        - elle a crache
+      arabe:
+        - خرجات
+        - خرجت
+        - خرج
+        - دفلها
+      arabizi:
+        - 5rjat
+        - khrjat
+        - kherjat
+    non:
+      fr:
+        - pas sorti
+        - toujours bloque
+        - encore bloque
+        - toujours coince
+        - encore coince
+        - rien ne sort
+        - tousse plus
+        - tousse pas
+      arabe:
+        - ما خرجاتش
+        - ماخرجاتش
+        - لم يخرج
+        - لم تخرج
+        - مازال حاصلة
+        - ما زال عالقا
+        - ما بقاش كيكح
+        - ما كيكحش
+      arabizi:
+        - ma 5rjatch
+        - ma khrjatch
+        - mazal 7asla
+        - ma kayko7ch
+  # « Arrive-t-il à tousser ou à parler ? » (étouffement)
+  toux:
+    oui:
+      fr:
+        - il tousse
+        - elle tousse
+        - il parle
+        - elle parle
+      arabe:
+        - كيكح
+        - كتكح
+        - كيهضر
+        - كتهضر
+        - يسعل
+        - يتكلم
+      arabizi:
+        - kayko7
+        - kaykoh
+        - kayhder
+    non:
+      fr:
+        - tousse pas
+        - tousse plus
+        - parle pas
+        - parle plus
+        - aucun son
+        - plus un son
+        - arrive pas a parler
+      arabe:
+        - ما كيكحش
+        - ما كتكحش
+        - ما كيهضرش
+        - ما كتهضرش
+        - ما بقاش كيهضر
+        - لا يسعل
+        - لا يتكلم
+        - لا يستطيع الكلام
+      arabizi:
+        - ma kayko7ch
+        - ma kaykohch
+        - ma kayhderch
+
+# Faits affirmés par le premier message : la question correspondante n'est pas posée.
+faits:
+  sans_respiration:
+    fr:
+      - respire pas
+      - respire plus
+      - respire meme plus
+      - arrete de respirer
+      - plus de respiration
+    arabe:
+      - ما كيتنفسش
+      - ماكيتنفسش
+      - ما كتنفسش
+      - ماكتنفسش
+      - ما بقاش كيتنفس
+      - مابقاش كيتنفس
+      - ما بقاتش كتنفس
+      - مابقاتش كتنفس
+      - لا يتنفس
+      - لا تتنفس
+      - لم يعد يتنفس
+      - لم تعد تتنفس
+      - توقف عن التنفس
+      - توقفت عن التنفس
+    arabizi:
+      - ma kaytnfsch
+      - makaytnfsch
+      - ma kaytnefsch
+      - makaytnefsch
+      - ma katnfsch
+      - ma b9ach kaytnfs
+      - mab9ach kaytnfs
+      - ma b9ach kaytnefs
+      - ma b9atch katnfs
+      - ma b9atch katnefs

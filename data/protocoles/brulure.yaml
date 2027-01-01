@@ -1,53 +1,61 @@
 # BROUILLON — à vérifier contre la source officielle et à faire relire
 # (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
 id: brulure
-version: "0.1"
+version: "0.2"
 statut: brouillon
-priorite: 6
+priorite: 21
 titre:
   fr: "Brûlure"
   ar: "حرق"
   darija: "الحريق"
+description: "brûlure par le feu, un liquide bouillant, de l'huile ou un objet chaud"
 sources:
   - nom: "ERC Guidelines 2021 — First Aid"
     url: "https://cprguidelines.eu/"
 remarque: "Brûlure thermique. Brûlures chimiques et électriques à traiter dans des fiches séparées."
-debut: eloigner
+debut: refroidir
 
 etapes:
-  eloigner:
-    type: consigne
-    texte:
-      fr: "Éloignez la victime de ce qui l'a brûlée. Si ses vêtements brûlent, faites-la rouler au sol ou couvrez les flammes avec une couverture."
-      ar: "أبعد المصاب عن مصدر الحرق. إذا كانت ملابسه تحترق، فاجعله يتدحرج على الأرض أو غطّ اللهب ببطانية."
-      darija: "بعد المحروق من الحاجة اللي حرقاتو. إلا كان حوايجو شاعلين، خليه يتقلب فالأرض ولا غطي العافية بشي بطانية."
-    suite:
-      fait: refroidir
-
   refroidir:
     type: consigne
+    pictogramme: eau
     texte:
-      fr: "Refroidissez la brûlure sous l'eau du robinet, ni glacée ni chaude, pendant 20 minutes. Pas de glace, pas de dentifrice, pas d'huile."
-      ar: "برّد الحرق تحت ماء الصنبور، لا مثلج ولا ساخن، لمدة 20 دقيقة. لا ثلج ولا معجون أسنان ولا زيت."
-      darija: "برد الحريق تحت الما ديال الروبيني، لا بارد بزاف لا سخون، 20 دقيقة. لا تلج، لا دونتيفريس، لا زيت."
+      fr: "Mettez tout de suite la brûlure sous l'eau du robinet, ni glacée ni chaude. Si ses vêtements brûlent encore, faites-le d'abord rouler au sol."
+      ar: "ضع الحرق فورا تحت ماء الصنبور، لا مثلج ولا ساخن. إذا كانت ملابسه ما زالت تحترق، فاجعله يتدحرج على الأرض أولا."
+      darija: "حط الحريق دابا تحت الما ديال الروبيني، لا بارد بزاف لا سخون. إلا كانو حوايجو مازال شاعلين، خليه يتقلب فالأرض هو الأول."
+    geste:
+      fr: "Brûlure refroidie sous l'eau"
+      ar: "تبريد الحرق بالماء"
+      darija: "الحرق تبرد بالما"
+    boutons:
+      fait: {fr: "L'eau coule", ar: "الماء يجري", darija: "الما كيجري"}
     suite:
       fait: retirer
 
   retirer:
     type: consigne
+    pictogramme: bijoux
     texte:
-      fr: "Pendant que l'eau coule, retirez bagues, montres et vêtements autour de la brûlure, sauf s'ils collent à la peau."
-      ar: "أثناء جريان الماء، انزع الخواتم والساعات والملابس المحيطة بالحرق، إلا إذا كانت ملتصقة بالجلد."
-      darija: "وانت الما كيجري، حيد الخواتم والمونطات والحوايج اللي دايرين بالحريق، إلا إلا كانوا لاصقين فالجلد."
+      fr: "Gardez l'eau 20 minutes. Pendant ce temps, retirez bagues, montre et vêtements autour, sauf s'ils collent à la peau. Pas de glace, de dentifrice ni d'huile."
+      ar: "أبقِ الماء جاريا 20 دقيقة. في هذه الأثناء انزع الخواتم والساعة والملابس المحيطة، إلا إذا كانت ملتصقة بالجلد. لا ثلج ولا معجون أسنان ولا زيت."
+      darija: "خلي الما يجري 20 دقيقة. فهاد الوقت حيد الخواتم والمونطة والحوايج اللي حداه، إلا إلا كانو لاصقين فالجلد. لا تلج، لا دونتيفريس، لا زيت."
+    geste:
+      fr: "Bagues et vêtements retirés autour de la brûlure"
+      ar: "نزع الخواتم والملابس حول الحرق"
+      darija: "تحيدو الخواتم والحوايج حدا الحرق"
     suite:
       fait: gravite
 
   gravite:
     type: question
+    pictogramme: main
     texte:
-      fr: "La brûlure est-elle plus grande que la paume de sa main, ou touche-t-elle le visage, le cou, les mains, les pieds ou le sexe ?"
-      ar: "هل الحرق أكبر من راحة يده، أو يصيب الوجه أو العنق أو اليدين أو القدمين أو الأعضاء التناسلية؟"
+      fr: "Est-elle plus grande que la paume de sa main, ou sur le visage, le cou, les mains, les pieds ou le sexe ?"
+      ar: "هل الحرق أكبر من راحة يده، أو على الوجه أو العنق أو اليدين أو القدمين أو الأعضاء التناسلية؟"
       darija: "واش الحريق كبر من كف يدو، ولا جا فالوجه، العنق، اليدين، الرجلين ولا الأعضاء التناسلية؟"
+    bilan:
+      oui: {observation: {fr: "Brûlure étendue ou sur une zone sensible", ar: "حرق واسع أو في منطقة حساسة", darija: "حرق كبير ولا فبلاصة حساسة"}}
+      non: {observation: {fr: "Brûlure plus petite que la paume", ar: "حرق أصغر من راحة اليد", darija: "حرق صغر من كف اليد"}}
     suite:
       oui: grave
       non: legere
@@ -55,13 +63,19 @@ etapes:
 
   grave:
     type: fin
+    pictogramme: appel
     texte:
-      fr: "C'est une brûlure grave. Appelez le 141 ou le 15 si ce n'est pas fait. Continuez de refroidir, puis couvrez sans serrer avec un film alimentaire ou un linge propre."
-      ar: "هذا حرق خطير. اتصل بالرقم 141 أو 15 إن لم تفعل بعد. واصل التبريد، ثم غطّه دون شدّ بغلاف بلاستيكي للطعام أو بقطعة قماش نظيفة."
-      darija: "هادا حريق خطير. عيط ل141 ولا 15 إلا مازال ما عيطتي. بقا مبرد، ومن بعد غطيه بلا ما تزير بالفيلم ديال الماكلة ولا بثوب نقي."
+      fr: "C'est une brûlure grave : appelez le 141 ou le 15. Gardez l'eau, puis couvrez sans serrer avec un film alimentaire ou un linge propre."
+      ar: "هذا حرق خطير: اتصل بالرقم 141 أو 15. واصل التبريد، ثم غطّه دون شدّ بغلاف بلاستيكي للطعام أو بقطعة قماش نظيفة."
+      darija: "هادا حريق خطير: عيط ل141 ولا 15. بقا مبرد، ومن بعد غطيه بلا ما تزير بالفيلم ديال الماكلة ولا بثوب نقي."
+    boutons:
+      aggravation: {fr: "Il s'est évanoui", ar: "فقد الوعي", darija: "سخف"}
+    suite:
+      aggravation: "protocole:inconscience"
 
   legere:
     type: fin
+    pictogramme: pansement
     texte:
       fr: "Après les 20 minutes, couvrez avec un pansement propre. Consultez un médecin si des cloques apparaissent ou si la douleur continue."
       ar: "بعد 20 دقيقة، غطّه بضمادة نظيفة. استشر طبيبا إذا ظهرت فقاعات أو استمر الألم."

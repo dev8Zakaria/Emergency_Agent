@@ -1,0 +1,45 @@
+# BROUILLON — à vérifier contre la source officielle et à faire relire
+# (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
+id: poitrine
+version: '0.1'
+statut: brouillon
+priorite: 11
+titre:
+  fr: Douleur dans la poitrine
+  ar: ألم في الصدر
+  darija: الحريق فالصدر
+description: douleur ou serrement dans la poitrine chez une personne réveillée, crise cardiaque possible (elle respire)
+sources:
+- nom: Resuscitation Council UK / ERC 2025
+  url: https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines
+remarque: 'Personne consciente : repos, appel, aspirine seulement avec l''accord du 141.'
+debut: appel
+etapes:
+  appel:
+    type: consigne
+    pictogramme: appel
+    texte:
+      fr: 'Asseyez-le au calme et desserrez ses vêtements. Appelez le 141 ou le 15 maintenant : ça peut être le cœur.'
+      ar: أجلسه في هدوء وفكّ ملابسه. اتصل الآن بالرقم 141 أو 15، فقد يكون الأمر متعلقا بالقلب.
+      darija: گلسو يرتاح وطلق ليه الحوايج. عيط دابا ل141 ولا 15، يقدر يكون القلب.
+    geste:
+      fr: Secours appelés
+      ar: تم الاتصال بالإسعاف
+      darija: تعيط للإسعاف
+    appel: true
+    suite:
+      fait: repos
+  repos:
+    type: fin
+    pictogramme: rester
+    texte:
+      fr: Il ne doit faire aucun effort. Demandez au 141 s'il peut croquer une aspirine. S'il a un spray pour le cœur, aidez-le à le prendre.
+      ar: يجب ألا يبذل أي مجهود. اسأل الرقم 141 هل يمكنه مضغ قرص أسبرين. إذا كان لديه بخاخ للقلب، فساعده على استعماله.
+      darija: ما خاصو يدير حتى مجهود. سول 141 واش يقدر يمضغ شي أسبيرين. إلا عندو شي بخاخ ديال القلب، عاونو ياخدو.
+    boutons:
+      aggravation:
+        fr: Il s'est évanoui
+        ar: فقد الوعي
+        darija: سخف
+    suite:
+      aggravation: protocole:inconscience:liberer_voies

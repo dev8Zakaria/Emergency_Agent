@@ -1,0 +1,96 @@
+# BROUILLON — à vérifier contre la source officielle et à faire relire
+# (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
+id: chaleur
+version: '0.1'
+statut: brouillon
+priorite: 17
+titre:
+  fr: Coup de chaleur
+  ar: ضربة شمس
+  darija: ضربة الشمس
+description: 'coup de chaleur ou insolation : personne brûlante, confuse ou qui se sent mal après le soleil ou un effort à la chaleur'
+sources:
+- nom: Resuscitation Council UK / ERC 2025
+  url: https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines
+remarque: Refroidir d'abord, transporter ensuite.
+debut: ombre
+etapes:
+  ombre:
+    type: consigne
+    pictogramme: soleil
+    texte:
+      fr: Mettez-le à l'ombre ou dans un endroit frais. Allongez-le et enlevez ses vêtements en trop.
+      ar: انقله إلى الظل أو إلى مكان بارد. مدّده وانزع ملابسه الزائدة.
+      darija: دخلو للظل ولا لشي بلاصة باردة. نعسو وحيد ليه الحوايج الزايدين.
+    geste:
+      fr: Mis au frais
+      ar: نقله إلى مكان بارد
+      darija: تدخل للبرد
+    suite:
+      fait: refroidir
+  refroidir:
+    type: consigne
+    pictogramme: eau
+    texte:
+      fr: Mouillez tout son corps avec de l'eau froide et faites-lui de l'air. Continuez sans arrêter.
+      ar: بلّل جسمه كله بالماء البارد وهوِّ عليه. واصل دون توقف.
+      darija: فزگ ليه جسمو كامل بالما البارد وجيب ليه الهوا. بقا بلا ما توقف.
+    geste:
+      fr: Refroidissement à l'eau
+      ar: التبريد بالماء
+      darija: التبريد بالما
+    suite:
+      fait: boire
+  boire:
+    type: question
+    pictogramme: verre
+    texte:
+      fr: Est-il bien réveillé et capable de boire tout seul ?
+      ar: هل هو مستيقظ تماما وقادر على الشرب وحده؟
+      darija: واش فايق مزيان وقادر يشرب بوحدو؟
+    suite:
+      oui: leger
+      non: appel
+      ne_sait_pas: appel
+  leger:
+    type: fin
+    pictogramme: verre
+    texte:
+      fr: Donnez-lui de l'eau fraîche par petites gorgées et gardez-le au frais. S'il ne va pas mieux dans 30 minutes, appelez le 141.
+      ar: أعطه ماء باردا على جرعات صغيرة وأبقه في مكان بارد. إذا لم يتحسن خلال 30 دقيقة، فاتصل بالرقم 141.
+      darija: عطيه الما بارد شوية بشوية وخليه فالبرد. إلا ما تحسنش من دابا 30 دقيقة، عيط ل141.
+    boutons:
+      aggravation:
+        fr: Ça ne va pas mieux
+        ar: لم يتحسن
+        darija: ما تحسنش
+    suite:
+      aggravation: appel
+  appel:
+    type: consigne
+    pictogramme: appel
+    texte:
+      fr: Ne lui donnez rien à boire. Appelez le 141 ou le 15 et dites « coup de chaleur ».
+      ar: لا تعطه أي شيء ليشربه. اتصل بالرقم 141 أو 15 وقل «ضربة شمس».
+      darija: ما تعطيه حتى حاجة يشربها. عيط ل141 ولا 15 وقول ليهم «ضربة الشمس».
+    geste:
+      fr: Secours appelés
+      ar: تم الاتصال بالإسعاف
+      darija: تعيط للإسعاف
+    appel: true
+    suite:
+      fait: continuer
+  continuer:
+    type: fin
+    pictogramme: eau
+    texte:
+      fr: Continuez à le mouiller et à lui faire de l'air jusqu'à l'arrivée des secours.
+      ar: واصل تبليله والتهوية عليه حتى وصول الإسعاف.
+      darija: بقا فزگو وجيب ليه الهوا حتى توصل الإسعاف.
+    boutons:
+      aggravation:
+        fr: Il s'est évanoui
+        ar: فقد الوعي
+        darija: سخف
+    suite:
+      aggravation: protocole:inconscience:liberer_voies

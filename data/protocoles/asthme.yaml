@@ -1,0 +1,98 @@
+# BROUILLON — à vérifier contre la source officielle et à faire relire
+# (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
+id: asthme
+version: '0.1'
+statut: brouillon
+priorite: 13
+titre:
+  fr: Crise d'asthme
+  ar: نوبة ربو
+  darija: الضيقة
+description: 'crise d''asthme ou souffle court chez un asthmatique : siffle, respire mal, a besoin de sa pompe (Ventoline)'
+sources:
+- nom: NHS — First aid
+  url: https://www.nhs.uk/tests-and-treatments/first-aid/
+remarque: Une bouffée toutes les 30 à 60 secondes, jusqu'à 10 (NHS).
+debut: pompe
+etapes:
+  pompe:
+    type: question
+    pictogramme: inhalateur
+    texte:
+      fr: Asseyez-le, un peu penché en avant. A-t-il sa pompe bleue, la Ventoline ?
+      ar: أجلسه منحنيا قليلا إلى الأمام. هل لديه بخاخه الأزرق، الفنتولين؟
+      darija: گلسو، ميل شوية لقدام. واش عندو البخاخ الزرق ديالو، الفانطولين؟
+    suite:
+      oui: bouffees
+      non: appel
+      ne_sait_pas: appel
+  bouffees:
+    type: question
+    pictogramme: inhalateur
+    texte:
+      fr: Secouez la pompe. Donnez 1 bouffée toutes les 30 secondes, jusqu'à 10 bouffées. Respire-t-il mieux ?
+      ar: رجّ البخاخ. أعطه بخة كل 30 ثانية، حتى 10 بخات. هل يتنفس أفضل؟
+      darija: خضخض البخاخ. عطيه بخة كل 30 ثانية، حتى 10 بخات. واش ولا كيتنفس حسن؟
+    geste:
+      fr: Ventoline donnée
+      ar: إعطاء الفنتولين
+      darija: تعطا الفانطولين
+    boutons:
+      oui:
+        fr: Oui, mieux
+        ar: نعم، أفضل
+        darija: إيه، حسن
+      non:
+        fr: Non, pas mieux
+        ar: لا، ليس أفضل
+        darija: لا، والو
+    bilan:
+      oui:
+        respiration: normale
+      non:
+        respiration: difficile
+    suite:
+      oui: mieux
+      non: appel
+  appel:
+    type: consigne
+    pictogramme: appel
+    texte:
+      fr: Appelez le 141 ou le 15 maintenant. Gardez-le assis, ne l'allongez pas.
+      ar: اتصل الآن بالرقم 141 أو 15. أبقه جالسا ولا تمدده.
+      darija: عيط دابا ل141 ولا 15. خليه گالس، ما تنعسوش.
+    geste:
+      fr: Secours appelés
+      ar: تم الاتصال بالإسعاف
+      darija: تعيط للإسعاف
+    appel: true
+    suite:
+      fait: attendre
+  attendre:
+    type: fin
+    pictogramme: inhalateur
+    texte:
+      fr: Rassurez-le et restez avec lui. S'il a sa pompe, redonnez jusqu'à 10 bouffées toutes les 10 minutes en attendant les secours.
+      ar: طمئنه وابقَ بجانبه. إذا كان لديه بخاخه، فأعطه حتى 10 بخات كل 10 دقائق في انتظار الإسعاف.
+      darija: طمنو وبقا حداه. إلا عندو البخاخ، عاود عطيه حتى 10 بخات كل 10 دقايق حتى توصل الإسعاف.
+    boutons:
+      aggravation:
+        fr: Il s'est évanoui
+        ar: فقد الوعي
+        darija: سخف
+    suite:
+      aggravation: protocole:inconscience:liberer_voies
+  mieux:
+    type: fin
+    pictogramme: rester
+    texte:
+      fr: Laissez-le assis au calme. Il doit voir un médecin aujourd'hui. Si ça recommence, redonnez la pompe et appelez le 141.
+      ar: اتركه جالسا في هدوء. يجب أن يراه طبيب اليوم. إذا عادت النوبة، فأعطه البخاخ واتصل بالرقم 141.
+      darija: خليه گالس يرتاح. خاصو يشوفو طبيب اليوم. إلا عاودات، عطيه البخاخ وعيط ل141.
+    boutons:
+      aggravation:
+        fr: Ça recommence
+        ar: عادت النوبة
+        darija: عاودات
+    suite:
+      aggravation: appel

@@ -1,0 +1,592 @@
+{"tache": "scenario", "langue": "darija", "texte": "واحد خونا طاح لينا فالخدمة ولا كلو زرق عافاكم شي حد يجي راه النفس مكايناش والمكتب كامل تخلع", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "darija", "texte": "وليد بنتي طاح ليا فالدروج مابقا كينطق مابقا كيتنفس عتكوني انا غي بوحدي ف", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "darija", "texte": "صاحبي سخف لينا فهاد القهوة وقيلا مات قلبه مابقاش كيضرب والو عتقونا دغيا", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "darija", "texte": "كليان راكب معايا اللور سخف ومابقاش كيتنفس وقفت الطوموبيل حدا المحطة عتكونا", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "darija", "texte": "الجار مسكين طاح فالدخلة دالعمارة وجهو صفر والنفس والو مكاينش لي عارف يدير شي حاجة", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "darija", "texte": "واحد فهاد السويقة طاح والناس مجمعين عليه مابقاش كيتنفس والدراري كيغوتو عت", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "darija", "texte": "الواليد مبغاش يفيق لينا كاع وحسينا بقلبو وقاااف عافاكم قولو ليا اش ندير", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "darija", "texte": "واحد خينا طاح من بيكالتو فجناب الطريق راه مابقاش كيطلع النفس ومغمض عينيه", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "arabizi", "texte": "A lkhout help wld sahbi skhaf f lparc w mafihch l souffle ga3 gha tkhla3na bzaf rani kankhssr f lktaba", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "arabizi", "texte": "Choufou lia chi amblance f tri9 lmatar wahed lmra rkbat m3aya w9f lglba dyalha mskina dba w", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "arabizi", "texte": "Ahwladi l7aj mkyrj3ch lhdra tkhn9 fddar wmakytnfsh chofou m3ana", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "arabizi", "texte": "ljar lfo9ani ta7 m3a ddrouj 3inih t9lbo wsdrou matyt7rkch ga3 3t9ona hna f", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "arabizi", "texte": "wa7d lcollègue sdafa ghab 3n lwa3y w nfs m9to3a f bureau t9lb lina 3la mosa3ada", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "arabizi", "texte": "wa7d lmra skhfat hna f ssou9 w9f liha l9lb rani mkhlou3 m3rft mndir sdrha matitla3 ma", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "arabizi", "texte": "drari s7bi ta7 flmatch matitnfsh w sdrh mhabess 3t9ona blkhf f terrain d", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "arabizi", "texte": "wa7d rrajel kbir hna f lb7r mkhnoun nfs walo sidi rbi rani dba m3ah wla zr9", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "ar", "texte": "التاكسي توققغ فجاة ورأسه سقط ع المقود مايتنفسش ولا يصدر اي صوت من صدره بسرعه ارجوكمم قرب المحطة", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "ar", "texte": "جدتي سقطت ف المطبخ وجهها صار ازرق غريب لايوجد نفس ولا ينبض معصمها ارسلوو احداا بسرعهه الدار المجاورة للمسجد", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "ar", "texte": "زميلي ع الطاولة انقطع كلامه فجاة ومال جانبا عيناه مفتوحتان دون تنفسس ولا نبض يسعفنا احد بسرعة المكتب في الطابق الثالث", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "ar", "texte": "طفل كان يركض فجاة سقط ع الارض صدره لايرتفع ابدا ولا يتنفس جمد تماما تعالو بسرعه الحديقه قريبه من السوق", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "ar", "texte": "صاحب الدكان سقط امام الباب لايتنفس ابداا وجهه ابيض كالثلج لايوجد نبض ولا هوء ينزل من انفه اغيثونا الطريق مسدود", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "ar", "texte": "رجل مسن ف موقف الباص سقط فجاة لايتنفس نهائيا قلبه لاينبض حاولنا تنفيسه لا فائدة بسرععععه القرب من", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "ar", "texte": "زوجي سقط ف الحمام لايتنس ولايتحرك لايوجد نبض ف رقابته ارجوكم النجدة بسرعه لا اعرف كيف اصنع", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "ar", "texte": "شاب كان يتدرب معنا سقط فجاة تووقف قلبه عن النبض لا يتنفسس وجهه تغير لونه تماما قاعة الرياضة المغطاة", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "fr", "texte": "wsh help au skatepark mon pote est tombé il bouge plus il est tout bleu jpense il respire plus viiite", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "fr", "texte": "Bonsoir c'est le voisin du 3eme ma voisine est tombée ds lescalier elle est toute froide et ne semble plus avoir de souffle...", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "fr", "texte": "Client kriz cardiaque derriere ma voiture avenue hassan 2 il a arete de respir", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "fr", "texte": "mon petit fils est par terre il ne se reveille pas jai beau crier son coeur ne bat pas je crois mon dieu aidez moi", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "fr", "texte": "Bureau 302 malaise pendant la reunion. Il est devenu livide. On ne sent plus le pouls. Venez vite.", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "fr", "texte": "Urgent corniche face au café qqn est par terre pas de respirati", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "fr", "texte": "Un touriste s'est effondré dans ma boutique. Sa poitrine ne bouge plus du tout. On fait quoi ?", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "fr", "texte": "maman repond pas elle dort par terre je croi ell respire plu svp dpeche vs", "attendu": "arret_cardiaque"}
+{"tache": "scenario", "langue": "darija", "texte": "عفاكم شي حد يجي للباررك، صااحبي كان كياكل لبتاطا ووحلاتليه، وجهو رجع لزق ومبقاش كيتنفس، سررربو", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "darija", "texte": "ولدي الصغير صرط لعبة ووحلات ليه فالحنجرة، راه وجهو حمر وكيكحب بجهد وماقدرش يخرج النفس.. عتقوني اش ندير", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "darija", "texte": "واحد الكليان معايا فلطاكسي وحلات ليه مسكة، راه كيتخنق ومقدرش يهضر، أنا حدا المحطة، راه كيضرب فالدجاج ديال الطوموبيل عاونونيي", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "darija", "texte": "كنا كنتغداو فالبيرو وواحد خونا وحلات ليه طريف داللحم، راه ناض كيتشحط وكيشير لعنقو، راه غيسخف لينا هناااا", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "darija", "texte": "واحد الجارة فالدروج كتاكل الزريعة وقيلا دخلات ليها لشي بلاصة ماشي هي هاديك، راه النفس مقطوعة عليها وكتغوت بلا صوت", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "darija", "texte": "راه كيموووت وحل ليه الخبز فالحلق، عتقو عتقووو، راه بدا كيغيب وما بقاش كيحرك يديه", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "darija", "texte": "ختي كانت كتدير شي خاتم ففمها وصرطاتووو، دبا راه وجها تبدل ومبقاتش قادرة تنفس مزيان، عاونوناااا دغياااا", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "darija", "texte": "لدري صغير صرط طرف دالتفاح ووحلو، راه كيزراق، اجيو دغياااا للعمارة حدى لجامع", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "arabizi", "texte": "willi wahed khyna hna f snack tekhnaq b zitona ma9adch ytnefes wjho wla zre9 khasso 3tq bzerba rani kankteb w ana kankfefff", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "arabizi", "texte": "7bass lma2kol f kerjoto f cousina dial bureau ra sseyed kaytr3ad ma b9ach kaytrfed kayghawat blla sawt 3awnooona bzerba", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "arabizi", "texte": "lwalida d jarna f dar wahla liha 3adma d tmra f l7al9om mamsawrach tnefes wjhha 7mar bzaf ma9drch takhod l hwa ajiw dghyaaa", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "arabizi", "texte": "klian rkeb m3aya f ttassi mli klla l 7elwa wahlet lih f kerjoto 7best f zenqa chno ndir raah kaytkhneq wjjho zreq", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "arabizi", "texte": "wliyyy ldrayyef sghir f l7awch zrad wahlaliiiih wahed marbre f 9rjoto ma9dar ytnefes kayzra9 wjhhoooo 3t9ooo", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "arabizi", "texte": "f l3erss wahed ssayed f l ttabla tebakh b la viande wahlat lih f 9erjoto tsadat ma kaydkhol walllo dial lhawa wjhho tbeddel 3faakom", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "arabizi", "texte": "wahed l bnt f l parc wahlat liha l7elwa d mka f l 9erjota kaykhnno9 3ayniha kharjin w ma9drach tnefes kaydrab f ssadrha", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "arabizi", "texte": "f l bureau msard f l 9ahwa w lkik wahlat lih tsadatt l 9erjota ma9adch ykhroj ssawt w kaytkhna9 r", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "ar", "texte": "عاجل في الحافلة المتجهة للميناء ساندويش علق في حلق سيدة لا تتنفس انسداد كامل عينها تنقلب ارجوكم ارسلوا سيارة للموقف القادم بسرعةةة", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "ar", "texte": "جدتي في الصالون كانت تاكل الزيتون وفجاة غصت لا يخرج منها اي صوت وتؤشر على حلقها لا اعرف ماذا افعل تنفسها تووقف", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "ar", "texte": "في دكان الحي زبون طفل بلع قطعة بلاستيكية او لعبة لا يقدر يصرخ ولا يتنفس وجهه يزرق بسرعة نجددددة الحومة القديمة", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "ar", "texte": "المطعم السريع قرب ساحة المدينة صديقي كان ياكل وفجأة مسك رقبته بيده الاثنين ولا يدخل هواء ابدا يختنقققق اغاثة", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "ar", "texte": "التاكسي توقف فجأة قرب المدار السائق يختنق بقطعة اكل لا يتكلم يضرب على المقود نجدة قرب الطريق العام", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "ar", "texte": "في المكتب الطابق الثاني زميلتي اكلت المكسرات وفجاة توقفت عن الحديث تحاول الشهيق بلا فائدة وجهها احمر جدا ارسلوا مسعف", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "ar", "texte": "حديقة الحي رجل مسن يختنق بقطعغة تمر لا يصدر صوتا ويداه على حنجرته يسقط على الارض اسرعوووووا", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "ar", "texte": "سمعت عويل في الدرج الجار يختنق بلقمة طعام حاولنا ضرب ظهره لكن الشررقة قوية لا ينزل ولا يخرج الهواء انقطع", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "fr", "texte": "vite mon passager arriere respire plus du tout il est devenu tout bleu avec un morceau de sandwich kefta vers bab doukkala a marrakech il fait des signes bizarres", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "fr", "texte": "au cabinet a casablanca pendant la pause midi mon collègue s est effondré en se tenant le cou aucun son sort il a avale un gros morceau de viande il arri", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "fr", "texte": "SOS mon pti frere a avaler un jouet ou une piece jne sais pas il tousse meme pas il devien violet en bas de limmeuble pres du centre commercial a agadir", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "fr", "texte": "A la maison pendant le repas a fes la petite a avale une grosse olive entiere elle devient toute rouge plus du tout de voix elle a les yeux grand ouvert", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "fr", "texte": "au cafe pres du port a tanger un client a la table d a cote fait des signes affreux la viande bloque sa gorge il parvient plus du tout a respirer", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "fr", "texte": "plage a mehdia pres des parasols un gosse s etoufe avec un capuchon de stylo ou un coquillage la bouche ouverte aucun air ne passe les gens paniquent", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "fr", "texte": "dans le souk a meknes pres des epices le vendeur a avaler un bonbon dur ca passe pas du tout il devient gris et se tape la poitrine", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "fr", "texte": "dans le car pour rabat un voyageur a croque une datte et d un coup il s est leve en panique il attrape sa gorge il arrive plus a inspirer du tout", "attendu": "etouffement"}
+{"tache": "scenario", "langue": "darija", "texte": "الطوموبيل تقلبات حدا الدورة والزاج تقطع ليه ف رقبنو الدم طالع بحال الروبيني عفاكم البلاصة كاينا ف...", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "darija", "texte": "خويا الصغير طاح عى الدجاج دالباب ورجلو تفتحات كليا الدم مغرق الصالون معرفت شندير الكيلينيك بعيدد اوااا", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "darija", "texte": "الحاج طاح على قزدرة حادة فالسويقة وفخضو تشرق والدم كيكب بغزارة راه غيب لينا فالدرب ماعرفت فين نتصل البومبية", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "darija", "texte": "المكينة دالمنشار ضربات اليد ديال صاحبنا فالمعمل صباعو تقطعو والدم كيطير بزاااف راني زيرت ليه ببيلوش ومابغاش يوقف الدم خاف يدير شي حاجة", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "darija", "texte": "مول السناك تقطع بلموس الكبير دالكوزينة فالمرفق ديالو كيدفق الدم يدو حمرا بالكامل راه بدا يصفار وجهو فزنقة الحمام كاينا شي امبولونص قريب", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "darija", "texte": "بنتي تفتحات ليها الجبهة فالحمام بمرآة تهرسات الدريات الدم كتر من القياس الفوطة فزكات كاملة واش نجيبو تاكسي ولا نتسناو البومبية", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "darija", "texte": "واحد الدري تضرب بزاجة د القرعة فالموقف د الطوبيس كتفو مقسوم والدم كيسيل فلارض بزااااف ومغمى عليه هاهو كاين حدا ريسطو...", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "darija", "texte": "مي الجيران طاحت فالدروج دالعمارة وراسها تشرك مع الرخام الدمايات نازلين فالدروج ماقدرناش نحركوها واش نربطو الراس بقماش ولا اشنو نديرو", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "arabizi", "texte": "a khoya 3fkom r wa7d syeedd f triqq tyqtr mnho ddm bzzf mor tonbil dyali 7da ronn poin mcha kaygheb lwa3yy", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "arabizi", "texte": "a khya 3fkm 3awno ssahbi t9ta3t lih rjlo b zjam kitlo3 mno ddm ktir bezaaaaf fl 7oma ma3ftch ach ndir ra kygheyeb", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "arabizi", "texte": "rah l7aja ljaratna ta7t f ddroj dyal 3imaratan msskina w ras-ha tayjri be ddem ktyr makhaztch tfi9 ma3rfna mnin kaykhrj 3afakm diro chi 7al 3jel", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "arabizi", "texte": "sos f l burro wa7ed l collègue jra7 iddo b la machine mosiiba ddem maghaadiich yte7bass kayssil bzaaf ma3ndnach trousse de secours hnaa w ra wlli sfar taytr3ed", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "arabizi", "texte": "wa7d moul lkrosse f souq tdrab b mouss wla 3arf ach 9assou dem kay9tr f l'ard b 7al robinet 3awnooo ra bnadem jam3 3lih ma 3rfo ma ydiro taydxol f gheybouba", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "arabizi", "texte": "wliydi t3wro lih l3ro9 f idih b wa7d l 7dida f l garaj ddm magawch y7bes l ardd wllat kamla 7mraa a 3fkom jawbo 3awno wldi ma b9ach taytnafss mezyan", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "arabizi", "texte": "accidant grave 7da l l'autoroute kayn wa7ed moul l motour 7da l poto ddem f kol blast w rjlo ma3rt kif daayra kayssil bezaf d dem zrbowww", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "arabizi", "texte": "dderri sghir kan kayl3eb l kora w tdreb f rasso b ssiyaaj dyal l tterain raso mch9oq w ddm kitkbb f wrjlo w 3inih ma9adch y7lhom khftt bzzaf", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "ar", "texte": "نزيف حاد جدا في الساق قرب الملعب البلدي زميلي سقط على قطعة معدنية حادة النزيف لا يتوقف واللون اصبح ابيض أسرعو", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "ar", "texte": "هناك سائل أحمر يخرج بكثرة من يد جارتي في المطبخ سقطت منها أواني زجاجية وهي الآن على الأرض لا تستطيع القيام الباب مفتوح في الطابق العلوي", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "ar", "texte": "اصطدام دراجة في الطريق السريع قرب المحطة الرجل ينزف بغزارة من رأسه الجميع يصرخ هنا الضغط على الجرح لا يفيد النزيف ملأ الشارع تعالو", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "ar", "texte": "دماء كثيرة في درج العمارة الشاب الذي يسكن في الشقة المجاورة جرح ذراعه بآلة حادة النزيف شديد جدا بدأ يفقد وعيه اسراعو ااا", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "ar", "texte": "حادث عمل في ورشة النجارة الآلة اصابت يد احد العمال هناك كمية هائلة من الدماء على الأرض قمنا بربط الذراع بقماش لكن السائل الاحمر ما زال يتسرب بكثافة", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "ar", "texte": "نجدة في السوق بائع الخضر سقطت عليه سكين كبيرة الجرح عميق جدا في الفخذ والدم يخرج بقوة كالماء الإغماء و", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "ar", "texte": "صديقي في الشاطئ اصطدم بصخرة حادة تحت الماء قدمه تمزقت والماء حولنا صار أحمر بالكامل لا نعرف كيف نوقف هذا نزيف حاد جدا ننتظر قرب البرج", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "ar", "texte": "يوجد شخص ملقى قرب المخبزة الرصيف ممتلئ بالدماء يبدو انه جرح زجاجي كبير في الكتف لا يتحرك كثيرا اسعاف سرعة ارجوكم", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "fr", "texte": "salut jai pris un client vers la sortie de la ville il se vide de son sang la bouteille cassé dans son sac a percé sa cuisse ptain ya du sang partout sur les sieges venez vite vers la station essence", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "fr", "texte": "Vite le ptit du voisin c coupe le bras avc du verre en bas de limmeuble le sang coule troooop fort ca sarrte pas on a mis un torchon mais ca traverse touuuu urgent", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "fr", "texte": "Bonjour urgence au 3eme etage de latelier... mon collegue a eu le bras pris ds la trancheuse ca pisse le sang grave il est tout blanc il tombe", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "fr", "texte": "wsh ya du sang de ouf a cote du tramway un mec en skate a tape le bord du trottoir la tete ouverte ya une mare de sang il bouge plus trop venez", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "fr", "texte": "mon mari s'est blesse gravement au jardin le sang ne s'arrete pas du tout la jambe est ouverte j'arrive pas a serrer le tissu aidez moi pres du grand parc", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "fr", "texte": "au marché derriere les epices un homme c fai couper au niveau du ventre ca gicle de partout les gens hurlent venes vite", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "fr", "texte": "sur le chantier une tole en fer a tranche le pied d un gars ca sort super fort on a mis une ceinture mais le sang passe au travers", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "fr", "texte": "dans le bus le chauffeur a la vitre explosee le cou percé plein de sang sur le volant le véhicule est stoppe pres du rond point secourss", "attendu": "hemorragie"}
+{"tache": "scenario", "langue": "darija", "texte": "ويلي ويلي دري تحرق فيديه بدك لعجابة د لعاشورة ماتقدروش تجو دبا دبا راه لحم مشا", "attendu": "brulure"}
+{"tache": "scenario", "langue": "darija", "texte": "الشيفور لي حدايا تفركع عليه الما طايب د الرادياتور وجهو مابقا باين فيه والو حدا المحطة د", "attendu": "brulure"}
+{"tache": "scenario", "langue": "darija", "texte": "أ وليدي لمقلى تكلبات على لبنية ل صغيرة لزيت ررااه سخون بزاف راني كنخوي لما و هيا تغووت", "attendu": "brulure"}
+{"tache": "scenario", "langue": "darija", "texte": "ف لبيرو واحد خيينا تضرب ب ضو ف لخيط د كليماتيزور تحرق ليه صباعو تشواط كامل", "attendu": "electrocution"}
+{"tache": "scenario", "langue": "darija", "texte": "جارتي مسكينة لفران د لحلوة و دارت فيه يدها بلا ماتحس دبا لجلدة ط", "attendu": "brulure"}
+{"tache": "scenario", "langue": "darija", "texte": "لعافية لعافية ف دار فل كوزينة مرا كبيرة تحرقت ف رجلها مابقاش كتنفس", "attendu": "brulure"}
+{"tache": "scenario", "langue": "darija", "texte": "خويا راه خوا عليه لبراد د أتاي لخدام ف لقهوة و لحم تقشر ليه", "attendu": "brulure"}
+{"tache": "scenario", "langue": "darija", "texte": "وا تقاس بضو لحرق صعيب ف ضهر راه كان ف سطح مع لخيوت", "attendu": "electrocution"}
+{"tache": "scenario", "langue": "arabizi", "texte": "3afakom 3t9o lhajja rra 3liha lmaqraj d atay s5on bzf f lkouzina matqdch tnod jlaha t3rrat... ser3o 3fakm", "attendu": "brulure"}
+{"tache": "scenario", "langue": "arabizi", "texte": "moul ptit taxi t2ada f lmoteur ttrq 3lih dwo f wjhou o ydih sm7liya mabgha ytwqf lddam kiy8wt b lalam f triq nss blasa", "attendu": "brulure"}
+{"tache": "scenario", "langue": "arabizi", "texte": "zayt s5on tkab 3la drri m3ana f ssnak f sdro wrqbtou ma9adch ytnafas bzaf ljelda tart 3afakom dya", "attendu": "brulure"}
+{"tache": "scenario", "langue": "arabizi", "texte": "ssba3ou w ydou kamla t9rchmat f lffran dyal l7ouma kan ki 5rej lkhobz w trt 3lih l9afza dyal l3afia 3afakom chi 7ad yji dba t9ssa7 bzf", "attendu": "brulure"}
+{"tache": "scenario", "langue": "arabizi", "texte": "l bota sghira tfrg3at f dar ljiiran wrrajel lkbir t7rq f rjlih o wjhou kyn dkhan bzaf f lddrouj ma3rfna ma ndiro 3t9o", "attendu": "brulure"}
+{"tache": "scenario", "langue": "arabizi", "texte": "ssiyed tmas m3a dwo l3ali f l atelier tka7lat ydou kamla ma9adch y7rkha o tga3ad f l ard kiytr3ad 3fkm diro chi 7al", "attendu": "electrocution"}
+{"tache": "scenario", "langue": "arabizi", "texte": "jddati w93at f lfrran twa7lat f l3afya f tteb9a dyal jalaba ktyeb lkhobz o t7rqat f 5ssra kamla wjhha 7mr bzf", "attendu": "brulure"}
+{"tache": "scenario", "langue": "arabizi", "texte": "bniya sghira tkab 3liha lma tayeb dyal djjaj kttl3 lfb9 f sdrha wtgbssat b lss7ad 3afakom wa rah katmot b l bka... ser3o", "attendu": "brulure"}
+{"tache": "scenario", "langue": "ar", "texte": "يا لله جارتي ف المطبخ الزيت طار عليها كله وصياحها واصل لبرة ما عرفت شو اسوي النار كانت قوية بالمرة ساعدونا", "attendu": "brulure"}
+{"tache": "scenario", "langue": "ar", "texte": "صاحبي لمس السلك العريان في الشارع وطاح مغمي عليه وجسمه فيه علامات سودة بليز بسرعة هو مش بيتحرك", "attendu": "electrocution"}
+{"tache": "scenario", "langue": "ar", "texte": "الفرن انفجر فجاة في وجه العامل والجلد صار لونه غريب ومقشر وهو بيصرخ من الالم وما نقدر نلمسه", "attendu": "brulure"}
+{"tache": "scenario", "langue": "ar", "texte": "البراد انكب على رجليها وهي كبيرة في السن وبدات تطلع فقاعات كبييرة الموية كانت تغلي يا ويلي", "attendu": "brulure"}
+{"tache": "scenario", "langue": "ar", "texte": "حريق في المحرك والراكب يده انحرقت وهو بيحاول يفتح الباب الدخان في كل مكان والجلد ملتصق بالثوب", "attendu": "brulure"}
+{"tache": "scenario", "langue": "ar", "texte": "في المطعم هنا واحد انكب عليه قدر زيت حار جداا وجهه ويديه تشوهو ساعدوه بسرعة الحالة خطيرة", "attendu": "brulure"}
+{"tache": "scenario", "langue": "ar", "texte": "النار شعلت في الكنبة والولد الصغير كان قريب منها رجله انحرقت والجلد صار ابيض ومو حاسس بـ", "attendu": "brulure"}
+{"tache": "scenario", "langue": "ar", "texte": "انفجار في لوحة الكهرباء والزميل طار لبعيد ايديه محروقة تماما وما في دم بس الجلد متفحم الحقونا", "attendu": "electrocution"}
+{"tache": "scenario", "langue": "fr", "texte": "Svp au garage l'huile de friture a saute sur lui il hurle c'est au quartier industriel derriere le grand depot", "attendu": "brulure"}
+{"tache": "scenario", "langue": "fr", "texte": "mon pote a pris le jus avec le chargeur il tombe plus de reaction et sa main est carboniser jsuis au cafe", "attendu": "electrocution"}
+{"tache": "scenario", "langue": "fr", "texte": "La petite a touche la plaque elle a plus de peau sur les doigts on est a la cuisine j'ai peur de toucher", "attendu": "brulure"}
+{"tache": "scenario", "langue": "fr", "texte": "Chauffeur ici mon passager a renverse son the brulant sur ses jambes il fait un malaise avenue med 5", "attendu": "brulure"}
+{"tache": "scenario", "langue": "fr", "texte": "Feu de gaz dans la cuisine ma maman est brulee aux bras ca veut pas s'arreter de piquer on est au 2eme", "attendu": "brulure"}
+{"tache": "scenario", "langue": "fr", "texte": "On bossait sur le chantier le bitume chaud a coule sur son pied il peut plus enlever sa chaussure aidez", "attendu": "brulure"}
+{"tache": "scenario", "langue": "fr", "texte": "Explosion du fourneau au resto mon collegue est par terre son tablier a brule sur lui c'est la panique la", "attendu": "brulure"}
+{"tache": "scenario", "langue": "fr", "texte": "Le gosse a voulu attraper la marmite de soupe tout est tombe il bouge plus bcp de vapeur venez", "attendu": "brulure"}
+{"tache": "scenario", "langue": "darija", "texte": "الدراري صااحبي طاح فلقهوة فجأة مابقا كيشووف والوو عااافاكم دغيااا", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "darija", "texte": "واحد الراكب عندي فلطوموبيل سكت مرة وحدة مابقاش كيتحرك حابس الطريق حدا المحطة", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "darija", "texte": "عافكم الجارة طاحت ليا فالدروج ومبغاتش تنوض كاع كنعيط ليها ومكتج...", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "darija", "texte": "شي حد يجي دغيا للبيرو واحد الموضف تلوى وطاح مكنعرفوش مالو مكيحس بوالو", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "darija", "texte": "الوليد الصغير كان كيلعب وفجأة غاب لينا على الوعي بقيت كنرش عليه لما ووالو", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "darija", "texte": "سوق لخميس عتقو راجل طايح لرض مبلوكي مسدودين عينيه مبغا يفيق", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "darija", "texte": "كنا كنتسوقو وواحد السيدة سخفات وطاحت على وجها مكاتحركش ݣاع واش تموت هادي", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "darija", "texte": "واحد الخدام طاح من السلوم دابا راه مرمي فالأرض ومغيب علينا عا", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "arabizi", "texte": "Wili wili sa7bi ta7 f dderj u mabghach yfi9 ga3. kna gha n9asro u hwa ytkhwa rani khayf bzaf ajiw dghy", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "arabizi", "texte": "Wa7ed siyed rakeb m3aya fttaksi dghya ghayeb 3lia... maki hder ma walu hna 7da lmatar s7abli gha n3ess.", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "arabizi", "texte": "l7ajja jara dkhlt l9itha mrmiya f lard 7da lbab... ma t7rkat ma walu glbi r3ed 3liya rani gha bo7di hna.", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "arabizi", "texte": "Lmodir dyalna tghcha 3lih wast l ijtima3... hna f l b r o d charika u ga3ma bgha yfi9 lina", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "arabizi", "texte": "A wlidi ldrri sghir kan n3ess u db nnuwd fih m bghach yt7rrak liya ga3... rani fl kouchina u ma3rftch.", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "arabizi", "texte": "Wa wa7ed khyna ta7 hna f sou9 7da lkhdar... nas majmo3in u hwa gha mghmi ma kayhderch m3ana", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "arabizi", "texte": "Mama ma kttjawbch ga3 mli tghdina b9at tmak ma bghatch tfi9 rani bo7di f ddar", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "arabizi", "texte": "Had siyed f l k o l e g e ta7 u b9ina gha kanchouf fih u mabghach ynod lina ga3 ajiw dghya", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "ar", "texte": "صديقي سقظ فجأة في الملعب.. لا يتحرك ابدا.. انا خائف جدا.. هو لا يرد علي.. تعالو بسرعة", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "ar", "texte": "الولد الصغير ملقى ع الرض.. اناديه ولا يجيبني.. لا اعلم ما به.. انا وحدي في المنزل.. اسرعوا", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "ar", "texte": "معي راكب في الخلف.. توقفت فجاة لانه لا يتحرك.. لا يرد على كلامي.. انا قرب محطة القطار", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "ar", "texte": "زميلي سقط فجاة اثناء الاجتماع.. هو الان على الارض ولا يستجيب.. نحن في الشركة.. الطابق 4.. ادركونا", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "ar", "texte": "جارتي بابها مفتوح.. وجدتها ملقاة في المدخل.. اناديها ولا ترد.. لا اعرف ماذا افعل.. انا خائفة", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "ar", "texte": "هناك شخص على الرمل.. الناس حوله وهو صامت تماما.. يبدو فاقدا للوعي.. لا يرد على احد.. ادركووه", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "ar", "texte": "زبون سقط فجاة في متجري.. احاول التحدث معه لكنه لا يستجيب.. لا يتحرك ابدا.. السوق مزدحم جدا", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "ar", "texte": "وجدت شخصا في مرآب السيارات.. هو غائب عن الوعي تماما.. لا يرد على اي نداء.. انا في القبو السفلي", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "fr", "texte": "Svp venez vite mon pote il est tombé d'un coup la au skatepark il bouge plus du tt ses yeux sont ouverts mais il m'entend pas j'ai trop peur", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "fr", "texte": "Bonjour je n'arrive pas à réveiller mon mari pour le thé il reste allongé sans rien dire c'est pas normal d'habitude il dort pas comme ça", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "fr", "texte": "A l'aide un client derriere il repond plus du tout il est tout mou la je suis vers le bd zerktouni depechez vs il a laché son telephone", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "fr", "texte": "Urgent salle de reunion 4 mon collegue est tombe de sa chaise il est inerte on dirait il dort mais on peut pas le reveillre vitte", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "fr", "texte": "Ma voisine est par terre dans le couloir j'ai frappé mais elle bouge pas elle est comme deconnectée la porte etait ouverte venez voir", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "fr", "texte": "pardon le monsieur qui vend les legumes il est tombé d un coup il repond plus a personne ya bcp de monde autour de lui venez au souk", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "fr", "texte": "Le gardien du chantier il est etendu au soleil il veut plus se lever je lui ai mis de l'eau mais il reagit pas du tout envoyez qlq", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "fr", "texte": "VENEZ MA MERE ELLE A GLISSER DANS LA CUISINE ELLE PARLE PLUS SES YEUX SONT FERMER ELLE EST TOUTE FROIDE ON DIRAIT AIDER NOUS VITE", "attendu": "inconscience"}
+{"tache": "scenario", "langue": "darija", "texte": "عفاكم جاري فالدروج وجو تعوج ومابقاش كيهدر مزيان دغيا", "attendu": "avc"}
+{"tache": "scenario", "langue": "darija", "texte": "الواليدة يدها لليسرية تقالت ومبقاتش كتحكم فيها وجها تبدل", "attendu": "avc"}
+{"tache": "scenario", "langue": "darija", "texte": "كليان ركب معايا ف الطاكسي ولا كيخربق ف الهدرة وفمو مابقاش مقاد", "attendu": "avc"}
+{"tache": "scenario", "langue": "darija", "texte": "صاحبي ف الخدمة طاح ليه كاس القهوة وجنبو ميت عليه", "attendu": "avc"}
+{"tache": "scenario", "langue": "darija", "texte": "خويا عتقو ماما وجها تعوج وماكاتفهوم والو فداكشي لي كاتقول", "attendu": "avc"}
+{"tache": "scenario", "langue": "darija", "texte": "واحد السيدة هنا فالقيسارية طاحت وجهها ملوح لواحد لجهة ومكتنطقش", "attendu": "avc"}
+{"tache": "scenario", "langue": "darija", "texte": "الوالد كان كياكل ويدو ليمانية مبقاتش كتهز ليه وفمو مـ", "attendu": "avc"}
+{"tache": "scenario", "langue": "darija", "texte": "صاحبي ف القهوة كيهدر بحال لـي شارب و وجهو عوج بزاف", "attendu": "avc"}
+{"tache": "scenario", "langue": "arabizi", "texte": "7ajja f dar wajha t3wej lyoum, ma9dratch thder ga3, hadchi khle3ni bzaf ra ana gher bo7di m3aha", "attendu": "avc"}
+{"tache": "scenario", "langue": "arabizi", "texte": "Choufou lia chi 7ed f l-autoroute... kelyan diali mcha fih nnefss, yedou lissria miyta w rejlou t9alt bzaf", "attendu": "avc"}
+{"tache": "scenario", "langue": "arabizi", "texte": "Jarri tta7 f drouj, fommo mkhesser w hderra dialo mrauna, makhrejt mnno walu w f drouj", "attendu": "avc"}
+{"tache": "scenario", "langue": "arabizi", "texte": "9te3t l-ijtim3, sa7bi f l-mekteb mab9ach 9ader yhez stylo, w jnoubo kamlin mato 3lih", "attendu": "avc"}
+{"tache": "scenario", "langue": "arabizi", "texte": "Ya rebi t7fed, rajel mcha lih lkalam marra we7da, wejho mbeddel bzaf, choufou m3ana had l-wila", "attendu": "avc"}
+{"tache": "scenario", "langue": "arabizi", "texte": "Ana f l-marche, wahed ssyed tgelbat lih l-hdra w rejlou t9alt 3lih bzaf... yiddou l-ymnia", "attendu": "avc"}
+{"tache": "scenario", "langue": "arabizi", "texte": "Khouna rah ghi taykhreb f l-hdra b7al l-msekran, l-coté droit dialou ga3ma tayt7rrek", "attendu": "avc"}
+{"tache": "scenario", "langue": "arabizi", "texte": "Awté... ssyed li hdaya f l-cafe t3wejt lih l-hdra w fommou mcha l-jiha khra, b7al ila mchelal", "attendu": "avc"}
+{"tache": "scenario", "langue": "ar", "texte": "يا الهي جدي وجهه معوج ولساانه ثقيل جدا لا افهم م يقوله ارجوكمم بسرعة في البيت", "attendu": "avc"}
+{"tache": "scenario", "langue": "ar", "texte": "معي زبون في الطاكسي يده اليمنى مااتت فجاة ووجهه ملوووي لا ينطق الا بتمتمات غريبة نحن في الطريق", "attendu": "avc"}
+{"tache": "scenario", "langue": "ar", "texte": "كنا في اجتماع وفجاة صار زميلي يحدق في الفراغ وجانب من وجهه سقط للاسفل ويده لا تتحررك.. الكلامم غيرر مفهوم", "attendu": "avc"}
+{"tache": "scenario", "langue": "ar", "texte": "جارتي ف الدرج وجهاا انقلب جهة اليسار وجنبهاا طاح ما تقدر توقف والكلام ضااع منها", "attendu": "avc"}
+{"tache": "scenario", "langue": "ar", "texte": "زوجي وجهه اعووج ويدو طايحة ماا يقدر يرفعها ويتكلمم غريب كانه سكران ساعدوونا", "attendu": "avc"}
+{"tache": "scenario", "langue": "ar", "texte": "في القهوة واحد طاح منه الكاس ويده بقت مرخية وجهو تبدلل بزاف وصار يخرج كلام مش مفهووم ابدا", "attendu": "avc"}
+{"tache": "scenario", "langue": "ar", "texte": "صديقي في النادي طاح ووجهه صاار عوج ويده اليمين ميتة م يقدر يحركهاا والهرجةة ضاعت", "attendu": "avc"}
+{"tache": "scenario", "langue": "ar", "texte": "مول الحانوت وجهاا تعوج ويده طاحت ماا يقدرر يدوي صوته راااح", "attendu": "avc"}
+{"tache": "scenario", "langue": "fr", "texte": "Wallah mon passager il va pas bien devant la mosquée il a la bouche de travers il arrive plus a dire un mot jarrive pas a le comprendre aidez moi vite", "attendu": "avc"}
+{"tache": "scenario", "langue": "fr", "texte": "Ma voisine ds le couloi elle est tombé elle rigole bizzarment son visage est tt tordu et elle lach son sac on dirait qu elle est", "attendu": "avc"}
+{"tache": "scenario", "langue": "fr", "texte": "On est en reunion au bureau mon chef a soudainement arreté de parler il fait des sons etranges sa main droite pend on dirait du chewing gum c est grave ?", "attendu": "avc"}
+{"tache": "scenario", "langue": "fr", "texte": "Le petit est bizzare il bave et sa joue tombe je lui parle il repond n'importe quoi ya rbi aidez nous au souk", "attendu": "avc"}
+{"tache": "scenario", "langue": "fr", "texte": "Wesh mon pote il bug de ouf il peut plus lever son bras gauche et il parle mdr comme si il etait bourré mais il a rien bu du tt on est a la plage la", "attendu": "avc"}
+{"tache": "scenario", "langue": "fr", "texte": "Vite pres de la gare un monsieur est assis il essaye de parler mais c incomprehensible son oeil est bizzar il bouge plus du cote d", "attendu": "avc"}
+{"tache": "scenario", "langue": "fr", "texte": "Mon client il a payé mais son bras est resté figé en l air et il me regarde avec un sourire tout de travers comme une grimace j ai peur", "attendu": "avc"}
+{"tache": "scenario", "langue": "fr", "texte": "On est a la maison maman arrive plus a tenir sa fourchette son visage a glissé sur un coté elle dit des mots qui existent pas svp venez", "attendu": "avc"}
+{"tache": "scenario", "langue": "darija", "texte": "السلام عافاكم جاوبو راه خويا بقا هكاك ومصدمين شنو نديرو دابا راني كنتلف", "attendu": null}
+{"tache": "scenario", "langue": "darija", "texte": "وليدي الله يرحم الوالدين فين نقدر نسول على الوراق ديال التغطية الصحية هاد السبيطار قالو ليا خاص شي فورمولير", "attendu": null}
+{"tache": "scenario", "langue": "darija", "texte": "يا لطيف اعباد الله فالدورة ديال الطريق راني واق... عتقو ا... الرويضة", "attendu": null}
+{"tache": "scenario", "langue": "darija", "texte": "الو السلام عليكم، كاين الصداع بزاف عند الجيران والدار مرونة، واش نتوما لي كتعاونو فهاد الحالات؟", "attendu": null}
+{"tache": "scenario", "langue": "darija", "texte": "سمحولي ازعجتكم واش هاد لابليكاسيون خدامة حتى بالليل؟ بغيت غير نعرف واش كاين شي حد كيجلس فالمكتب", "attendu": null}
+{"tache": "scenario", "langue": "darija", "texte": "و عتقووووو راه هادشي تخلع بززززاف مبقيت عارف والو فدار واش كاينة شي طوموبيل قريبة", "attendu": null}
+{"tache": "scenario", "langue": "darija", "texte": "فين هي البلاصة لي خصنا نوقفوا فيها الطوموبيل باش ماديهاش الديباناج راه حنا واقفين قدام الباب", "attendu": null}
+{"tache": "scenario", "langue": "darija", "texte": "عافاكم بغيت نعرف غير السبيطار لي قريب ليا واش كيقبل الراميد ولا لا حيت راه حنا حاصلين هنا", "attendu": null}
+{"tache": "scenario", "langue": "arabizi", "texte": "Salam benti, hadchi mrewen 3endi f dar, goli lya wach nti m3a l'ambulance? Rani m7taja chi wa7ed darori tseb9o l3endi daba.", "attendu": null}
+{"tache": "scenario", "langue": "arabizi", "texte": "Achno ghandir? sbitar feyn?? kolchi tkhle3 hnaaaa.. plzz jawboni ra l7ala mbehdlaaa w t9te3 lya...", "attendu": null}
+{"tache": "scenario", "langue": "arabizi", "texte": "Khoya ana f tri9 dyal kaza, kantsenaw chi khedma mn 3endkom. Had l'application wach khedama b lil? Galo lya rah kayna 7aja hna.", "attendu": null}
+{"tache": "scenario", "langue": "arabizi", "texte": "Lbab masdoud w lghwat dakhil! Chouf lina chi 7el 3afakom, rah jirana kaysme3 sda3 bezaf w ana ma3reftch ach wa9e3 lte7t.", "attendu": null}
+{"tache": "scenario", "langue": "arabizi", "texte": "Assalam, had l'app dyalkom dyal lwrqa d dariba? bghit nsewwel wach hna nssiftouha l l'idara?", "attendu": null}
+{"tache": "scenario", "langue": "arabizi", "texte": "Wili wiliiiii jio deghyaaa l7ouma kamla mrewla w ma3rfnach chnou hadchi li kaysil ra kolchi hrab...", "attendu": null}
+{"tache": "scenario", "langue": "arabizi", "texte": "Alooo? m3aya chi wa7ed? rani msdouma w dar feyna? laaaa t9te3 lkhit", "attendu": null}
+{"tache": "scenario", "langue": "arabizi", "texte": "3afakom wach hadchi fabor? rani f lkar w wa93at chi 7aja khayba bzzaf w lkhouf ddar fya", "attendu": null}
+{"tache": "scenario", "langue": "ar", "texte": "مرحبا.. هل هذا التطبيق يعمل؟ أنا في المحل والناس هنا يتحدثون بصوت عالٍ جداً، ماذا جرى؟", "attendu": null}
+{"tache": "scenario", "langue": "ar", "texte": "يا ابني.. لا أرى جيدا.. الهاتف صعب.. أين أنتم؟ المطبخ مظلم تماما وأنا خائفة..", "attendu": null}
+{"tache": "scenario", "langue": "ar", "texte": "أنا سائق أجرة، كيف أسجل الدخول؟ الركاب غاضبون جداً في الخلف ولا أعرف الإجراءات الإدارية.", "attendu": null}
+{"tache": "scenario", "langue": "ar", "texte": "في المكتبببب.. بسرعةةة.. سقط المصباح والكل يركض.. هل أتصل بالمدير؟", "attendu": null}
+{"tache": "scenario", "langue": "ar", "texte": "أسمع صوتاً غريباً خلف الجدار في الشقة المجاورة.. هل هذا اختصاصكم أم أتصل بالأمن؟", "attendu": null}
+{"tache": "scenario", "langue": "ar", "texte": "سسسلاام.. ساعدونييي.. في الطريق السريع.. السيارة توقفت والوضع ليسسس جيداً..", "attendu": null}
+{"tache": "scenario", "langue": "ar", "texte": "أين أجد قائمة المستشفيات في هذا البرنامج؟ أريد تحديث معلوماتي الشخصية أولاً.", "attendu": null}
+{"tache": "scenario", "langue": "ar", "texte": "نحن في الحديقة.. فقدنا الشيء.. هل يمكنكم المساعدة في البحث؟ المكان مزدحم جداً..", "attendu": null}
+{"tache": "scenario", "langue": "fr", "texte": "wesh y'a un truc de ouf la c tro la panike vers le parking jsais pas quoi faire aidez moi", "attendu": null}
+{"tache": "scenario", "langue": "fr", "texte": "sbah lkhir pr l'assurance du taxi en cas de choc sans blesser personne on fait koi ?", "attendu": null}
+{"tache": "scenario", "langue": "fr", "texte": "Bonjour mes enfants je suis a la maison mais j arrive pas a joindre le docteur qqun m entend", "attendu": null}
+{"tache": "scenario", "langue": "fr", "texte": "Au secours dans l immeuble y a le voisin qui... venez vite c au 3eme etage", "attendu": null}
+{"tache": "scenario", "langue": "fr", "texte": "On est au bureau mais ya un pb de clim et tout le monde se sent bizarre on doit faire quoi ?", "attendu": null}
+{"tache": "scenario", "langue": "fr", "texte": "Aideeez moi c la catastrophe vnez vite derier le souk jsai pas quoi faire", "attendu": null}
+{"tache": "scenario", "langue": "fr", "texte": "Est-ce qu'on peut avoir une ambulance juste pour verifier un truc parce que mon oncle est bizar ?", "attendu": null}
+{"tache": "scenario", "langue": "fr", "texte": "Svp repondez vitteee ya qqn par terre dvan la mosquee mais g peur d approch...", "attendu": null}
+{"tache": "reponse", "langue": "darija", "texte": "إييه إييه خرج خرج لحمدلله مسكييين كان غدي يموتتتتتتت", "attendu": "oui"}
+{"tache": "reponse", "langue": "darija", "texte": "وايه أ وليدي راه كيتنفس شوية ربي كبير", "attendu": "oui"}
+{"tache": "reponse", "langue": "darija", "texte": "آه بدا يحرك يدو دباااااا زربو عفاكم", "attendu": "oui"}
+{"tache": "reponse", "langue": "darija", "texte": "وايه تقيا داكشي لي كان ف حلاقو مسكين", "attendu": "oui"}
+{"tache": "reponse", "langue": "darija", "texte": "إييه راه بدا يرمش بعينو شوية.. ناري خلعة", "attendu": "oui"}
+{"tache": "reponse", "langue": "darija", "texte": "آه كيتنفس مس رصه حدا", "attendu": "oui"}
+{"tache": "reponse", "langue": "darija", "texte": "لحمدلله ت سرح ليه نفس خرج داك لمرصو", "attendu": "oui"}
+{"tache": "reponse", "langue": "darija", "texte": "إييه راه هدر معايا دبا شوية غير عتقونا", "attendu": "oui"}
+{"tache": "reponse", "langue": "arabizi", "texte": "aah bda kytnfs matghwtch 3lia s7bi tkhl3t", "attendu": "oui"}
+{"tache": "reponse", "langue": "arabizi", "texte": "wayé a l7ajja rah 7ell 3inih chwia daba l7mdolh", "attendu": "oui"}
+{"tache": "reponse", "langue": "arabizi", "texte": "wih tkhrejjjj dakchi li kan wa7el lih hna f tran rmaah", "attendu": "oui"}
+{"tache": "reponse", "langue": "arabizi", "texte": "ah rah baki kydreb l9elb gher jiw dghy rani tkhl3t", "attendu": "oui"}
+{"tache": "reponse", "langue": "arabizi", "texte": "safi rah fay9 kiychouf fia db f lbiro l7m", "attendu": "oui"}
+{"tache": "reponse", "langue": "arabizi", "texte": "iyh tkhrej tkhrej l7aja li khn9at ldrri fl kouzina hmdlh", "attendu": "oui"}
+{"tache": "reponse", "langue": "arabizi", "texte": "wayeh rah rj3at fih l 7ayat ktnfss chwiya mskina rje3 fih", "attendu": "oui"}
+{"tache": "reponse", "langue": "arabizi", "texte": "ouiiii rah bda y hdar m3aya bda yfyyé9 db ghir jiw", "attendu": "oui"}
+{"tache": "reponse", "langue": "fr", "texte": "oué jvoi sa poitrine bouger un peu jpense ke c bon", "attendu": "oui"}
+{"tache": "reponse", "langue": "fr", "texte": "Le bout de viande est sorti d'un coup il pleure mnt", "attendu": "oui"}
+{"tache": "reponse", "langue": "fr", "texte": "wi il rale un peu kan je lui parle c urgent!", "attendu": "oui"}
+{"tache": "reponse", "langue": "fr", "texte": "Son torse se souleve tjs mais il parle pa", "attendu": "oui"}
+{"tache": "reponse", "langue": "fr", "texte": "il me serre la main kan je lui dema", "attendu": "oui"}
+{"tache": "reponse", "langue": "fr", "texte": "oué il a rejeter le bouchon de sa gorge la", "attendu": "oui"}
+{"tache": "reponse", "langue": "fr", "texte": "On voit kil respire encore mé c tres faible", "attendu": "oui"}
+{"tache": "reponse", "langue": "fr", "texte": "Oauis il a ouvert les yeux un petit peu", "attendu": "oui"}
+{"tache": "reponse", "langue": "ar", "texte": "نعم نعم هو يتنفس الحمد لله", "attendu": "oui"}
+{"tache": "reponse", "langue": "ar", "texte": "آه يا ابني نعم يتحرك ويفتح عينيه", "attendu": "oui"}
+{"tache": "reponse", "langue": "ar", "texte": "نعم نعم راه كيتنفس مزيان", "attendu": "oui"}
+{"tache": "reponse", "langue": "ar", "texte": "ايييه راه كيتحرك نعم", "attendu": "oui"}
+{"tache": "reponse", "langue": "ar", "texte": "نعم تنفسه مستمر ساعدونا", "attendu": "oui"}
+{"tache": "reponse", "langue": "ar", "texte": "نعم نعم خرجت القطعة من حلقه", "attendu": "oui"}
+{"tache": "reponse", "langue": "ar", "texte": "نعم هو يتنفس أرجوكم أسرعوا", "attendu": "oui"}
+{"tache": "reponse", "langue": "ar", "texte": "نعم نعم يتحرك ويسمعني", "attendu": "oui"}
+{"tache": "reponse", "langue": "darija", "texte": "لا مكيتحركش كاع خايفة بزاف", "attendu": "non"}
+{"tache": "reponse", "langue": "darija", "texte": "لا والو ولدي مبغاش يتنفس", "attendu": "non"}
+{"tache": "reponse", "langue": "darija", "texte": "راه باقي مخرجش لعجب من فمو عاونوني", "attendu": "non"}
+{"tache": "reponse", "langue": "darija", "texte": "لا مكيجاوبش كاع سكت", "attendu": "non"}
+{"tache": "reponse", "langue": "darija", "texte": "لا مبغاش ينوض لي", "attendu": "non"}
+{"tache": "reponse", "langue": "darija", "texte": "لا راه غير كيشوف فيا ومكيتحركش", "attendu": "non"}
+{"tache": "reponse", "langue": "darija", "texte": "باقي مخرج والو لا لا", "attendu": "non"}
+{"tache": "reponse", "langue": "darija", "texte": "لا مكيتنفسش عافاكم الطوموبيل فوسط الطريق", "attendu": "non"}
+{"tache": "reponse", "langue": "arabizi", "texte": "la ma kay tneffessch walou", "attendu": "non"}
+{"tache": "reponse", "langue": "arabizi", "texte": "walo khti ma kay t7errech gaa", "attendu": "non"}
+{"tache": "reponse", "langue": "arabizi", "texte": "chi 7aja li f fommo bqat temma ma khrejatch", "attendu": "non"}
+{"tache": "reponse", "langue": "arabizi", "texte": "l-walida rah sa3tat ma katssme3ch", "attendu": "non"}
+{"tache": "reponse", "langue": "arabizi", "texte": "khouya ma kigol walo wa3er 7al", "attendu": "non"}
+{"tache": "reponse", "langue": "arabizi", "texte": "l-mouhim ma kayn tneffoss ana khayef", "attendu": "non"}
+{"tache": "reponse", "langue": "arabizi", "texte": "dri sghir ta7 lia man l-balco o ma kay t7errekch 3afak", "attendu": "non"}
+{"tache": "reponse", "langue": "arabizi", "texte": "chouff ma kydir 7ta 7erka b yeddih f-tariq", "attendu": "non"}
+{"tache": "reponse", "langue": "ar", "texte": "لاااا ابدا لا يتحرك ولا يتنفس", "attendu": "non"}
+{"tache": "reponse", "langue": "ar", "texte": "والله ما شفت اي رد فعل خالص انا خايف", "attendu": "non"}
+{"tache": "reponse", "langue": "ar", "texte": "لا ليس بعد لم يخرج", "attendu": "non"}
+{"tache": "reponse", "langue": "ar", "texte": "يا ربي لا لا لا لا يخرج اي شيء", "attendu": "non"}
+{"tache": "reponse", "langue": "ar", "texte": "لا اعتقد ذلك، يبدو ساكنا تماما", "attendu": "non"}
+{"tache": "reponse", "langue": "ar", "texte": "لا لا لا يتجاوب معي ابدا في الشارع", "attendu": "non"}
+{"tache": "reponse", "langue": "ar", "texte": "لا ليس موجودا لا يخرج من مكانه", "attendu": "non"}
+{"tache": "reponse", "langue": "ar", "texte": "ماكو حركة ماكو تنفس ارجوك بسرعة", "attendu": "non"}
+{"tache": "reponse", "langue": "fr", "texte": "nan il bouge plus du tout aidez moi svp", "attendu": "non"}
+{"tache": "reponse", "langue": "fr", "texte": "non, sa poitrine ne se souleve pas... c'est grave ?", "attendu": "non"}
+{"tache": "reponse", "langue": "fr", "texte": "j'ai tout essaye mais rien ne sort, rien du tout", "attendu": "non"}
+{"tache": "reponse", "langue": "fr", "texte": "il est inerte completement la, aucune reaction", "attendu": "non"}
+{"tache": "reponse", "langue": "fr", "texte": "c est non, ca fait peur il est tout bleu", "attendu": "non"}
+{"tache": "reponse", "langue": "fr", "texte": "je crois que non, il ne fait aucun bruit, il respire pas le pauvre", "attendu": "non"}
+{"tache": "reponse", "langue": "fr", "texte": "non non il repond pas, il est comme mort la sur le trottoir", "attendu": "non"}
+{"tache": "reponse", "langue": "fr", "texte": "bah non il est immobile j ai beau le secouer il fait rien", "attendu": "non"}
+{"tache": "reponse", "langue": "darija", "texte": "مبانش ليا مزيان الضباب مخلط مع الدخان ولله مكنعرف شنو واقع", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "darija", "texte": "ولدي معرفت واش راه ناعس ولا طايح راه مكنحركوش خايفة نقيسو", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "darija", "texte": "سمح ليا مقدرتش نشوف مزيان الدنيا مظلمة هنا بزاف غي بان ليا شي حد طايح فالزنقة", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "darija", "texte": "والله اخويا ما عرفت شنو وقع بالضبط غير جيت لقيت الطوموبيل مقلوبة ومقدرتش نقرب", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "darija", "texte": "مابانش ليا واش كيتنفس ولا لا مخلوع مخلوع بزاف", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "darija", "texte": "يا ربي السلامة ما عرفت واش هادي ضربة ولا غير موسخ بالدم مقدرتش نركز", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "darija", "texte": "راه بانو ليا شي ناس مجموعين تما ماعرفتش واش حادثة ولا شي حاجة خرى", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "darija", "texte": "راه الضو مجهد ومقدرتش نشوف مزيان واش هادشي دم ولا صباغة الله يحفظ", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "arabizi", "texte": "ma3reftch wllah ma3reft, bano liya ghir chi 3yalat kayghwto mli dkhelt lzngaaa", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "arabizi", "texte": "kankhaf n9reb rah rjliya katar3ed, makanchof walo 7it dlam hna f garage", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "arabizi", "texte": "akhyi ma3rftch wach mghm-3lih wla ghir naym chi wa7ed hna f l7anout lhdra mchyat liya", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "arabizi", "texte": "ana ghir 3sas hna mafhamt walo ghir chft had siyed taya7 o khft n9isooo", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "arabizi", "texte": "yakma 3ndo chi haja? wllah ma3reftt a khoya ghi d3t m3a had sda3", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "arabizi", "texte": "mdrrb m3a rassi f txi hta chft chi 7d taya7 kddam dar ma3reft wash 3aych wla t3rd", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "arabizi", "texte": "khft nchouf bzzf... bano liya chi 7wayj 7amrin f lerd o rj3t lor ma3reftch", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "arabizi", "texte": "chouf kanchouf chi 7d taya7 f janb l'autoroute walakin ma3rftch wach 3ndo sdamat ma9dertch nchouf mzyan", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "ar", "texte": "لا أعرف ماذا أصابها، سقطت فجأة في المطبخ ولا أستطيع رؤية تنفسها، أنا خائف جداً", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "ar", "texte": "الرجل في السيارة لا يتحرك، أحاول مناداته لكن لا أعرف إن كان يسمعني أو لا، الوضع صعب", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "ar", "texte": "يا بني، لا أدري ما به، هو ملقى على الأرض في الحديقة ولا أستطيع الاقتراب، لست متأكدة من أي شيء", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "ar", "texte": "لا أعرف، لا أعرف، كل شيء مظلم هنا في المكتب ولا أرى بوضوح، هل هو يتنفس؟ لا أدري", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "ar", "texte": "رأيت شخصاً يقع في الشارع، لكن لست متأكداً إن كان مغمى عليه أو نائماً، لست متأكداً ابداً", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "ar", "texte": "أرى ضوءاً خافتاً، ربما سقط من الطابق العلوي، لا أستطيع التأكد من حالته، ساعدوني", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "ar", "texte": "لا يمكنني رؤية وجهه، المكان مزدحم ولا أعرف ما إذا كان مستيقظاً، لا أدري حقاً ماذا أفعل", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "ar", "texte": "لم أعد أرى شيئاً، ابني سقط فجأة ولا أعرف هل هو بخير، أرجوك لا أعرف", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "fr", "texte": "Je sais pas trop monsieur... y a du sang partout, j'arrive pas a voir d'ou ca vient.", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "fr", "texte": "Dsl je suis pres du stade, il est tombe, je peux pas m'approcher, il bouge plus j'ai peur.", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "fr", "texte": "La vieille dame est par terre dans le couloir, je sais pas si elle respire, j'ai pas mes lunettes je vois flou.", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "fr", "texte": "Chui ds le taxi, l'accident est devant, je vois rien a travers la vitre, c'est le chaos.", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "fr", "texte": "Je travaille a cote, y a un gars effondre au sol mais aucune idee de ce qui s'est passe, je panique.", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "fr", "texte": "Il est tombee dans la rue, je suis pas sur de l'etat de sa jambe, c'est trop sombre ici.", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "fr", "texte": "Je suis le voisin, je l'ai trouve comme ca, je peux pas dire si c'est grave, chui pas medecin svp.", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "fr", "texte": "Y a un jeune qui s'est pris le mur, je crois qu'il est pas conscient mais j'en suis pas certain, c'est chaud.", "attendu": "ne_sait_pas"}
+{"tache": "reponse", "langue": "darija", "texte": "درتها دبا واش ندير دابا عافاكم راه كيرجف", "attendu": "fait"}
+{"tache": "reponse", "langue": "darija", "texte": "صافي ناعس على ظهرو.. شنو موراها الله يرحم الوالدين", "attendu": "fait"}
+{"tache": "reponse", "langue": "darija", "texte": "واخا انا كنورك عليه بجهدي كيدير دابا", "attendu": "fait"}
+{"tache": "reponse", "langue": "darija", "texte": "صافي عيطت ليهم راه جايين.. هاني معاه فالمحل", "attendu": "fait"}
+{"tache": "reponse", "langue": "darija", "texte": "درت ليه كيف قلتي ولكن راه بدا كيخرج من فمو شي حاجة", "attendu": "fait"}
+{"tache": "reponse", "langue": "darija", "texte": "واخا انا حدو كنسناه يفيق يلاه كملت", "attendu": "fait"}
+{"tache": "reponse", "langue": "darija", "texte": "مفهمتش واش نخليه هكا ولا نقلبو راه بدا كيصعب عليه تنفس", "attendu": "fait"}
+{"tache": "reponse", "langue": "darija", "texte": "درتها دابا واش نزيد نضغط بزاااف انا خايف", "attendu": "fait"}
+{"tache": "reponse", "langue": "arabizi", "texte": "safi dertha, rah n3ess 3la dherro, chno 3awed?", "attendu": "fait"}
+{"tache": "reponse", "langue": "arabizi", "texte": "khlli 3lik, ana bdit kankhed f sdro, hwa wla kaytneffes chwiya, kml?", "attendu": "fait"}
+{"tache": "reponse", "langue": "arabizi", "texte": "khellito mtedded, rani 3ayet 3la ambulance, chno ghandir dabba?", "attendu": "fait"}
+{"tache": "reponse", "langue": "arabizi", "texte": "mskin ta7 lya f zan9a, drt lih dakchi li golti, wach nzid nberrek?", "attendu": "fait"}
+{"tache": "reponse", "langue": "arabizi", "texte": "rni hni, tbe3t dakchi li 9olti, bnt 3ammi bdat ktrje3 lwa3y, zrbi 3liya!", "attendu": "fait"}
+{"tache": "reponse", "langue": "arabizi", "texte": "drt lih lkhechba ki golti, tghatt hwa, wach nsena wla nkml?", "attendu": "fait"}
+{"tache": "reponse", "langue": "arabizi", "texte": "khdmt m3ah, bqa kaytneffes, chno lkhotwa lkhra??", "attendu": "fait"}
+{"tache": "reponse", "langue": "arabizi", "texte": "drt dakchi li 9olti l, bqa f blasto, chno khssni ndir dabba hna flme7ll?", "attendu": "fait"}
+{"tache": "reponse", "langue": "ar", "texte": "لقد مددته على الأرض كما قلتم، ماذا أفعل الآن أرجوكم؟", "attendu": "fait"}
+{"tache": "reponse", "langue": "ar", "texte": "الراجل طاح في الشارع وأنا ضغطت على صدره، قلبي كيضرب بالخوف، شنو دابا؟", "attendu": "fait"}
+{"tache": "reponse", "langue": "ar", "texte": "واخا، درت ليه الفوطة، الدم باقي كيخرج، عفاك عاوني راه الولد كيغوت", "attendu": "fait"}
+{"tache": "reponse", "langue": "ar", "texte": "خالي طاح ومقدرش يتنفس، أنا درت بحال اللي قلتو، راني كنتسنى عفاك بسرعة", "attendu": "fait"}
+{"tache": "reponse", "langue": "ar", "texte": "تمت العملية، الولد مستلقي، اليد ترتجف، هل أستمر في الضغط؟", "attendu": "fait"}
+{"tache": "reponse", "langue": "ar", "texte": "السيارة توقفت، قمت بالتمديد، المكان مظلم ولا أرى جيدا، ماذا يتبع؟", "attendu": "fait"}
+{"tache": "reponse", "langue": "ar", "texte": "لقد اتصلت بالإسعاف كما طلبتي مني، المريض بدأ يتقيأ، أنا خائف جدا", "attendu": "fait"}
+{"tache": "reponse", "langue": "ar", "texte": "جارتي مغمى عليها، وضعتها على جنبها كما في الصورة، راسي كيضرني من كثرة التوتر، كمل معايا", "attendu": "fait"}
+{"tache": "reponse", "langue": "fr", "texte": "C'est bon il est allongé par terre, je fais quoi maintenant ?", "attendu": "fait"}
+{"tache": "reponse", "langue": "fr", "texte": "La vieille dame est sur le coté, elle respire mieux je crois. La suite ??", "attendu": "fait"}
+{"tache": "reponse", "langue": "fr", "texte": "J'ai appuye fort comme vous avez dit mais ca saigne encore un peu...", "attendu": "fait"}
+{"tache": "reponse", "langue": "fr", "texte": "Le 15 est au tel, j'attend qu'ils répondent, je reste a coté d'elle ?", "attendu": "fait"}
+{"tache": "reponse", "langue": "fr", "texte": "je lai allonge sur le dos dans la rue ca va il bouge plus trop", "attendu": "fait"}
+{"tache": "reponse", "langue": "fr", "texte": "ok g appuyer sur la plaie avec le chiffon, je dois bouger la main ?", "attendu": "fait"}
+{"tache": "reponse", "langue": "fr", "texte": "le chauffeur est par terre sur le trottoir je lai mis sur le cote vite fait", "attendu": "fait"}
+{"tache": "reponse", "langue": "fr", "texte": "c bon je tiens sa tete comme demandé, il a l'air de paniquer, vite svp", "attendu": "fait"}
+{"tache": "scenario", "langue": "fr", "texte": "vith un garcon bouge plus dans le bassin de la piscine municipal venez vite svp il respire pa", "attendu": "noyade"}
+{"tache": "scenario", "langue": "fr", "texte": "au secours la mer a emporte une fille a ain diab elle sorte plus de leau", "attendu": "noyade"}
+{"tache": "scenario", "langue": "fr", "texte": "sos oued leboules ya un homme elanoie sur le bord bleu il est inconscient", "attendu": "noyade"}
+{"tache": "scenario", "langue": "fr", "texte": "aider nous mon ami est sorti de la piscine il est tout bleu et crache de leau vite", "attendu": "noyade"}
+{"tache": "scenario", "langue": "ar", "texte": "نجدة طفل لا يتحرك في مسبح الحديقة تعالو بسرعة هو لا يتنفس", "attendu": "noyade"}
+{"tache": "scenario", "langue": "ar", "texte": "ساعدونا شاطئ عين الذئاب فتاة غارقة وسحبتها الامواج لا تظهر الان", "attendu": "noyade"}
+{"tache": "scenario", "langue": "ar", "texte": "النجدة رجل خارج الوادي لونه ازرق ويخرج الماء من فمه ارسلو اسعاف", "attendu": "noyade"}
+{"tache": "scenario", "langue": "ar", "texte": "شخص سقط في الصهريج الكبير ولا يعرف السباحة اغاثة عاجلة", "attendu": "noyade"}
+{"tache": "scenario", "langue": "darija", "texte": "عتقو واحد الدري طاح فالبسين وماطلعش عتقونا عافاكم راه غرق", "attendu": "noyade"}
+{"tache": "scenario", "langue": "darija", "texte": "وا عتقو الروح فلابراس عين الذئاب البحر داهة بنت صغيرة مابانتش", "attendu": "noyade"}
+{"tache": "scenario", "langue": "darija", "texte": "سويعة هادي خرجناه من الواد راه كايتقيا الماء وماكيتحركش اجيو دغيا", "attendu": "noyade"}
+{"tache": "scenario", "langue": "darija", "texte": "راجل كبير جابوه من البحر طايح فالملاية وجهو زرق ماكيتنفسش", "attendu": "noyade"}
+{"tache": "scenario", "langue": "arabizi", "texte": "3et9o wa7ed dery ta7 f lbassin ma b9ach kayban 3afakom ajiw deghya", "attendu": "noyade"}
+{"tache": "scenario", "langue": "arabizi", "texte": "sos f l'plage dial agadir lba7r dda bent sghira ma banatch ga3", "attendu": "noyade"}
+{"tache": "scenario", "langue": "arabizi", "texte": "wa ajiw rrah 7rjna wa7ed khyna mn l oued kaykhoroj mno lma o zreg", "attendu": "noyade"}
+{"tache": "scenario", "langue": "arabizi", "texte": "3et9ona f piscine wa7ed l weld majabch raso f lma rah m7atab", "attendu": "noyade"}
+{"tache": "scenario", "langue": "fr", "texte": "au secours mon frere s'est effondré a coté de la prise a la cuisine venez vite il bouge plus!", "attendu": "electrocution"}
+{"tache": "scenario", "langue": "fr", "texte": "un homme a touché un cable par terre pres du café au centre ville help le type se convulse!!!", "attendu": "electrocution"}
+{"tache": "scenario", "langue": "fr", "texte": "sos mon pere et a terre apres avoir touché le frigo help", "attendu": "electrocution"}
+{"tache": "scenario", "langue": "fr", "texte": "aidez nous svp ma soeur est bloquée contre le poteau d'eclairage dans la rue vite", "attendu": "electrocution"}
+{"tache": "scenario", "langue": "ar", "texte": "النجدة اخي سقط قرب المأخذ في المطبخ ولا يتحرك تعلوا بسرعة", "attendu": "electrocution"}
+{"tache": "scenario", "langue": "ar", "texte": "ساعدونا رجل لمس سلك بالشارع وسقط مغشيا عليه قرب المقهى", "attendu": "electrocution"}
+{"tache": "scenario", "langue": "ar", "texte": "ارجوكم امي مستلقية على الارض قرب الثلاجة تصرخ وتيبست", "attendu": "electrocution"}
+{"tache": "scenario", "langue": "ar", "texte": "طوارئ طفل صغير مسك خيط في الحمام وهو يتخبط على الارض تعالو", "attendu": "electrocution"}
+{"tache": "scenario", "langue": "darija", "texte": "عتقونا خويا طاح حدا الفيش فالمطبخ وماكايتحركش دابا اجيو عافاكم", "attendu": "electrocution"}
+{"tache": "scenario", "langue": "darija", "texte": "واحد السيد قاس خيط متدلي فالزنقة وطاح كيترعد حدا القهوة عتقو", "attendu": "electrocution"}
+{"tache": "scenario", "langue": "darija", "texte": "النجدة الوالدة قاست الثلاجة وطاحت سخفانة فالعتبة دالدار عتقو بسرعة", "attendu": "electrocution"}
+{"tache": "scenario", "langue": "darija", "texte": "ولدي طاح فالحمام ملي قاس الشارجور عافاكم اجيو دغيا راه مغيب", "attendu": "electrocution"}
+{"tache": "scenario", "langue": "arabizi", "texte": "3t9ona khoya ta7 7da lfich fel kouzina w ma kay t7rksch ajiew 3afakom", "attendu": "electrocution"}
+{"tache": "scenario", "langue": "arabizi", "texte": "wa7d ssayd 9as khayt fl zan9a w ta7 kaytr3d 7da l9ahwa 3t9o", "attendu": "electrocution"}
+{"tache": "scenario", "langue": "arabizi", "texte": "sos lwalida 9ast ltlaja w ta7t skhfana f ddar 3t9o bsr3a", "attendu": "electrocution"}
+{"tache": "scenario", "langue": "arabizi", "texte": "wldi ta7 fl 7ammam mlli 9as lcharguer 3afakom ajiew dghya ra maghiyeb", "attendu": "electrocution"}
+{"tache": "scenario", "langue": "fr", "texte": "aidez moi mon frere s etouffe dans la salle de bain ya une drole d odeur venez vite marrakech", "attendu": "gaz"}
+{"tache": "scenario", "langue": "fr", "texte": "au secours ma mere c evanouie a cote du brasero dans le salon ell repond plus help", "attendu": "gaz"}
+{"tache": "scenario", "langue": "fr", "texte": "ca sent le gaz fort mon cousin a mal a la tete grave et vomit svp venez a sale", "attendu": "gaz"}
+{"tache": "scenario", "langue": "fr", "texte": "vite mon pere s est effondre en prenant sa douche la piece est pleine de fumee bizarre", "attendu": "gaz"}
+{"tache": "scenario", "langue": "ar", "texte": "النجدة اخي اغمي عليه في الحمام هناك رائحة غريبة سريعا في الدار البيضاء", "attendu": "gaz"}
+{"tache": "scenario", "langue": "ar", "texte": "ساعدونا امي سقطت على الارض وتشتكي من راسها دوخة شديدة قرب البوطة", "attendu": "gaz"}
+{"tache": "scenario", "langue": "ar", "texte": "رائحة غاز قوية في الغرفة واختي لا تتنفس جيدا ساعدونا ارجوكم فاس", "attendu": "gaz"}
+{"tache": "scenario", "langue": "ar", "texte": "ابني اغمي عليه قرب المجمر في الصالون لا يتحرك عاجل طنجة", "attendu": "gaz"}
+{"tache": "scenario", "langue": "darija", "texte": "عتقونا خويا سخف فالحمام وكاين الريحة خايبة بزاف فالمطبخ اجيو دغيا طنجة", "attendu": "gaz"}
+{"tache": "scenario", "langue": "darija", "texte": "امي دايخة ومقدراتش تنوض حدى البوطة والدخان بزاف فالدار", "attendu": "gaz"}
+{"tache": "scenario", "langue": "darija", "texte": "صاحبي طاح فالدوش وماتيتنفسش مزيان كاين شي غاز تما عتقونا فالمعاريف", "attendu": "gaz"}
+{"tache": "scenario", "langue": "darija", "texte": "عتقو راجلي سخف حدا المجمر فبيت النعاس ماكيجاوبش كاملين دايخين", "attendu": "gaz"}
+{"tache": "scenario", "langue": "arabizi", "texte": "3tqona khoya skhaf f douche kayna ri7a khayba bzaf dyal gaz ajio dghya", "attendu": "gaz"}
+{"tache": "scenario", "langue": "arabizi", "texte": "mmi daykha w katqeya 7da lmajmar f lbit 3afakom 3tqona f rabat", "attendu": "gaz"}
+{"tache": "scenario", "langue": "arabizi", "texte": "sa7bi ta7 f douch w makatnfch mzyan kayn dokhan bzaf f rabat agdal", "attendu": "gaz"}
+{"tache": "scenario", "langue": "arabizi", "texte": "3afakom l pompier rajli skhaf f salon mn b3d ma sh3el l chofaj", "attendu": "gaz"}
+{"tache": "scenario", "langue": "fr", "texte": "au secours le bébé a ma sœur se touffe dans le salon il devient tout bleu venez vite svp", "attendu": "bebe"}
+{"tache": "scenario", "langue": "fr", "texte": "Urgence a dar bouazza un petit bebe de 6 mois respire plus du tout il est inerte sur le lit aidaient nous", "attendu": "bebe"}
+{"tache": "scenario", "langue": "fr", "texte": "le nourrisson bouge plus et respire pas au maarif pitié venez", "attendu": "bebe"}
+{"tache": "scenario", "langue": "fr", "texte": "mon bb a avaler un truc au parc vers agdal il s'etouffe il crache du sang et s'evanouit a l'aide", "attendu": "bebe"}
+{"tache": "scenario", "langue": "ar", "texte": "نجدة الرضيع لا يتنفس في البيت في حي السلام وجهه اصبح ازرق بسرعة", "attendu": "bebe"}
+{"tache": "scenario", "langue": "ar", "texte": "طفل صغير عمره خمسة اشهر اختنق بشيء ما ولا يتحرك الان اغيثونا", "attendu": "bebe"}
+{"tache": "scenario", "langue": "ar", "texte": "طفل اختي الصغير يرتجف ثم توقف عن التنفس تماما نحن قرب المسجد", "attendu": "bebe"}
+{"tache": "scenario", "langue": "ar", "texte": "ارجوكم تعالو بسرعة الرضيع يختنق ولا يقدر ياخذ نفس في غرفته", "attendu": "bebe"}
+{"tache": "scenario", "langue": "darija", "texte": "عتقونا الدرك الصغير ديال ختي تزير ومابقاش كيتنفس فالحومة القديمة عتقو", "attendu": "bebe"}
+{"tache": "scenario", "langue": "darija", "texte": "التربية باقي صغير بزاف كيكح وماتنفسش وجهو زراق كلو فالمطبخ", "attendu": "bebe"}
+{"tache": "scenario", "langue": "darija", "texte": "ولدي عنده 8 شهور حصلات ليه شي حاجة فحلظو ومابقاش كيتنفس غوتنا حدانا المارشي", "attendu": "bebe"}
+{"tache": "scenario", "langue": "darija", "texte": "عفاكم راه البيبي سخف ومابقاش كيدير حتا صوت فالدار عتقونا دغيا", "attendu": "bebe"}
+{"tache": "scenario", "langue": "arabizi", "texte": "3et9ona lbebe dyal khti tziyer ma b9ach kaytnefes f salon wla zar9", "attendu": "bebe"}
+{"tache": "scenario", "langue": "arabizi", "texte": "drk sghir 3ando 5 chhor khana9 f chi 7aja ma kaytnfescho f dar bouazza", "attendu": "bebe"}
+{"tache": "scenario", "langue": "arabizi", "texte": "lbebe dyali sakhaf f lefrach ma kaytderech ga3 3fakom ajiw dghya", "attendu": "bebe"}
+{"tache": "scenario", "langue": "arabizi", "texte": "terbiya sghira zra9at w 7absat nafass 9rib l lmsjid 3et9ona", "attendu": "bebe"}
+{"tache": "scenario", "langue": "fr", "texte": "secour sil vous plait un homme tremble par terre au cafe il est tout raide venez vite", "attendu": "convulsions"}
+{"tache": "scenario", "langue": "fr", "texte": "a l aide ma soeur a des secousses bizarre aux escaliers du mall elle peut plus parler repondez", "attendu": "convulsions"}
+{"tache": "scenario", "langue": "fr", "texte": "urgence arret de bus un garcon sagite fort sur le sol il bave venez vite secours", "attendu": "convulsions"}
+{"tache": "scenario", "langue": "fr", "texte": "mon ami s est effondre au terrain de foot il tremble de partout venez vite svp", "attendu": "convulsions"}
+{"tache": "scenario", "langue": "ar", "texte": "النجدة رجل يتخبط في الارض امام المسجد وجسمه صلب جدا تعالوا بسرعة", "attendu": "convulsions"}
+{"tache": "scenario", "langue": "ar", "texte": "ساعدونا طفل صغير يرتعش بقوة في الحديقة ولا يستطيع التنفس جيدا", "attendu": "convulsions"}
+{"tache": "scenario", "langue": "ar", "texte": "اسعاف ارجوكم امي سقطت في المطبخ وتتحرك بشكل غريب لا تتكلم", "attendu": "convulsions"}
+{"tache": "scenario", "langue": "ar", "texte": "شاب سقط في الشارع ويترعد بقوة عاجل ارسلوا سيارة الاسعاف", "attendu": "convulsions"}
+{"tache": "scenario", "langue": "darija", "texte": "عتقونا واحد السيد كايترعد فاليصانص ومتزير بزاف اجيو دغيا", "attendu": "convulsions"}
+{"tache": "scenario", "langue": "darija", "texte": "عافاكم ختي طاحت فالدروج وكادير حركات غريبة ورجليها كايترعدو", "attendu": "convulsions"}
+{"tache": "scenario", "langue": "darija", "texte": "اسعاف عاجل دري صغير كايتقلب فالارض حدا المحطة وكايخرج الرغوة من فمو", "attendu": "convulsions"}
+{"tache": "scenario", "langue": "darija", "texte": "صاحبي طاح فالمحلبة وجسمو كامل كايتخبط عتقونا الله يرحم الوالدين", "attendu": "convulsions"}
+{"tache": "scenario", "langue": "arabizi", "texte": "3at9ouna wa7ed ssiyed kaytr3ad f zan9a w mtzayer bzaf ajiw dghya", "attendu": "convulsions"}
+{"tache": "scenario", "langue": "arabizi", "texte": "3afakom khoya ta7 f l9ahwa w kaykhoroj rghwa men fmo ajiw 3at9oh", "attendu": "convulsions"}
+{"tache": "scenario", "langue": "arabizi", "texte": "is3af 3ajil wa7ed l bnt kattr3ad f tonobil w ma katjawebch", "attendu": "convulsions"}
+{"tache": "scenario", "langue": "arabizi", "texte": "a l aide wa7ed l wald ta7 f jarda kaytkhbat f l ard 3at9ona", "attendu": "convulsions"}
+{"tache": "scenario", "langue": "fr", "texte": "aidez moi mon frere son visage a trop gonfle apres avoir mange une fraise a marrakech pres de la gare venez vite", "attendu": "allergie"}
+{"tache": "scenario", "langue": "fr", "texte": "urgence svp ma mere respire tres mal et ses levres sont bleues et gonflees au cafe de la plage agadir", "attendu": "allergie"}
+{"tache": "scenario", "langue": "fr", "texte": "mon ami se toufe une abeille la pique au cou on est a rabat agdal s'il vous plait l'ambulance", "attendu": "allergie"}
+{"tache": "scenario", "langue": "fr", "texte": "au secours mon fils a pris un cachet son cou gonfle il etoufe maison a casa maarif", "attendu": "allergie"}
+{"tache": "scenario", "langue": "ar", "texte": "النجدة اخي وجهه منتفخ جدا ولا يستطيع التنفس في شارع فرنسا الرباط تعالو بسرعة", "attendu": "allergie"}
+{"tache": "scenario", "langue": "ar", "texte": "ارحمونا امي شربت دواء وشفتيها انتفختا وتختنق الان قرب جامع الفنا بمراكش", "attendu": "allergie"}
+{"tache": "scenario", "langue": "ar", "texte": "ساعدونا صاحبي قرصته نحلة في عنقه وجلده احمر لا يتنفس في طنجة", "attendu": "allergie"}
+{"tache": "scenario", "langue": "ar", "texte": "ولد اختي صغير اكل حوت وخنق وجهه كله حمر وبقع في المعاريف كازا", "attendu": "allergie"}
+{"tache": "scenario", "langue": "darija", "texte": "عتقونا خويا وجهو تنفخ بزاف ومبقاش يقدر يتنفس مور ما كالى فالحومة فكازا درب سلطان", "attendu": "allergie"}
+{"tache": "scenario", "langue": "darija", "texte": "عافاكم السكور جاري قرصاتو حشرة وعنقو تنفخ ومختنق فدارو فالرباط حي الرياض", "attendu": "allergie"}
+{"tache": "scenario", "langue": "darija", "texte": "امي شربات دواء وشفايفها تنفخو وحمار جسمها كامل ومتقدرش تتنفس فمراكش جيليز", "attendu": "allergie"}
+{"tache": "scenario", "langue": "darija", "texte": "صاحبي كيتخنق فقهوة فطنجة وجهو حمر كامل وفيه حبوب كبار عتقونا عافاكم", "attendu": "allergie"}
+{"tache": "scenario", "langue": "arabizi", "texte": "3t9ona khoya wjho tnfkh bzaf w ma9drsh ytnfes mor ma kla f 9hwa f casa maarif", "attendu": "allergie"}
+{"tache": "scenario", "langue": "arabizi", "texte": "3afakom l'ambulance sahbi 9rsato n7la f 3n9o w tnf5 w kaytkhn9 daba f rabat agdal", "attendu": "allergie"}
+{"tache": "scenario", "langue": "arabizi", "texte": "umi shrbat dwa w shfayfha tnfkhno w jldha 7mr bzaf w ma kat-tnfsch f marrakech", "attendu": "allergie"}
+{"tache": "scenario", "langue": "arabizi", "texte": "skor wld khti kla 7ot w tkhn9 wjho kaml 7abob f agadir pres de la plage", "attendu": "allergie"}
+{"tache": "scenario", "langue": "fr", "texte": "mon pere a trop mal a la poitrine il respire fort venez vite a hay mohammadi", "attendu": "poitrine"}
+{"tache": "scenario", "langue": "fr", "texte": "urgence mon ami serre son coeur dans la rue pres de la mosquee il est conscient", "attendu": "poitrine"}
+{"tache": "scenario", "langue": "fr", "texte": "securite sil vous plait ma mere dit quelle etouffe sa poitrine la brule a la maison gauthier", "attendu": "poitrine"}
+{"tache": "scenario", "langue": "fr", "texte": "un homme sest effondre au cafe il se tient le torse et gemit il respire encore svp", "attendu": "poitrine"}
+{"tache": "scenario", "langue": "ar", "texte": "والدي يشعر بالم شديد في صدره ويبكي نحن في المنزل بمدينة فاس تعالو بسرعه", "attendu": "poitrine"}
+{"tache": "scenario", "langue": "ar", "texte": "نجدة رجل يمسك صدره بقوة وسقط على الارض امام المسجد لكنه يتنفس", "attendu": "poitrine"}
+{"tache": "scenario", "langue": "ar", "texte": "امراة تصرخ من الم في الصدر وتتنفس بصعوبة في محطة الحافلات ارسلوا سيارة اسعاف", "attendu": "poitrine"}
+{"tache": "scenario", "langue": "ar", "texte": "صديقي يتالم كثيرا في صدره ويقول انه لا يستطيع التنفس جيدا تعالوا فورا", "attendu": "poitrine"}
+{"tache": "scenario", "langue": "darija", "texte": "الوالد كيزير عليه قلبه بزاف ومكتنفسش مزيان فالمحل فالملاح عتقونا", "attendu": "poitrine"}
+{"tache": "scenario", "langue": "darija", "texte": "عتقو عافاكم راجل طايح فالحومة شاد فصدره وكيغوت بالوجع راه باقي حاي", "attendu": "poitrine"}
+{"tache": "scenario", "langue": "darija", "texte": "مي كتقول حاسة بحال شي حجرة فوق صدرها ومزيرة بزاف فالدار فحي السلام", "attendu": "poitrine"}
+{"tache": "scenario", "langue": "darija", "texte": "صاحبي فالمقهى شاد صدره كيتألم بزاف ومزير عليه عتقونا بالاسعاف دغيا", "attendu": "poitrine"}
+{"tache": "scenario", "langue": "arabizi", "texte": "lwalid miziyar 3lih sdero bezaf f dar f lmaarif 3t9ona 3afakom dghya", "attendu": "poitrine"}
+{"tache": "scenario", "langue": "arabizi", "texte": "3afakom shi ambulance rajel tayh 9dam ljasmi sader dialo kay9s7o bezaf", "attendu": "poitrine"}
+{"tache": "scenario", "langue": "arabizi", "texte": "khoya f l9ahwa kayghawet b l'alame f sdero ma9adch ytnafes miziyhar", "attendu": "poitrine"}
+{"tache": "scenario", "langue": "arabizi", "texte": "mi 3andha 7ri9 kbiiir f sderha kytnefes ghir b l'ayre f lhay lmohammadi", "attendu": "poitrine"}
+{"tache": "scenario", "langue": "fr", "texte": "mon frere etouffe svp venez vite a maarif pres du mcdo il pe plus respirer", "attendu": "asthme"}
+{"tache": "scenario", "langue": "fr", "texte": "sos au parc de la ligue arabe un monsieur siffle en respirant bleu au visage il cherche un petit spray rose ou bleu", "attendu": "asthme"}
+{"tache": "scenario", "langue": "fr", "texte": "mon ami arrive plus a respirer au cafe il siffle fort aidez nous rwahou", "attendu": "asthme"}
+{"tache": "scenario", "langue": "fr", "texte": "immeuble chams mon pere a un gros probleme de souffle il cherche sa ventoline mais on trouve pas venez vite", "attendu": "asthme"}
+{"tache": "scenario", "langue": "ar", "texte": "اخي لا يستطيع التنفس في شارع الحسان بالرباط تعالو بسرعة", "attendu": "asthme"}
+{"tache": "scenario", "langue": "ar", "texte": "رجل كبير في السن يلهث ويصدر صوت صفير من صدره قرب جامع الفناء محتاج مساعدة فورا", "attendu": "asthme"}
+{"tache": "scenario", "langue": "ar", "texte": "صديقتي تتنفس بصعوبة شديدة في المحطة اتصلو بالاسعاف", "attendu": "asthme"}
+{"tache": "scenario", "langue": "ar", "texte": "طفل صغير يتخنق في حديقة الجامعة بالدار البيضاء صدره يصفر ولا يجد بخاخه عاجل ارجوكم", "attendu": "asthme"}
+{"tache": "scenario", "langue": "darija", "texte": "خويا كيتخنق بزاف حد الدرب غلف ماقدرش يتنفس عتقونا", "attendu": "asthme"}
+{"tache": "scenario", "langue": "darija", "texte": "واحد السيد فالمقهى كيزير عليه صدره كيدير صوت الصفير ومخنوك باغي الرشاشة ديالو", "attendu": "asthme"}
+{"tache": "scenario", "langue": "darija", "texte": "صاحبتي كتموت ماتنفسش فالمول عتقو", "attendu": "asthme"}
+{"tache": "scenario", "langue": "darija", "texte": "الوالد كيتخنق فالدار المحاميد كيتنفس بزز وصدرو كيزوي وماقادش يهضر عفاكم دغيا", "attendu": "asthme"}
+{"tache": "scenario", "langue": "arabizi", "texte": "khoya kaytkhnaq bzaf f dar bida pres de la gare at9ona", "attendu": "asthme"}
+{"tache": "scenario", "langue": "arabizi", "texte": "wahed seyyed f zqaq kaytsfer sadro ma qaderch yetnefes baghi rchacha dialo 3afakom", "attendu": "asthme"}
+{"tache": "scenario", "langue": "arabizi", "texte": "sahbi ma 9adsh yatnafas f saba3 at9oona", "attendu": "asthme"}
+{"tache": "scenario", "langue": "arabizi", "texte": "walid diali f darna f agdal kaytkhna9 zra9 wejho sadro kayziyar ma 9adch yakhod lahwa 3t9ona", "attendu": "asthme"}
+{"tache": "scenario", "langue": "fr", "texte": "mon frere tremble par terre il a bu le produit sous l evier venait vite svp", "attendu": "intoxication"}
+{"tache": "scenario", "langue": "fr", "texte": "la petite vomit du blanc partout a la maison vers marrakech elle repond plus chui tres inquiete", "attendu": "intoxication"}
+{"tache": "scenario", "langue": "fr", "texte": "aidez moi il a avale pleins de pilules rouges le pti bouge plus a agadir", "attendu": "intoxication"}
+{"tache": "scenario", "langue": "fr", "texte": "mon pote fait des convulsion au salon apres avoir mange des champignons bizarres ramasser en foret il bave tro", "attendu": "intoxication"}
+{"tache": "scenario", "langue": "ar", "texte": "عاجل اخي شرب سائل الغسيل وهو يتقيأ بكثرة في البيت", "attendu": "intoxication"}
+{"tache": "scenario", "langue": "ar", "texte": "طفلي بلع اقراص دواء كثيرة ولا يتنفس جيدا نحتاج اسعاف قرب المسجد", "attendu": "intoxication"}
+{"tache": "scenario", "langue": "ar", "texte": "صديقي يرتعش في الارض بعدما اكل شياء غريب في الحديقة ارجوكم تعالو بسرعة", "attendu": "intoxication"}
+{"tache": "scenario", "langue": "ar", "texte": "امي اغمي عليها بعد تنظيف المطبخ بمادة قوية اغيثونا", "attendu": "intoxication"}
+{"tache": "scenario", "langue": "darija", "texte": "خويا صغير شرب جافيل كيموت بالوجع عتقونا فالملاح", "attendu": "intoxication"}
+{"tache": "scenario", "langue": "darija", "texte": "ولدي ستافد كينات بزاف ديال دوا وداخ دابا مبقاش كيهضر عفاكم ديريو شي حل", "attendu": "intoxication"}
+{"tache": "scenario", "langue": "darija", "texte": "صاحبي فالحومة كيرد البيض ورجليه كيقفقفو بعدما كلينا فواحد الجردة كازا", "attendu": "intoxication"}
+{"tache": "scenario", "langue": "darija", "texte": "ختي غيبات فالدوش كاين ريحة مجهدة ديال النظافة عتقو", "attendu": "intoxication"}
+{"tache": "scenario", "langue": "arabizi", "texte": "3awno khti chrbat javel katrad bzaf f dar 3afakom", "attendu": "intoxication"}
+{"tache": "scenario", "langue": "arabizi", "texte": "khoya kle chi haja mn zenka w daba kaytr3d f l'ard w kayjibou 9ey", "attendu": "intoxication"}
+{"tache": "scenario", "langue": "arabizi", "texte": "drari sghir klaw dwa d l'blasa 3ndna f rabat ma b9awch kaytnafso mezyan", "attendu": "intoxication"}
+{"tache": "scenario", "langue": "arabizi", "texte": "sahbi f zan9a ghayeb mn b3d ma kma chi haja khayba", "attendu": "intoxication"}
+{"tache": "scenario", "langue": "fr", "texte": "Urgence mon frere c bruler le visage avec un produit blanc dans le garage ca brule fort help", "attendu": "chimique"}
+{"tache": "scenario", "langue": "fr", "texte": "Aide vites la femme de menage a recu du liquide de javel ou du sec ds les yeux a la maison elle crie bcp", "attendu": "chimique"}
+{"tache": "scenario", "langue": "fr", "texte": "sa brule lœil de mon fils svp a secour", "attendu": "chimique"}
+{"tache": "scenario", "langue": "fr", "texte": "Au souk un vendeur a renverse une bouteille sur ses mains la peau part en morceau venez vite", "attendu": "chimique"}
+{"tache": "scenario", "langue": "ar", "texte": "عاجل اخي سكب مادة حارقة على عينيه في المطبخ لا يستطيع الفتح ساعدونا", "attendu": "chimique"}
+{"tache": "scenario", "langue": "ar", "texte": "النجدة عامل النظافة سقط عليه سائل تنظيف قوي في الشارع عيناه حمراء جدا ويصرخ", "attendu": "chimique"}
+{"tache": "scenario", "langue": "ar", "texte": "طفل صغير تحرق يده بمادة بيضاء للبناء بسرعة", "attendu": "chimique"}
+{"tache": "scenario", "langue": "ar", "texte": "المرجو المساعدة امي غسلت بالماء القاطع ويديها تحرقها كثيرا في البيت", "attendu": "chimique"}
+{"tache": "scenario", "langue": "darija", "texte": "عتقو صاحبي طار ليه جافيل ولا الما قاطع ف عينيه ف الحمام كيبكي بالالم", "attendu": "chimique"}
+{"tache": "scenario", "langue": "darija", "texte": "الدراري السيدة ف الكوزينة تخوات عليها قرعة د التخمال وجلدها كيتسلخ", "attendu": "chimique"}
+{"tache": "scenario", "langue": "darija", "texte": "ولد اختي قاس مادة د البني ف وجهو عينيه تحرقو عتقونا دغيا", "attendu": "chimique"}
+{"tache": "scenario", "langue": "darija", "texte": "واحد خاي ف الزنقة طاحت عليه قرعة كتحرق ف يديه عتقوه", "attendu": "chimique"}
+{"tache": "scenario", "langue": "arabizi", "texte": "3t9o khouya tar lih lma 9at3 f 3inih f lkouzina rah kayghwth b l-alam bsr3a", "attendu": "chimique"}
+{"tache": "scenario", "langue": "arabizi", "texte": "S'il vous plaît wa7d khaddama kbbat 3la ydih mada 7ar9a f l-7ammam skin dyalha kayt9char", "attendu": "chimique"}
+{"tache": "scenario", "langue": "arabizi", "texte": "3t9o drri sghir 9as 7aja d l-bni f wjhou 3inih 7mrin bzaf", "attendu": "chimique"}
+{"tache": "scenario", "langue": "arabizi", "texte": "Wa7d syyd f l-sou9 tkhwat 3lih 9r3a d l-javel f wjhou 3t9ona", "attendu": "chimique"}
+{"tache": "scenario", "langue": "fr", "texte": "au secour mon frere s'est fait piker par un truc noir a goulimine il vomit et tremble venez vite", "attendu": "envenimation"}
+{"tache": "scenario", "langue": "fr", "texte": "mon fils pleur tres fort a ouarzazate kelke chose l'a mordu au pied ca gonfle tre vite au secours", "attendu": "envenimation"}
+{"tache": "scenario", "langue": "fr", "texte": "aidez nous mon voisin s'etouffe apres une piqûre au douar", "attendu": "envenimation"}
+{"tache": "scenario", "langue": "fr", "texte": "mon pere travaillait dans le jardin vers taroudant une bête a glisse et l'a mordu il s'evanouit venez vite", "attendu": "envenimation"}
+{"tache": "scenario", "langue": "ar", "texte": "النجدة اخي صرخ وسقط في الارض بعد ان لدغه شيء اصفر في ورزازات تعالوا سرعة", "attendu": "envenimation"}
+{"tache": "scenario", "langue": "ar", "texte": "ابني الصغير يصرخ من الالم في القدم هناك علامتين حمراوين ورجله تنتفخ بسرعة في القرية قرب زاكورة", "attendu": "envenimation"}
+{"tache": "scenario", "langue": "ar", "texte": "ساعدونا جاري فقد الوعي بعد ان عضته حية بالدوار", "attendu": "envenimation"}
+{"tache": "scenario", "langue": "ar", "texte": "امي كانت تجمع الحطب قرب رشيدية فجأة صرخت ورأت شيئا يزحف الان وجهها اصفر وتتقيأ ارسلوا اسعاف", "attendu": "envenimation"}
+{"tache": "scenario", "langue": "darija", "texte": "عتقونا خويا تقرص فالمقبرة بواحد الحشرة كحلة ورجلو تنفخات بزاف فزاكورة", "attendu": "envenimation"}
+{"tache": "scenario", "langue": "darija", "texte": "ولد جيرانا غوت فالحوش كاين جوج نقط بالدم فرجلو وكيغوت بالوجع فتافنكولت عتقو الروح", "attendu": "envenimation"}
+{"tache": "scenario", "langue": "darija", "texte": "عتقو عمتي غيبات كعضاتها شي حاجة فالحقل قرب طاطا", "attendu": "envenimation"}
+{"tache": "scenario", "langue": "darija", "texte": "با كان خدام فالجريدة فوارزازات وقرصتو شي حاجة كتحف فالعشب دابا كيشعف وكيتقيا بزاف جيبو لومبيلونس دغيا", "attendu": "envenimation"}
+{"tache": "scenario", "langue": "arabizi", "texte": "3t9ona 9ar9sat khti shi 7aja safra f tri9 rashidiya rjliha mntfkha bzf", "attendu": "envenimation"}
+{"tache": "scenario", "langue": "arabizi", "texte": "wld 7wmana f warzazat t9ras f rjlo f 7awsh makaydwrsh bl hdra w kaytr3ad 3t9o l ro7", "attendu": "envenimation"}
+{"tache": "scenario", "langue": "arabizi", "texte": "3t9ona dghya bat ghyb mnn b3d ma 3datho 7yya f douar", "attendu": "envenimation"}
+{"tache": "scenario", "langue": "arabizi", "texte": "jarni f tajda kan f lkhorb w 9ar9so shi 39rab f idih daba wjho sfar bzf w kayrtad jibo l'ambulance 3afakom", "attendu": "envenimation"}
+{"tache": "scenario", "langue": "fr", "texte": "Urgence svp mon ami s'est évanoui sur la plage a Agadir il est brûlant et ne répond plus venez vite", "attendu": "chaleur"}
+{"tache": "scenario", "langue": "fr", "texte": "Aide mon pere est tombé en plein marché a marrakech il dit nimporte quoi et sa peau chauffe fort", "attendu": "chaleur"}
+{"tache": "scenario", "langue": "fr", "texte": "Au secours un jeune a fait un malaise au terrain de foot a Oujda il est tout rouge et delire", "attendu": "chaleur"}
+{"tache": "scenario", "langue": "fr", "texte": "Svp envoyez une ambulance pres de la gare de Rabat mon collegue a travaille au soleil et la il tremble et vomit", "attendu": "chaleur"}
+{"tache": "scenario", "langue": "ar", "texte": "النجدة صديقي سقط في شاطئ أكادير جسمه حار جدا ولا يتكلم معنا عجلوا أرجوكم", "attendu": "chaleur"}
+{"tache": "scenario", "langue": "ar", "texte": "ساعدونا والدي أغمي عليه في السوق بمراكش بشرته ساخنة ويقول كلام غير مفهوم", "attendu": "chaleur"}
+{"tache": "scenario", "langue": "ar", "texte": "المرجو إرسال إسعاف شاب سقط في ملعب وجدة جسمه أحمر كالجمر ولا يستجيب", "attendu": "chaleur"}
+{"tache": "scenario", "langue": "ar", "texte": "سيارة إسعاف قرب محطة الرباط زميلي كان يعمل تحت الشمس والآن يتقيأ وجسمه يحترق", "attendu": "chaleur"}
+{"tache": "scenario", "langue": "darija", "texte": "عتقونا صاحبنا طاح فلاشاباط فكازا تيحرق بالسخونية ومبقى فاهم والو اجيو دغيا", "attendu": "chaleur"}
+{"tache": "scenario", "langue": "darija", "texte": "عافاكم راجل كبير سخف فالمارشي د مراكش لحمو طايب وماعارفش فين هو", "attendu": "chaleur"}
+{"tache": "scenario", "langue": "darija", "texte": "النجدة واحد الدري طاح فالسطاد فوجدة وجهو حمرييت وتايهدر مع راسو", "attendu": "chaleur"}
+{"tache": "scenario", "langue": "darija", "texte": "صيفطو لومبيلونس حدة محطة الرباط صاحبي كان خدام فالشمس ودابا كايترعد وكيتقيا", "attendu": "chaleur"}
+{"tache": "scenario", "langue": "arabizi", "texte": "3at9ona sa7bi ta7 f la plage dyal Agadir l7mo tayeb bsghonia wma3aref walo ajew dghya", "attendu": "chaleur"}
+{"tache": "scenario", "langue": "arabizi", "texte": "3afakom rajl kbir skhaf f lmarche d Marrakech l7mo skhoon bzaf w kaygoul klam mkhawer", "attendu": "chaleur"}
+{"tache": "scenario", "langue": "arabizi", "texte": "Njad 1 dri ta7 f l terrain f Oujda wjho 7mer bzaf w kaykhrba9 f lhedra", "attendu": "chaleur"}
+{"tache": "scenario", "langue": "arabizi", "texte": "Siftou l'ambulance 7da station d Rabat sa7bi kan khdam f chmch w daba kayter3ed w kayt9ya", "attendu": "chaleur"}
+{"tache": "scenario", "langue": "fr", "texte": "accidant grave devant la gare un motard bouge plus du tout il dit quil sens plus ses jambes venez vite svp", "attendu": "accident"}
+{"tache": "scenario", "langue": "fr", "texte": "chute d un ouvrier du 2eme etage chantier bd zerktouni il est abime il s est plie le dos secours", "attendu": "accident"}
+{"tache": "scenario", "langue": "fr", "texte": "aidez nous collision 2 voitures autoroute marrakech le chauffeur est bloque impossible de le bouger il crie de douleur au cou", "attendu": "accident"}
+{"tache": "scenario", "langue": "fr", "texte": "un jeune est tombe du toit secours il est par terre bloque il a tres mal au dos urgent", "attendu": "accident"}
+{"tache": "scenario", "langue": "ar", "texte": "حادث خطير قرب المحطة عامل سقط من السلم لا يستطيع التحرك ويصرخ من ظهره اسرعو", "attendu": "accident"}
+{"tache": "scenario", "langue": "ar", "texte": "سقوط شخص من الطابق الثاني في الشارع العام لا تحركوه يتألم من عنقه النجدة", "attendu": "accident"}
+{"tache": "scenario", "langue": "ar", "texte": "سيارة صدمت دراجة نارية في الطريق السريع السائق ملقى على الارض لا يشعر بقدميه", "attendu": "accident"}
+{"tache": "scenario", "langue": "ar", "texte": "نجدة حادث في ورش البناء رجل سقط على ظهره وهو غائب عن الوعي تقريبا عجلوا", "attendu": "accident"}
+{"tache": "scenario", "langue": "darija", "texte": "واحد الموتور تكلب فالمارشي الراجل طايح مكيقدرش يتحرك وكيغوت بظهرو عتقونا دغيا", "attendu": "accident"}
+{"tache": "scenario", "langue": "darija", "texte": "كسيدة خايبة فالعين الذئاب طوموبيل دخلات فشجرة الشيفور مبلوك لداخل عنقو كيضرو بزاف", "attendu": "accident"}
+{"tache": "scenario", "langue": "darija", "texte": "بناء طاح من الدوزيام ايطاج فالحومة ديالنا راه مكمش فالميكة ومكيحسش برجلو عتقوه", "attendu": "accident"}
+{"tache": "scenario", "langue": "darija", "texte": "عتقو السيد طاح من السلوم كيبكي بالالم ففقرات ظهرو متقيسوهش جيبو لابلونس", "attendu": "accident"}
+{"tache": "scenario", "langue": "arabizi", "texte": "3t9o wa7d syed t3led 3la dahrha mnin 9alb mootor f tri9 rbat mkay7essch b rejlih", "attendu": "accident"}
+{"tache": "scenario", "langue": "arabizi", "texte": "ksida khayba bzf 9dam llycee wa7d lbnaey f chanti t7 mn 3eme etage mkay9drch yt7rk 3en9o ki drou", "attendu": "accident"}
+{"tache": "scenario", "langue": "arabizi", "texte": "wa7d t7 mn drouj f ddar mbloqué f lard mkay9derch yw9f ki 8wet b dahro 3t9ona 3afakom", "attendu": "accident"}
+{"tache": "scenario", "langue": "arabizi", "texte": "tomobil dkhlat f mootor f lmedina l9dima lmotard tay7 kay9ol 3en9i ma9adch n7arko 3afakom l ambulance", "attendu": "accident"}
+{"tache": "scenario", "langue": "fr", "texte": "Aide svp un homme tremble et transpire bcp au cafe la gare il parle bizarrement venez vite!!", "attendu": "diabete"}
+{"tache": "scenario", "langue": "fr", "texte": "Mon frere est par terre a la maison il degouline de sueur et comprend rien help", "attendu": "diabete"}
+{"tache": "scenario", "langue": "fr", "texte": "Urgence a la mosquee un vieux monsieur bave et tremble tres fort svp l'ambulance", "attendu": "diabete"}
+{"tache": "scenario", "langue": "fr", "texte": "SVP ambulance vers bab marrakesh quelqu'un se sent mal il est totalement confus et tremble grave", "attendu": "diabete"}
+{"tache": "scenario", "langue": "ar", "texte": "عاجل شخص يرتجف ويعرق كثيرا في الحديقة العامة لا يستطيع الكلام تعالوا بسرعة", "attendu": "diabete"}
+{"tache": "scenario", "langue": "ar", "texte": "النجدة رجل كبير يرتعش كثيرا أمام المخبزة ولا يفهم ما نقول ارجوكم اسعاف", "attendu": "diabete"}
+{"tache": "scenario", "langue": "ar", "texte": "ساعدونا صديقي يعرق بغزارة ويتصرف بغرابة شديدة في شارع الحسن الثاني", "attendu": "diabete"}
+{"tache": "scenario", "langue": "ar", "texte": "اسعاف بسرعة قرب محطة الحافلات رجل يتصبب عرقا ويبدو تائها تماما ولا يتكلم", "attendu": "diabete"}
+{"tache": "scenario", "langue": "darija", "texte": "اعتقونا واحد السيد كيترعد وكيغوت فقهوة المحطة وكيخرج الهضرة مخربقة عتقو", "attendu": "diabete"}
+{"tache": "scenario", "langue": "darija", "texte": "خويا كيعرق بزاف ومافاهم والو فالدار كيترعد كامل اجيو دغيا الله يخليكم", "attendu": "diabete"}
+{"tache": "scenario", "langue": "darija", "texte": "عافاكم لومبيلونس قدام المارشي راجل طاح فاليارض وكيترعد ومخربق فكلامو", "attendu": "diabete"}
+{"tache": "scenario", "langue": "darija", "texte": "واحد الراجل فالحومة كيدور بوحدو كيتفوه وكيترعد بزاف ماعارفش فين هو", "attendu": "diabete"}
+{"tache": "scenario", "langue": "arabizi", "texte": "3at9o wahed rajl f l9ahwa kaytr3ad w kay3ra9 bzaf mukhlba9 f hdrto 3afakom 3ajil", "attendu": "diabete"}
+{"tache": "scenario", "langue": "arabizi", "texte": "khoya mrid kaytr3ad kaml w kayswl f 7wayj bsalat f dar 3afakom ajio deghya", "attendu": "diabete"}
+{"tache": "scenario", "langue": "arabizi", "texte": "l'ambulance svp 7da lmarche wahed l7aj dakh w kay3ra9 w kaytr3ad mafahem walo", "attendu": "diabete"}
+{"tache": "scenario", "langue": "arabizi", "texte": "sil vous plait ajiw l zan9a wahed seyyid kaytr3ad bzaf w ma9adch yhder kay3ra9", "attendu": "diabete"}
+{"tache": "scenario", "langue": "fr", "texte": "Urgence mon frere est tombe des escaliers au souk sa jambe est tordue bizarrement il hurle venez vite svp", "attendu": "fracture"}
+{"tache": "scenario", "langue": "fr", "texte": "Aide mon petit garcon est tombe du velo vers marjane son bras est deforme il peut plus le bouger", "attendu": "fracture"}
+{"tache": "scenario", "langue": "fr", "texte": "Ambulance pres de la mosquee un homme est tombe du toit son pied est tourne il pleure de douleur", "attendu": "fracture"}
+{"tache": "scenario", "langue": "fr", "texte": "Au secours ma mere a glisse dans la cuisine cheville gonflee bizarrement elle peut pas se lever", "attendu": "fracture"}
+{"tache": "scenario", "langue": "ar", "texte": "نجدة اخى سقط من الدرج في السوق رجله معوجة بشكل غريب ويصرخ من الالم تعالو بسرعة", "attendu": "fracture"}
+{"tache": "scenario", "langue": "ar", "texte": "ساعدونا طفل سقط من الدراجة قرب الماركت ذراعه ملتفة ومشوّهة لا يستطيع تحريكها ابدا", "attendu": "fracture"}
+{"tache": "scenario", "langue": "ar", "texte": "ارسلوا اسعاف رجل سقط من السطح كاحله ملتوية جدا ولا يقدر على الوقوف في الشارع", "attendu": "fracture"}
+{"tache": "scenario", "langue": "ar", "texte": "نجدة امي سقطت في المطبخ قدمها متورمة جدا ولا تستطيع النهوض ارسلوا المساعدة", "attendu": "fracture"}
+{"tache": "scenario", "langue": "darija", "texte": "عتقو خويا طاح من الدروج فالسوق رجليه عوجة بزاف وكيغوت بالوجع عفاكم دغيا", "attendu": "fracture"}
+{"tache": "scenario", "langue": "darija", "texte": "عتقونا واحد الولد طاح من البيكالا حدا المارشي ايدو تعوجات ومقدش يحركها كاع", "attendu": "fracture"}
+{"tache": "scenario", "langue": "darija", "texte": "خاصنا امبولونس راجل طاح من السطح ورجلو تنفخات ومقلوبة ومقدرش ينوض فالحومة", "attendu": "fracture"}
+{"tache": "scenario", "langue": "darija", "texte": "عتقو الوالدة تزلقات فكوزينة رجلها تنفخات بزاف ومبقاتش قادرة توقف عفاكم جيو", "attendu": "fracture"}
+{"tache": "scenario", "langue": "arabizi", "texte": "3t9o khoya 6a7 mn droj f souk rajlo 3wja bzaf w kayghwt b l-wja3 3fakom dghya", "attendu": "fracture"}
+{"tache": "scenario", "langue": "arabizi", "texte": "3t9ona wa7d drri 6a7 mn bicyclette 7da marjane ydih t3wjat w ma 9adch y7rkha", "attendu": "fracture"}
+{"tache": "scenario", "langue": "arabizi", "texte": "khassna ambulance rajel 6a7 mn stah f l7wma rejlo m9louba w tnfkhate ma 9adch ywo9f", "attendu": "fracture"}
+{"tache": "scenario", "langue": "arabizi", "texte": "3t9o mi tz3ft f lkouzina rjelha tnfkhate bzaf w ma 9dratch tnod 3fakom dghya", "attendu": "fracture"}

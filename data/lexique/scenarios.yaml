@@ -7,12 +7,14 @@
 
 arret_cardiaque:
   fr:
+    - coeur ne bat pas
+    - plus de souffle
+    - ne sent plus le pouls
     - ne respire pas
     - ne respire plus
     - respire pas
     - respire plus
     - arret cardiaque
-    - crise cardiaque
     - coeur s est arrete
     - coeur ne bat plus
     - coeur a lache
@@ -20,30 +22,48 @@ arret_cardiaque:
     - plus de pouls
     - massage cardiaque
   arabe:
+    - بقلبو وقاف
+    - قلبه لا ينبض
+    - لا يوجد نبض
+    - ما كاين نبض
+    - النفس ما كاين
+    - وقف القلب
+    - القلب وقف
+    - قلبها وقف
+    - وقف قلبو
+    - توقف قلبه
+    - قلبه توقف
     - ما كيتنفسش
     - ماكيتنفسش
     - ما بقاش كيتنفس
     - مابقاش كيتنفس
+    - ما بقاتش كتنفس
+    - مابقاتش كتنفس
+    - ما كتنفسش
+    - لم يعد يتنفس
+    - لم تعد تتنفس
     - وقف ليه القلب
     - القلب ديالو وقف
     - قلبو وقف
-    - القلب
-    - قلبو
     - لا يتنفس
     - توقف عن التنفس
     - توقف القلب
     - سكتة قلبية
-    - نوبة قلبية
   arabizi:
+    - 9alb dyalo w9ef
+    - 9elb dyalo w9ef
+    - 9albha w9ef
+    - l9alb w9ef
+    - 9albo w9ef
     - ma kaytnfsch
     - makaytnfsch
     - ma kaytnefsch
     - makaytnefsch
     - ma b9ach kaytnfs
     - mab9ach kaytnfs
+    - ma b9atch katnfs
+    - ma b9atch katnefs
     - ma b9ach kaytnefs
-    - l9alb
-    - 9albo
     - w9ef lih l9alb
 
 etouffement:
@@ -56,9 +76,8 @@ etouffement:
     - coince dans la gorge
     - bloque dans la gorge
     - dans la gorge
-    - arrive pas a respirer
-    - arrive plus a respirer
-    - arete
+    - une arete
+    - arete de poisson
   arabe:
     - تخنق
     - كيتخنق
@@ -194,6 +213,7 @@ inconscience:
 
 avc:
   fr:
+    - accident vasculaire
     - avc
     - attaque cerebrale
     - paralyse
@@ -227,3 +247,580 @@ avc:
     - ma b9ach kayhder
     - kayhder m5let
     - jalta
+
+noyade:
+  fr:
+    - se noie
+    - noye
+    - noyade
+    - s est noye
+    - tombe dans la piscine
+    - tombe a l eau
+    - sorti de l eau
+    - sortie de l eau
+    - sous l eau
+    - fond de la piscine
+  arabe:
+    - غرق فالبحر
+    - غرق فالما
+    - غرق فلابيسين
+    - غرق فالبيسين
+    - غرق فالواد
+    - غرقات فالبحر
+    - غرقات فالما
+    - غرقات فلابيسين
+    - غرق في البحر
+    - غرق في الماء
+    - غرق في المسبح
+    - غرق في النهر
+    - كيغرق
+    - كتغرق
+    - يغرق
+    - تغرق
+    - غرقان
+    - الغرق
+    - غريق
+    - طاح فلابيسين
+    - طاح فالبيسين
+    - طاح فالبير
+    - سقط في المسبح
+    - خرجناه من البحر
+    - خرجناه من الما
+  arabizi:
+    - ghre9
+    - 4re9
+    - ghri9
+    - kayghre9
+    - ghar9
+    - tah f lapiscine
+    - tah f piscine
+
+electrocution:
+  fr:
+    - electrocute
+    - electrocution
+    - decharge electrique
+    - choc electrique
+    - pris le courant
+    - coup de courant
+    - coup de jus
+    - touche un fil
+    - fil electrique
+  arabe:
+    - الضو ضربو
+    - ضربو الضو
+    - ضرباتو الضو
+    - ضربها الضو
+    - ضربني الضو
+    - شدو الضو
+    - شداتو الكهربا
+    - ضرباتو الكهربا
+    - تكهرب
+    - صعق
+    - صعقة كهربائية
+    - صدمة كهربائية
+    - سلك كهربائي
+    - خيط ديال الضو
+  arabizi:
+    - dow drbo
+    - do drbo
+    - drbo do
+    - drbo daw
+    - daw drbo
+    - drbo dow
+    - drbato tricinti
+    - trisinti
+    - tkehreb
+
+gaz:
+  fr:
+    - intoxication au gaz
+    - odeur de gaz
+    - sent le gaz
+    - respire du gaz
+    - respire le gaz
+    - respire de la fumee
+    - inhale
+    - gaz du chauffe
+    - bouteille de gaz
+    - monoxyde
+    - chauffe eau
+    - fuite de gaz
+    - brasero
+  arabe:
+    - شم الغاز
+    - ريحة الغاز
+    - الدخان خنق
+    - استنشق
+    - الغاز
+    - غاز
+    - البوطة
+    - البوطا
+    - بوطة
+    - الشوفو
+    - أول أكسيد الكربون
+    - سخان الماء
+    - المجمر
+  arabizi:
+    - chofo d lma
+    - chem lgaz
+    - ri7t lgaz
+    - lgaz
+    - bouta
+    - lbota
+    - lbouta
+
+bebe:
+  fr:
+    - bebe s etouffe
+    - bebe etouffe
+    - bebe qui s etouffe
+    - bebe ne respire
+    - bebe respire plus
+    - bebe respire pas
+    - bebe s etrangle
+    - bebe est tout bleu
+    - nourrisson
+    - nouveau ne
+  arabe:
+    - رضيع
+    - الرضيع
+    - رضيعي
+    - رضيعتي
+    - التربية كتخنق
+    - التربية تخنقات
+    - التربية تخنق
+    - التربية ما كتنفس
+    - البيبي كيتخنق
+    - البيبي تخنق
+    - البيبي ما كيتنفس
+    - البيبي ولا زرق
+  arabizi:
+    - bibi t5ne9
+    - bibi tkhne9
+    - bebe t5ne9
+    - bebe tkhne9
+    - bebe kayt5ne9
+    - trbya kat5ne9
+    - lbebe ma kaytnfs
+
+convulsions:
+  fr:
+    - convuls
+    - epilep
+    - crise d epilepsie
+    - fait une crise
+    - tremble de partout
+    - secousses
+  arabe:
+    - الصرع
+    - صرع
+    - نوبة صرع
+    - تشنج
+    - كيتشنج
+    - كتشنج
+    - يتشنج
+    - تشنجات
+    - كيترعد كامل
+    - كتترعد كاملة
+    - كيخبط ف الارض
+    - كيخرج الكشاكش
+    - كشاكش ففمو
+  arabizi:
+    - lsra3
+    - nawbat sra3
+    - fih sra3
+    - kaytchnej
+    - tchanoj
+    - epilepsi
+    - kchakech
+
+allergie:
+  fr:
+    - allergie
+    - allergique
+    - visage gonfle
+    - visage qui gonfle
+    - levres gonfle
+    - langue gonfle
+    - piqure d abeille
+    - abeille
+    - guepe
+    - urticaire
+  arabe:
+    - حساسية
+    - الحساسية
+    - لالرجي
+    - وجهو تنفخ
+    - وجهها تنفخ
+    - فمو تنفخ
+    - لسانو تنفخ
+    - تنفخ ليه الوجه
+    - النحلة
+    - نحلة
+    - النحل
+    - الرزوزي
+    - تورم وجهه
+    - تورم لسانه
+    - دبور
+  arabizi:
+    - 7asasiya
+    - hassassiya
+    - lalerji
+    - alerji
+    - tnfe5
+    - tnefkh
+    - na7la
+    - n7la
+
+poitrine:
+  fr:
+    - crise cardiaque
+    - infarctus
+    - mal a la poitrine
+    - mal dans la poitrine
+    - douleur a la poitrine
+    - douleur dans la poitrine
+    - douleur poitrine
+    - douleur thoracique
+    - serre la poitrine
+    - poitrine serree
+    - poids sur la poitrine
+    - mal au coeur et au bras
+  arabe:
+    - صدرو كيضرو
+    - كيضرو صدرو
+    - صدري كيضرني
+    - كيضرني صدري
+    - صدرها كيضرها
+    - كيضرها صدرها
+    - الصدر كيضرو
+    - الوجع فصدرو
+    - الحريق فصدرو
+    - مزير على صدرو
+    - ألم في الصدر
+    - ألم في صدره
+    - ألم في صدرها
+    - وجع في الصدر
+    - ذبحة
+    - نوبة قلبية
+    - أزمة قلبية
+    - القلب
+    - قلبو
+    - قلبها
+  arabizi:
+    - kaydro sdro
+    - sdro kaydro
+    - kaydrni sdri
+    - sdri kaydrni
+    - sadro
+    - lwja3 f sdro
+    - l9alb
+    - 9albo
+
+asthme:
+  fr:
+    - asthme
+    - asthmatique
+    - ventoline
+    - inhalateur
+    - respire mal
+    - du mal a respirer
+    - siffle quand
+  arabe:
+    - الضيقة
+    - ضيقة
+    - الربو
+    - ربو
+    - بخاخ
+    - البخاخة
+    - الفونطولين
+    - فونطولين
+    - كيتنفس بصعوبة
+    - كيتنفس بزز
+    - صعوبة في التنفس
+    - ضيق في التنفس
+    - ضيق تنفس
+    - ما قادش يتنفس
+  arabizi:
+    - di9a
+    - diqa
+    - lasma
+    - rabw
+    - vontolin
+
+diabete:
+  fr:
+    - diabet
+    - hypoglycem
+    - sucre a baisse
+    - sucre a chute
+    - manque de sucre
+    - insuline
+    - en hypo
+  arabe:
+    - السكر طاح
+    - طاح ليه السكر
+    - طاح ليها السكر
+    - هبط ليه السكر
+    - هبط ليها السكر
+    - فيه السكر
+    - فيها السكر
+    - عندو السكر
+    - عندها السكر
+    - مريض بالسكر
+    - مريضة بالسكر
+    - السكري
+    - سكري
+    - هبوط السكر
+    - انخفاض السكر
+    - الأنسولين
+  arabizi:
+    - sokkar
+    - soukkar
+    - sekkar
+    - sokar
+    - fih sokar
+    - insulin
+
+chaleur:
+  fr:
+    - coup de chaleur
+    - insolation
+    - trop de soleil
+    - malaise au soleil
+    - reste au soleil
+  arabe:
+    - ضربة شمس
+    - ضربة الشمس
+    - ضرباتو الشمس
+    - ضرباتها الشمس
+    - الشمس ضرباتو
+    - الشمس ضرباتها
+    - ضربة حرارة
+    - ضربة الحرارة
+    - بقا فالشمس
+  arabizi:
+    - drbato chems
+    - chems drbato
+    - darbat chems
+    - derbat chems
+    - drbat chms
+
+intoxication:
+  fr:
+    - intoxique
+    - empoisonne
+    - empoisonnement
+    - overdose
+    - trop de medicaments
+    - avale des medicaments
+    - boite de medicaments
+    - bu de la javel
+    - avale de la javel
+    - bu du produit
+    - avale du produit
+    - bu un produit
+    - avale un produit
+    - mort aux rats
+    - champignons
+  arabe:
+    - شرب جافيل
+    - شرب الجافيل
+    - شربات جافيل
+    - شربات الجافيل
+    - شرب الما القاطع
+    - شربات الما القاطع
+    - شرب السم
+    - شربات السم
+    - دوا الفيران
+    - سم الفيران
+    - شرب الدوا بزاف
+    - كلا الكاشيات
+    - كلات الكاشيات
+    - شرب الكاشيات
+    - تسمم
+    - مسموم
+    - ابتلع دواء
+    - ابتلع أدوية
+    - ابتلع مادة
+    - شرب مادة
+    - شربت مادة
+    - شرب مبيض
+    - جرعة زائدة
+    - مبيد
+  arabizi:
+    - chreb javel
+    - chrab javel
+    - chreb jafil
+    - chrab jafil
+    - chreb dwa
+    - kla lkachiyat
+    - tsemem
+    - msemem
+    - sem lfiran
+    - dwa lfiran
+
+chimique:
+  fr:
+    - de l acide
+    - d acide
+    - acide sur
+    - produit chimique
+    - produit dans l oeil
+    - produit dans les yeux
+    - javel dans l oeil
+    - javel dans les yeux
+    - javel sur
+    - chaux dans
+    - dans les yeux
+    - dans l oeil
+  arabe:
+    - جافيل فعينيه
+    - جافيل فعينيها
+    - جافيل فعينو
+    - الجافيل دخل
+    - دخل ليه فعينيه
+    - فعينيه
+    - فعينيها
+    - الما القاطع
+    - أسيد
+    - مادة كيميائية
+    - مادة حارقة
+    - في عينه
+    - في عينيه
+    - في عينها
+    - روح الملح
+    - الجير فعينو
+  arabizi:
+    - lacide
+    - l acide
+    - javel f 3inih
+    - f 3inih
+    - f 3iniha
+    - lma l9ate3
+    - lma 9ate3
+
+envenimation:
+  fr:
+    - serpent
+    - vipere
+    - scorpion
+    - pique par un scorpion
+    - mordu par un serpent
+    - venin
+  arabe:
+    - العقرب
+    - عقرب
+    - الحنش
+    - حنش
+    - اللفعة
+    - لفعة
+    - ثعبان
+    - أفعى
+    - أفاعي
+    - لدغه
+    - لدغته
+    - لدغة
+    - سم الحنش
+  arabizi:
+    - 3a9rab
+    - l3a9reb
+    - 3a9reb
+    - 3e9reb
+    - 7nech
+    - 7anch
+    - l7nch
+    - lef3a
+
+accident:
+  fr:
+    - accident
+    - percute
+    - renverse par
+    - s est fait renverser
+    - tombe du toit
+    - tombe de l echelle
+    - tombe de l echafaudage
+    - tombe dans les escaliers
+    - tombe des escaliers
+    - tombe du balcon
+    - tombe du 2
+    - tombe du 3
+    - chute de moto
+  arabe:
+    - كسيدة
+    - كسيضة
+    - الكسيدة
+    - لاكسيدة
+    - حادثة سير
+    - حادثة السير
+    - حادث سير
+    - ضرباتو طوموبيل
+    - ضرباتو الطوموبيل
+    - ضرباتها طوموبيل
+    - دهسته
+    - صدمته سيارة
+    - طاح من السطح
+    - طاح من الدروج
+    - طاح من السلوم
+    - طاحت من الدروج
+    - طاحت من السطح
+    - سقط من السطح
+    - سقط من السلم
+    - سقط من الدرج
+    - سقط من الطابق
+    - انقلبت السيارة
+    - تقلبات الطوموبيل
+  arabizi:
+    - ksida
+    - kseda
+    - laksida
+    - drbato tomobil
+    - drbato tonobil
+    - ta7 mn st7
+    - ta7 mn droj
+    - tah mn droj
+    - tah men sta7
+
+fracture:
+  fr:
+    - fracture
+    - os casse
+    - casse le bras
+    - casse la jambe
+    - casse le poignet
+    - casse la cheville
+    - bras casse
+    - jambe cassee
+    - poignet casse
+    - entorse
+    - cheville tordue
+    - tordu la cheville
+    - epaule deboitee
+    - deboite
+  arabe:
+    - تهرس
+    - تهرسات
+    - تهرست
+    - مهرس
+    - مهرسة
+    - العظم
+    - تكسر ليه
+    - كسر في
+    - كسر
+    - انكسر
+    - انكسرت
+    - مكسور
+    - مكسورة
+    - تفكات
+    - التواء
+    - خلع في الكتف
+  arabizi:
+    - therres
+    - thres
+    - t8rres
+    - mherres
+    - mhres
+    - l3dem
+    - tfeket

@@ -1,0 +1,139 @@
+# BROUILLON — à vérifier contre la source officielle et à faire relire
+# (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
+id: convulsions
+version: '0.1'
+statut: brouillon
+priorite: 9
+titre:
+  fr: Convulsions
+  ar: نوبة تشنج
+  darija: الصرع
+description: 'crise d''épilepsie ou convulsions : la personne tremble, se raidit ou a des secousses'
+urgence_vitale: true
+sources:
+- nom: NHS — First aid
+  url: https://www.nhs.uk/tests-and-treatments/first-aid/
+- nom: Resuscitation Council UK / ERC 2025
+  url: https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines
+remarque: Protéger sans retenir ; vérifier la respiration quand la crise s'arrête.
+debut: proteger
+etapes:
+  proteger:
+    type: consigne
+    pictogramme: proteger
+    texte:
+      fr: Ne le retenez pas et ne mettez rien dans sa bouche. Écartez ce qui peut le blesser, glissez un vêtement sous sa tête et regardez l'heure.
+      ar: لا تمسكه ولا تضع أي شيء في فمه. أبعد ما قد يؤذيه، وضع قطعة ملابس تحت رأسه، وانظر إلى الساعة.
+      darija: ما تشدوش وما تدخل والو لفمو. بعد عليه الحوايج اللي تقدر تجرحو، حط شي حاجة رطبة تحت راسو، وشوف شحال الساعة.
+    geste:
+      fr: Protégé pendant la crise
+      ar: حمايته أثناء النوبة
+      darija: تحمى فالنوبة
+    suite:
+      fait: arretee
+  arretee:
+    type: question
+    pictogramme: proteger
+    texte:
+      fr: Les secousses se sont-elles arrêtées ?
+      ar: هل توقفت التشنجات؟
+      darija: واش حبسو الرعاشات؟
+    boutons:
+      oui:
+        fr: Oui, c'est fini
+        ar: نعم، انتهت
+        darija: إيه، سالات
+      non:
+        fr: Non, ça continue
+        ar: لا، ما زالت
+        darija: لا، مازال
+    suite:
+      oui: respire
+      non: appel
+  appel:
+    type: consigne
+    pictogramme: appel
+    texte:
+      fr: Appelez le 141 ou le 15. Dites « convulsions » et depuis combien de minutes. Continuez à protéger sa tête.
+      ar: اتصل بالرقم 141 أو 15. قل «تشنجات» واذكر منذ كم دقيقة. واصل حماية رأسه.
+      darija: عيط ل141 ولا 15. قول ليهم «الصرع» وشحال هادي من دقيقة. بقا حامي ليه راسو.
+    geste:
+      fr: Secours appelés
+      ar: تم الاتصال بالإسعاف
+      darija: تعيط للإسعاف
+    appel: true
+    suite:
+      fait: encore
+  encore:
+    type: question
+    pictogramme: proteger
+    texte:
+      fr: Restez près de lui. Les secousses se sont-elles arrêtées ?
+      ar: ابقَ قربه. هل توقفت التشنجات؟
+      darija: بقا حداه. واش حبسو الرعاشات؟
+    boutons:
+      oui:
+        fr: Oui, c'est fini
+        ar: نعم، انتهت
+        darija: إيه، سالات
+      non:
+        fr: Non, ça continue
+        ar: لا، ما زالت
+        darija: لا، مازال
+    suite:
+      oui: respire
+      non: encore
+  respire:
+    type: question
+    pictogramme: respiration
+    texte:
+      fr: Regardez sa poitrine, 10 secondes au maximum. Respire-t-il normalement ? Des hoquets ou un ronflement, ce n'est pas respirer.
+      ar: راقب صدره، 10 ثوانٍ على الأكثر. هل يتنفس بشكل طبيعي؟ الشهقات أو الشخير ليست تنفسا.
+      darija: شوف صدرو، 10 ثواني ماشي كثر. واش كيتنفس عادي؟ الشهقات ولا الشخير ماشي تنفس.
+    boutons:
+      oui:
+        fr: Il respire
+        ar: يتنفس
+        darija: كيتنفس
+      non:
+        fr: Non, ou mal
+        ar: لا، أو بصعوبة
+        darija: لا، ولا بزز
+    bilan:
+      oui:
+        respiration: normale
+      non:
+        respiration: absente
+      ne_sait_pas:
+        respiration: inconnue
+    suite:
+      oui: cote
+      non: protocole:arret_cardiaque:appel_secours
+      ne_sait_pas: protocole:arret_cardiaque:appel_secours
+  cote:
+    type: consigne
+    pictogramme: pls
+    texte:
+      fr: 'Tournez-le sur le côté : son bras proche de vous à angle droit, son autre main contre sa joue, pliez sa jambe éloignée et tirez-la vers vous. Après un choc violent, ne le bougez pas.'
+      ar: 'أدِره على جنبه: ذراعه القريبة منك بزاوية قائمة، ويده الأخرى على خده، واثنِ ساقه البعيدة واسحبها نحوك. بعد حادث عنيف، لا تحركه.'
+      darija: 'قلبو على جنبو: اليد القريبة ليك حطها معوجة بحال زاوية، اليد الأخرى تحت خدو، طوي ليه الرجل البعيدة وجرها عندك. إلا كانت كسيدة ولا طيحة قاصحة، ما تحركوش.'
+    geste:
+      fr: Position latérale de sécurité
+      ar: وضعية الإفاقة الجانبية
+      darija: تحط على جنبو
+    suite:
+      fait: fin
+  fin:
+    type: fin
+    pictogramme: pls
+    texte:
+      fr: Restez avec lui et parlez-lui doucement, il peut être perdu. Appelez le 141 si c'est sa première crise, s'il est blessé ou s'il ne se réveille pas.
+      ar: ابقَ بجانبه وكلّمه بهدوء، فقد يكون مرتبكا. اتصل بالرقم 141 إذا كانت أول نوبة، أو إذا أصيب، أو إذا لم يستيقظ.
+      darija: بقا حداه وهضر معاه بشوية، يقدر يكون مضيع. عيط ل141 إلا كانت أول مرة، ولا تجرح، ولا ما فاقش.
+    boutons:
+      aggravation:
+        fr: Ça recommence
+        ar: عادت النوبة
+        darija: عاودات
+    suite:
+      aggravation: proteger

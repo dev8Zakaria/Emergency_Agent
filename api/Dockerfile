@@ -20,7 +20,7 @@ CMD ["pytest", "-q"]
 # Image de production (cible par défaut, dernière étape)
 FROM base AS runtime
 COPY app ./app
-RUN useradd --create-home appuser
+RUN useradd --create-home appuser && mkdir /sessions && chown appuser /sessions
 USER appuser
 EXPOSE 8000
 CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]

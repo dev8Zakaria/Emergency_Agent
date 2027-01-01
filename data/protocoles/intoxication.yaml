@@ -1,0 +1,49 @@
+# BROUILLON — à vérifier contre la source officielle et à faire relire
+# (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
+id: intoxication
+version: '0.1'
+statut: brouillon
+priorite: 14
+titre:
+  fr: Produit avalé
+  ar: ابتلاع مادة سامة
+  darija: شرب شي حاجة خايبة
+description: la victime a avalé un produit dangereux, trop de médicaments, de l'eau de Javel, un produit ménager, de la drogue ou un champignon
+sources:
+- nom: NHS — First aid
+  url: https://www.nhs.uk/tests-and-treatments/first-aid/
+- nom: Centre Anti Poison et de Pharmacovigilance du Maroc (0801 000 180)
+  url: https://www.capm-sante.ma/
+remarque: 'Ne pas faire vomir. Centre antipoison du Maroc : 0801 000 180.'
+debut: appel
+etapes:
+  appel:
+    type: consigne
+    pictogramme: appel
+    texte:
+      fr: Ne le faites pas vomir et ne lui donnez rien, ni lait ni eau. Appelez le centre antipoison au 0801 000 180, ou le 141 s'il va mal.
+      ar: لا تجعله يتقيأ ولا تعطه أي شيء، لا حليبا ولا ماء. اتصل بمركز محاربة التسمم على الرقم 0801000180، أو بالرقم 141 إذا كانت حالته سيئة.
+      darija: ما تخليهش يرد وما تعطيه والو، لا حليب لا ما. عيط لسونطر ديال السموم ف0801000180، ولا ل141 إلا كان عيان بزاف.
+    geste:
+      fr: Secours appelés
+      ar: تم الاتصال بالإسعاف
+      darija: تعيط للإسعاف
+    appel: true
+    telephone: 0801000180
+    suite:
+      fait: garder
+  garder:
+    type: fin
+    pictogramme: bouteille
+    texte:
+      fr: Gardez la bouteille ou la boîte pour les secours. Notez quoi, combien et à quelle heure. S'il vomit, tournez-le sur le côté.
+      ar: احتفظ بالقنينة أو العلبة للإسعاف. سجّل ماذا ابتلع، وكم، وفي أي ساعة. إذا تقيأ، فأدِره على جنبه.
+      darija: خلي القرعة ولا العلبة للإسعاف. كتب شنو شرب، شحال، وفوقاش. إلا رد، قلبو على جنبو.
+    telephone: 0801000180
+    boutons:
+      aggravation:
+        fr: Il ne répond plus
+        ar: لم يعد يجيب
+        darija: ما بقاش كيجاوب
+    suite:
+      aggravation: protocole:inconscience:liberer_voies

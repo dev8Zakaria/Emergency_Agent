@@ -1,0 +1,61 @@
+# BROUILLON — à vérifier contre la source officielle et à faire relire
+# (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
+id: envenimation
+version: '0.1'
+statut: brouillon
+priorite: 16
+titre:
+  fr: Scorpion ou serpent
+  ar: لدغة عقرب أو ثعبان
+  darija: العقرب ولا الحنش
+description: piqûre de scorpion ou morsure de serpent
+sources:
+- nom: Resuscitation Council UK / ERC 2025
+  url: https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines
+- nom: Centre Anti Poison et de Pharmacovigilance du Maroc (0801 000 180)
+  url: https://www.capm-sante.ma/
+remarque: 'Pas de garrot, d''incision ni de succion. Enfant piqué : toujours une urgence. Centre antipoison : 0801 000 180.'
+debut: calmer
+etapes:
+  calmer:
+    type: consigne
+    pictogramme: scorpion
+    texte:
+      fr: Éloignez-vous de l'animal. Asseyez-le et qu'il ne bouge plus la partie piquée. Enlevez bagues et montre de ce côté.
+      ar: ابتعد عن الحيوان. أجلسه ولا يحرك الجزء الملدوغ. انزع الخواتم والساعة من تلك الجهة.
+      darija: بعد من الحيوان. گلسو وما يحركش البلاصة اللي قرصاتو. حيد ليه الخواتم والمونطة من ديك الجيهة.
+    geste:
+      fr: Mis au repos, membre immobile
+      ar: الراحة وتثبيت الطرف
+      darija: تگلس وما تحركش
+    suite:
+      fait: appel
+  appel:
+    type: consigne
+    pictogramme: appel
+    texte:
+      fr: Appelez le 141 ou le 15, ou le centre antipoison au 0801 000 180. Pour un enfant, c'est toujours urgent. Notez l'heure de la piqûre.
+      ar: اتصل بالرقم 141 أو 15، أو بمركز محاربة التسمم على الرقم 0801000180. بالنسبة للطفل، الأمر مستعجل دائما. سجّل ساعة اللدغة.
+      darija: عيط ل141 ولا 15، ولا لسونطر ديال السموم ف0801000180. إلا كان دري صغير، ديما مستعجل. كتب فوقاش قرصاتو.
+    geste:
+      fr: Secours appelés
+      ar: تم الاتصال بالإسعاف
+      darija: تعيط للإسعاف
+    appel: true
+    telephone: 0801000180
+    suite:
+      fait: fin
+  fin:
+    type: fin
+    pictogramme: rester
+    texte:
+      fr: Pas de garrot ni de glace, ne coupez pas et ne sucez pas la plaie. Emmenez-le à l'hôpital sans le faire marcher.
+      ar: لا تربط الطرف ولا تضع الثلج، ولا تجرح مكان اللدغة ولا تمصه. انقله إلى المستشفى دون أن تجعله يمشي.
+      darija: ما تربطش، ما تحطش التلج، ما تشرطش وما تمصش البلاصة. ديه للسبيطار بلا ما تخليه يتمشى.
+    boutons:
+      aggravation:
+        fr: Il s'est évanoui
+        ar: فقد الوعي
+        darija: سخف
+    suite:
+      aggravation: protocole:inconscience:liberer_voies

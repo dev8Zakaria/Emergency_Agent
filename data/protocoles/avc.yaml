@@ -1,48 +1,35 @@
 # BROUILLON — à vérifier contre la source officielle et à faire relire
 # (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
 id: avc
-version: "0.1"
+version: "0.2"
 statut: brouillon
-priorite: 5
+priorite: 12
 titre:
   fr: "AVC (accident vasculaire cérébral)"
   ar: "سكتة دماغية"
   darija: "الجلطة الدماغية"
+description: "visage déformé ou tombant d'un côté, bras ou côté paralysé, parole soudain incompréhensible"
 sources:
-  - nom: "ERC Guidelines 2021 — First Aid (reconnaissance de l'AVC, test FAST)"
-    url: "https://cprguidelines.eu/"
-remarque: "Test FAST : visage, bras, parole, heure. Un seul signe suffit pour appeler."
-debut: visage
+  - nom: "Resuscitation Council UK / ERC 2025"
+    url: "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines"
+remarque: "Test FAST en un seul écran. Un seul signe suffit pour appeler."
+debut: signes
+# Le témoin a décrit un signe (bouche tordue, bras paralysé…) : un seul suffit, on appelle tout de suite.
+entree_message: alerte
 
 etapes:
-  visage:
+  signes:
     type: question
+    pictogramme: visage
     texte:
-      fr: "Demandez-lui de sourire. Un côté de sa bouche ou de son visage tombe-t-il ?"
-      ar: "اطلب منه أن يبتسم. هل يتدلى جانب من فمه أو وجهه؟"
-      darija: "قول ليه يضحك. واش شي جيهة من فمو ولا وجهو طايحة؟"
-    suite:
-      oui: alerte
-      non: bras
-      ne_sait_pas: bras
-
-  bras:
-    type: question
-    texte:
-      fr: "Demandez-lui de lever les deux bras devant lui. Un bras retombe-t-il ou ne bouge-t-il pas ?"
-      ar: "اطلب منه أن يرفع ذراعيه أمامه. هل تسقط إحدى الذراعين أو لا تتحرك؟"
-      darija: "قول ليه يهز جوج يديه قدامو. واش شي يد كطيح ولا ما كتتحركش؟"
-    suite:
-      oui: alerte
-      non: parole
-      ne_sait_pas: parole
-
-  parole:
-    type: question
-    texte:
-      fr: "Demandez-lui de répéter une phrase simple. Parle-t-il mal ou de façon incompréhensible ?"
-      ar: "اطلب منه أن يكرر جملة بسيطة. هل يتكلم بصعوبة أو بشكل غير مفهوم؟"
-      darija: "قول ليه يعاود شي جملة ساهلة. واش كيهضر بصعوبة ولا ما كيتفهمش؟"
+      fr: "Demandez-lui de sourire, de lever les deux bras, puis de dire son nom. Le visage tombe d'un côté, un bras retombe ou il parle mal ?"
+      ar: "اطلب منه أن يبتسم، ثم أن يرفع ذراعيه، ثم أن يقول اسمه. هل يتدلى جانب من وجهه، أو تسقط إحدى ذراعيه، أو يتكلم بصعوبة؟"
+      darija: "قول ليه يضحك، يهز جوج يديه، ويقول سميتو. واش وجهو طايح من جيهة، ولا يد كطيح ليه، ولا كيهضر بصعوبة؟"
+    boutons:
+      oui: {fr: "Oui, au moins un", ar: "نعم، واحدة على الأقل", darija: "إيه، وحدة على الأقل"}
+      non: {fr: "Non, aucun", ar: "لا، ولا واحدة", darija: "لا، حتى وحدة"}
+    bilan:
+      oui: {observation: {fr: "Signe d'AVC : visage, bras ou parole", ar: "علامة سكتة دماغية: الوجه أو الذراع أو الكلام", darija: "علامة ديال الجلطة: الوجه ولا اليد ولا الهضرة"}}
     suite:
       oui: alerte
       non: doute
@@ -50,23 +37,38 @@ etapes:
 
   alerte:
     type: consigne
+    pictogramme: appel
     texte:
-      fr: "Ce sont des signes d'AVC : chaque minute compte. Appelez le 141 ou le 15 maintenant, dites « suspicion d'AVC » et l'heure à laquelle les signes ont commencé."
-      ar: "هذه علامات سكتة دماغية وكل دقيقة مهمة. اتصل الآن بالرقم 141 أو 15، وقل «اشتباه في سكتة دماغية» واذكر ساعة بداية الأعراض."
-      darija: "هادو علامات ديال الجلطة، وكل دقيقة مهمة. عيط دابا ل141 ولا 15، قول ليهم «كنظن جلطة دماغية» والساعة فاش بداو العلامات."
+      fr: "C'est peut-être un AVC, chaque minute compte. Appelez le 141 ou le 15 maintenant. Dites « suspicion d'AVC » et l'heure où ça a commencé."
+      ar: "قد تكون سكتة دماغية، وكل دقيقة مهمة. اتصل الآن بالرقم 141 أو 15. قل «اشتباه في سكتة دماغية» واذكر متى بدأت الأعراض."
+      darija: "تقدر تكون جلطة، وكل دقيقة مهمة. عيط دابا ل141 ولا 15. قول ليهم «كنظن جلطة دماغية» ووقتاش بدات."
+    geste:
+      fr: "Secours appelés"
+      ar: "تم الاتصال بالإسعاف"
+      darija: "تعيط للإسعاف"
+    appel: true
     suite:
       fait: installer
 
   installer:
     type: fin
+    pictogramme: rester
     texte:
-      fr: "Installez-le confortablement et restez avec lui. Ne lui donnez rien à boire, à manger, ni aucun médicament. S'il perd connaissance, dites-le-moi."
-      ar: "أجلسه في وضعية مريحة وابقَ بجانبه. لا تعطه أي شراب أو طعام أو دواء. إذا فقد وعيه فأخبرني."
-      darija: "خليه مرتاح وبقا حداه. ما تعطيه لا ما يشرب، لا ما ياكل، لا دوا. إلا سخف قولها ليا."
+      fr: "Installez-le confortablement et restez avec lui. Ne lui donnez rien : ni à boire, ni à manger, ni médicament."
+      ar: "أجلسه في وضعية مريحة وابقَ بجانبه. لا تعطه شيئا: لا شرابا ولا طعاما ولا دواء."
+      darija: "خليه مرتاح وبقا حداه. ما تعطيه والو: لا ما يشرب، لا ما ياكل، لا دوا."
+    boutons: &evanoui
+      aggravation: {fr: "Il s'est évanoui", ar: "فقد الوعي", darija: "سخف"}
+    suite:
+      aggravation: "protocole:inconscience:liberer_voies"
 
   doute:
     type: fin
+    pictogramme: appel
     texte:
-      fr: "Je ne vois pas de signe net d'AVC. En cas de doute, appelez quand même le 141 ou le 15 : un AVC se soigne mieux quand on agit vite. Restez avec lui."
-      ar: "لا تظهر علامة واضحة على السكتة الدماغية. إذا ساورك الشك فاتصل رغم ذلك بالرقم 141 أو 15، فالسكتة تُعالج بشكل أفضل كلما كان التدخل أسرع. ابقَ بجانبه."
-      darija: "ما بانتش علامة واضحة ديال الجلطة. إلا عندك الشك عيط ل141 ولا 15 على كل حال، الجلطة كتداوى مزيان ملي كنتحركو دغيا. بقا حداه."
+      fr: "Pas de signe net d'AVC. Si ça a commencé d'un coup ou si vous avez un doute, appelez quand même le 141 ou le 15. Restez avec lui."
+      ar: "لا توجد علامة واضحة على السكتة الدماغية. إذا بدأ الأمر فجأة أو كان لديك شك، فاتصل رغم ذلك بالرقم 141 أو 15. ابقَ بجانبه."
+      darija: "ما بانتش علامة واضحة ديال الجلطة. إلا بداها الحال على غفلة ولا عندك الشك، عيط ل141 ولا 15 على كل حال. بقا حداه."
+    boutons: *evanoui
+    suite:
+      aggravation: "protocole:inconscience"

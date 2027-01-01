@@ -1,0 +1,115 @@
+# BROUILLON — à vérifier contre la source officielle et à faire relire
+# (contenu médical + traductions arabe/darija) avant toute utilisation réelle.
+id: noyade
+version: '0.1'
+statut: brouillon
+priorite: 1
+titre:
+  fr: Noyade
+  ar: الغرق
+  darija: الغرق
+description: la victime s'est noyée ou a été sortie de l'eau (mer, piscine, oued, bassin)
+sources:
+- nom: Resuscitation Council UK / ERC 2025
+  url: https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines
+remarque: Ne pas entrer dans l'eau sans être entraîné. Cinq insufflations avant le massage.
+debut: sortir
+entree_sans_respiration: appel_vite
+bilan_escalade:
+  respiration: absente
+etapes:
+  sortir:
+    type: consigne
+    pictogramme: bouee
+    texte:
+      fr: N'entrez pas dans l'eau si vous n'êtes pas entraîné. Tendez-lui une perche, une corde ou une bouée, et sortez-le de l'eau.
+      ar: لا تدخل الماء إذا لم تكن مدرَّبا. مدّ له عصا أو حبلا أو عوامة، وأخرجه من الماء.
+      darija: ما تدخلش للما إلا ما كنتيش متدرب. مد ليه شي عصا ولا حبل ولا عوامة، وخرجو من الما.
+    geste:
+      fr: Sorti de l'eau
+      ar: أُخرج من الماء
+      darija: تخرج من الما
+    boutons:
+      fait:
+        fr: Il est sorti de l'eau
+        ar: خرج من الماء
+        darija: خرج من الما
+    suite:
+      fait: appel
+  appel:
+    type: consigne
+    pictogramme: appel
+    texte: &id001
+      fr: Appelez le 141 ou le 15 maintenant et mettez le haut-parleur. Allongez-le sur le dos.
+      ar: اتصل الآن بالرقم 141 أو 15 وشغّل مكبر الصوت. مدّده على ظهره.
+      darija: عيط دابا ل141 ولا 15 وحل السبيكر. نعسو على ظهرو.
+    geste: &id002
+      fr: Secours appelés
+      ar: تم الاتصال بالإسعاف
+      darija: تعيط للإسعاف
+    appel: true
+    suite:
+      fait: verifier
+  verifier:
+    type: question
+    pictogramme: respiration
+    texte:
+      fr: Secouez ses épaules et regardez sa poitrine, 10 secondes au maximum. Bouge-t-il ou respire-t-il normalement ? Des hoquets ou un ronflement, ce n'est pas respirer.
+      ar: هزّ كتفيه وراقب صدره، 10 ثوانٍ على الأكثر. هل يتحرك أو يتنفس بشكل طبيعي؟ الشهقات أو الشخير ليست تنفسا.
+      darija: حرك ليه كتافو وشوف صدرو، 10 ثواني ماشي كثر. واش كيتحرك ولا كيتنفس عادي؟ الشهقات ولا الشخير ماشي تنفس.
+    boutons:
+      oui:
+        fr: Oui, il bouge ou respire
+        ar: نعم، يتحرك أو يتنفس
+        darija: إيه، كيتحرك ولا كيتنفس
+      non:
+        fr: Non, rien
+        ar: لا، لا شيء
+        darija: لا، والو
+    bilan:
+      oui:
+        respiration: normale
+      non:
+        conscience: absente
+        respiration: absente
+      ne_sait_pas:
+        respiration: inconnue
+    suite:
+      oui: rechauffer
+      non: souffles
+      ne_sait_pas: souffles
+  appel_vite:
+    type: consigne
+    pictogramme: appel
+    texte: *id001
+    geste: *id002
+    appel: true
+    suite:
+      fait: souffles
+  souffles:
+    type: consigne
+    pictogramme: souffle
+    texte:
+      fr: Basculez sa tête en arrière, pincez son nez, couvrez sa bouche avec la vôtre et soufflez 5 fois. Si vous ne savez pas le faire, passez au massage.
+      ar: أمِل رأسه إلى الخلف، وأغلق أنفه، وضع فمك على فمه وانفخ 5 مرات. إذا كنت لا تعرف ذلك، فانتقل إلى التدليك.
+      darija: ميل راسو اللور، شد ليه نيفو، حط فمك على فمو ونفخ 5 مرات. إلا ما كتعرفش، دوز للمساج.
+    geste:
+      fr: 5 insufflations
+      ar: 5 نفخات
+      darija: 5 نفخات
+    suite:
+      fait: protocole:arret_cardiaque:compressions
+  rechauffer:
+    type: fin
+    pictogramme: couverture
+    texte:
+      fr: Tournez-le sur le côté, enlevez ses vêtements mouillés et couvrez-le. Même s'il va mieux, il doit aller à l'hôpital.
+      ar: أدِره على جنبه، وانزع ملابسه المبللة وغطّه. حتى إن تحسن، يجب أن يذهب إلى المستشفى.
+      darija: قلبو على جنبو، حيد ليه الحوايج الفازگين وغطيه. واخا يتحسن، خاصو يمشي للسبيطار.
+    boutons:
+      aggravation:
+        fr: Il ne respire plus
+        ar: لم يعد يتنفس
+        darija: ما بقاش كيتنفس
+    suite:
+      aggravation: souffles
