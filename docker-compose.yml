@@ -18,6 +18,18 @@ services:
       - api
     restart: unless-stopped
 
+  # Mise en ligne (non démarrée par « docker compose up ») : adresse HTTPS publique et gratuite vers Caddy.
+  #   docker compose up -d tunnel      puis  docker compose logs tunnel  pour lire l'adresse
+  #   docker compose stop tunnel       pour couper l'accès
+  # Jamais relancée au démarrage du PC : l'application n'est en ligne que si on le demande.
+  tunnel:
+    image: cloudflare/cloudflared:latest
+    profiles: ["enligne"]
+    command: tunnel --no-autoupdate --url http://caddy:80
+    depends_on:
+      - caddy
+    restart: on-failure
+
   # Orchestrateur : FastAPI + LangGraph. Lit les fiches et le lexique en lecture seule.
   api:
     build: ./api

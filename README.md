@@ -34,7 +34,9 @@ Assadiki Zakaria · Aourarh Youssef · Abbou Mohamed
 - **Sans réseau**, le guidage continue avec les boutons ; les réponses sont envoyées au retour du réseau.
 - Numéros 141, 15 et 112 toujours visibles.
 
-Au sprint 3 : mise en ligne en HTTPS, anticipation, limitation de débit, tests utilisateurs.
+- **En ligne en HTTPS** à la demande, avec une limite de requêtes par visiteur qui n'interrompt jamais le guidage.
+
+Encore au sprint 3 : anticipation, tests utilisateurs.
 
 Les fiches ont encore le statut `brouillon` : elles doivent être relues par un secouriste.
 
@@ -90,8 +92,23 @@ docker compose up -d --build      # http://localhost
 Sans clé, l'application fonctionne avec les mots-clés et les boutons seulement.
 
 La position, le micro, l'installation sur l'écran d'accueil et le mode hors ligne exigent HTTPS ou `localhost` :
-depuis un téléphone, ils fonctionneront après la mise en ligne (sprint 3). Sur ordinateur, utiliser
-l'affichage mobile du navigateur (F12).
+depuis un téléphone, mettre l'application en ligne (ci-dessous). Sur ordinateur, utiliser l'affichage mobile
+du navigateur (F12).
+
+### Mettre en ligne
+
+```bash
+docker compose up -d tunnel       # ouvre l'accès
+docker compose logs tunnel        # affiche l'adresse https://….trycloudflare.com
+docker compose stop tunnel        # coupe l'accès
+```
+
+L'application tourne sur ce PC ; Cloudflare Tunnel lui donne une adresse HTTPS gratuite, sans compte ni port à
+ouvrir. Le PC doit rester allumé, et l'adresse change à chaque démarrage du tunnel. Les échanges passent par Cloudflare.
+
+Limites par visiteur (`api/app/limites.py`) : 240 requêtes par minute, 20 messages par minute et 200 par jour
+analysés par l'IA, 10 phrases dictées par minute et 100 par jour. Au-delà, l'application continue avec les
+mots-clés et les boutons. Les quotas gratuits de Gemini restent communs à tous les visiteurs.
 
 Documentation interactive de l'API : http://localhost/docs
 

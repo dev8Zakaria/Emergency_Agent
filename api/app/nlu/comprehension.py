@@ -3,8 +3,8 @@
 1. Mots-clés    : instantané, sans réseau.
 2. Similarité   : phrases d'exemple dans Qdrant, pour reconnaître la situation seulement ;
                   décide si elle confirme les mots-clés, ou si le LLM est en panne. Seule, elle
-                  confond des situations voisines (asthme et étouffement : 76 % de justes sur 21). Pas pour les réponses : « oui » et « non »
-                  ont des vecteurs trop proches (50 % de justes sur le jeu inédit).
+                  confond des situations voisines, comme asthme et étouffement (76 % de justes).
+                  Pas pour les réponses : « oui » et « non » ont des vecteurs trop proches (50 %).
 3. LLM (Gemini) : seulement si les deux premières hésitent ; liste fermée d'étiquettes.
 
 Les couches 2 et 3 sont facultatives : absentes ou en panne, la couche 1 continue seule
@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import logging
 from collections.abc import Callable
+from contextvars import ContextVar
 from dataclasses import dataclass
 from typing import Protocol
 
@@ -25,6 +26,9 @@ from .normalisation import normaliser
 from .semantique import IndexSemantique
 
 log = logging.getLogger("secours.comprehension")
+
+# Appelé juste avant d'utiliser les couches 2 et 3 : False = mots-clés seulement pour ce message (voir limites.py).
+ia_permise: ContextVar[Callable[[], bool]] = ContextVar("ia_permise", default=lambda: True)
 
 ETIQUETTES_REPONSE = {label for labels in REPONSES_PAR_TYPE.values() for label in labels}
 # Au-delà, un message décrit souvent plusieurs choses (« il saigne et il respire plus ») :
@@ -170,7 +174,7 @@ class Comprehension:
 
     def _masque(self, texte: str) -> str | None:
         """Texte sans données personnelles, ou None s'il ne faut rien envoyer à l'extérieur."""
-        if not (self.index or self.llm):
+        if not (self.index or self.llm) or not ia_permise.get()():
             return None
         try:
             return self._masquer(texte)

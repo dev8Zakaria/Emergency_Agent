@@ -20,8 +20,9 @@ from .agent import Agent
 from .audio import Audio
 from .config import DATA_DIR
 from .interface import charger_interface
+from .limites import Limites, visiteur
 from .localisation import Localisation
-from .nlu.comprehension import Comprehension
+from .nlu.comprehension import Comprehension, ia_permise
 from .nlu.gemini import GeminiIndisponible
 from .nlu.mots_cles import Lexique, LexiqueReponses
 from .protocoles import Position, charger_protocoles
@@ -35,6 +36,7 @@ log = logging.getLogger("secours")
 Langue = Literal["fr", "ar", "darija"]
 WAV_MAX = 600_000  # octets : un peu plus de 15 s en mono 16 kHz
 MESSAGE_MAX = 500
+CORPS_MAX = 1_000_000  # octets, toutes requêtes confondues (Caddy coupe aussi à cette taille)
 
 
 def construire_comprehension(bibliotheque, ia: bool = True) -> Comprehension:
@@ -63,6 +65,11 @@ def construire_comprehension(bibliotheque, ia: bool = True) -> Comprehension:
 @lru_cache
 def sessions() -> Sessions:
     return Sessions(config.BASE_SESSIONS, config.CONSERVATION_HEURES)
+
+
+@lru_cache
+def limites() -> Limites:
+    return Limites()
 
 
 @lru_cache
@@ -156,6 +163,16 @@ app = FastAPI(
 )
 
 
+@app.middleware("http")
+async def limiter(requete: Request, suite):
+    """Protège le serveur ; l'application continue alors avec ses fiches, comme sans réseau."""
+    if requete.method in ("POST", "PUT") and not limites().autoriser("requetes", visiteur(requete)):
+        return JSONUtf8({"detail": "trop de requêtes"}, 429, {"Retry-After": "60"})
+    if int(requete.headers.get("content-length") or 0) > CORPS_MAX:  # refusé sans lire le corps
+        return JSONUtf8({"detail": "requête trop grosse"}, 413)
+    return await suite(requete)
+
+
 @app.get("/health")
 def health() -> dict:
     comp = agent().comp
@@ -200,8 +217,10 @@ def contenu() -> dict:
 
 
 @app.post("/chat")
-def chat(demande: Demande) -> dict:
+def chat(demande: Demande, requete: Request) -> dict:
     a = agent()
+    qui = visiteur(requete)
+    ia_permise.set(lambda: limites().autoriser("ia", qui))
     session_id = str(demande.session_id or uuid.uuid4())
     depuis, hors_ligne = None, demande.hors_ligne
     if hors_ligne and hors_ligne.depuis:
@@ -231,6 +250,8 @@ async def transcrire(requete: Request, langue: Langue = "fr") -> dict:
     service = agent().comp.llm
     if service is None:
         raise HTTPException(503, "transcription indisponible")
+    if not limites().autoriser("voix", visiteur(requete)):
+        raise HTTPException(429, "trop de phrases dictées", {"Retry-After": "60"})
     try:
         texte = await run_in_threadpool(service.transcrire, wav, langue)
     except GeminiIndisponible:

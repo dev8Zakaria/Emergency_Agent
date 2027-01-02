@@ -1,12 +1,25 @@
 # ":80" en local ; en production, mettez votre domaine dans SITE_ADDRESS
 # et Caddy obtiendra automatiquement un certificat HTTPS.
-# La limitation de débit sera ajoutée au sprint 3 (module caddy-ratelimit ou slowapi côté API).
+# Mise en ligne par tunnel (docker compose up -d tunnel) : Cloudflare fournit le HTTPS et l'adresse du visiteur,
+# dont l'API a besoin pour limiter le débit (api/app/limites.py).
+{
+	servers {
+		trusted_proxies static private_ranges
+		client_ip_headers Cf-Connecting-Ip
+	}
+}
+
 {$SITE_ADDRESS::80} {
 	encode gzip
 
 	@api path /chat /transcrire /contenu /protocoles /sessions/* /health /docs /openapi.json
 	handle @api {
-		reverse_proxy api:8000
+		request_body {
+			max_size 1MB
+		}
+		reverse_proxy api:8000 {
+			header_up X-Client-IP {client_ip}
+		}
 	}
 
 	# Consignes lues : nom de fichier lié au texte, donc cache illimité.
@@ -28,6 +41,7 @@
 	header {
 		X-Content-Type-Options nosniff
 		Referrer-Policy no-referrer
+		X-Robots-Tag "noindex, nofollow"
 		Permissions-Policy "geolocation=(self), microphone=(self), screen-wake-lock=(self)"
 	}
 }
