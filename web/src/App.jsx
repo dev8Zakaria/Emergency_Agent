@@ -46,6 +46,7 @@ export default function App() {
   // Appuis faits sans réseau, rejoués par le serveur à la reconnexion.
   const file = useRef(memoire.lireObjet('file'))
   const chargement = useRef(null) // promesse des fiches
+  const reprise = useRef(null)
   const occupe = useRef(false)
   const derniereCoupure = useRef(0)
   const voixEnCours = useRef(null)
@@ -80,7 +81,8 @@ export default function App() {
       setAvis(null)
       return true
     } catch (e) {
-      if (e.statut >= 400 && e.statut < 500) {
+      // 429 (trop de requêtes) : on continue avec les fiches, comme sans réseau.
+      if (e.statut >= 400 && e.statut < 500 && e.statut !== 429) {
         file.current = null // refusé : le renvoyer ne servirait à rien
         setAvis('echec')
         return false
@@ -112,7 +114,11 @@ export default function App() {
   }, [vue, contenu, session, langue])
 
   const chargerFiches = () => {
-    chargement.current = api.contenu().then((c) => { setContenu(c); return c }).catch(() => null)
+    chargement.current = api.contenu().then((c) => { setContenu(c); return c }).catch(() => {
+      clearTimeout(reprise.current)
+      reprise.current = setTimeout(chargerFiches, 3000) // sans les fiches, pas de guidage hors réseau
+      return null
+    })
   }
 
   // Ouverture : fiches pour le mode sans réseau, puis écran d'accueil (ou étape en cours si la page est rechargée).
